@@ -1,23 +1,24 @@
 {
-  "fetchedAt": "2026-12-03T21:19:53.329672+00:00",
-  "fetchedDisplay": "2026-12-03 21:19 UTC",
+  "fetchedAt": "2026-12-04T08:45:17.884935+00:00",
+  "fetchedDisplay": "2026-12-04 08:45 UTC",
   "prices": {
     "XAUUSD": {
       "name": "XAUUSD",
       "symbol": "GC=F",
-      "price": 3765.3,
+      "price": 3672.0,
       "prev_close": 3665.8,
-      "day_change": 99.5,
-      "day_change_pct": 2.71,
+      "day_change": 6.2,
+      "day_change_pct": 0.17,
       "high_52w": 5586.2,
       "low_52w": 3425.2,
-      "intraday_high": 3803.4,
-      "intraday_low": 3662.9,
+      "intraday_high": 3778.7,
+      "intraday_low": 3653.8,
       "closes_5d": [
         3665.8,
         3627.7,
         3679.5,
-        3765.3
+        3770.8999,
+        3672.0
       ],
       "ohlc_5d": [
         {
@@ -44,29 +45,37 @@
         {
           "time": 1796274000,
           "open": 3687.1001,
-          "high": 3803.3999,
+          "high": 3803.6001,
           "low": 3662.8999,
-          "close": 3765.3
+          "close": 3770.8999
+        },
+        {
+          "time": 1796360400,
+          "open": 3759.1001,
+          "high": 3778.7,
+          "low": 3653.8,
+          "close": 3672.0
         }
       ],
-      "fetchedAt": "2026-12-03T21:19:47.323659+00:00"
+      "fetchedAt": "2026-12-04T08:45:12.154013+00:00"
     },
     "WTI": {
       "name": "WTI",
       "symbol": "CL=F",
-      "price": 84.23,
+      "price": 83.21,
       "prev_close": 82.4,
-      "day_change": 1.83,
-      "day_change_pct": 2.22,
+      "day_change": 0.81,
+      "day_change_pct": 0.98,
       "high_52w": 119.48,
       "low_52w": 54.98,
-      "intraday_high": 87.54,
-      "intraday_low": 84.14,
+      "intraday_high": 84.58,
+      "intraday_low": 82.91,
       "closes_5d": [
         82.4,
         86.41,
         86.99,
-        84.23
+        84.36,
+        83.21
       ],
       "ohlc_5d": [
         {
@@ -95,10 +104,17 @@
           "open": 87.44,
           "high": 87.54,
           "low": 84.14,
-          "close": 84.23
+          "close": 84.36
+        },
+        {
+          "time": 1796360400,
+          "open": 84.39,
+          "high": 84.58,
+          "low": 82.91,
+          "close": 83.21
         }
       ],
-      "fetchedAt": "2026-12-03T21:19:47.426870+00:00"
+      "fetchedAt": "2026-12-04T08:45:12.217981+00:00"
     },
     "SPX": {
       "name": "SPX",
@@ -155,7 +171,7 @@
           "close": 7405.98
         }
       ],
-      "fetchedAt": "2026-12-03T21:19:47.482032+00:00"
+      "fetchedAt": "2026-12-04T08:45:12.285712+00:00"
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -206,40 +222,33 @@
         },
         {
           "time": 1796308200,
-          "open": 24566.8711,
-          "high": 24865.4258,
-          "low": 24506.6152,
+          "open": 24566.8691,
+          "high": 24865.4297,
+          "low": 24506.6094,
           "close": 24773.0195
         }
       ],
-      "fetchedAt": "2026-12-03T21:19:47.537374+00:00"
+      "fetchedAt": "2026-12-04T08:45:12.356558+00:00"
     },
     "BTC": {
       "name": "BTC",
       "symbol": "BTC-USD",
-      "price": 52926.77,
-      "prev_close": 59959.484,
-      "day_change": -7032.714,
-      "day_change_pct": -11.73,
+      "price": 50756.78,
+      "prev_close": 59535.66,
+      "day_change": -8778.88,
+      "day_change_pct": -14.75,
       "high_52w": 97860.6,
-      "low_52w": 50902.664,
-      "intraday_high": 59537.613,
-      "intraday_low": 50902.664,
+      "low_52w": 50093.695,
+      "intraday_high": 53490.883,
+      "intraday_low": 50093.695,
       "closes_5d": [
-        59959.4844,
         59535.6602,
         59621.582,
         58867.9922,
-        52926.7695
+        52760.8906,
+        50756.7812
       ],
       "ohlc_5d": [
-        {
-          "time": 1795910400,
-          "open": 59321.4219,
-          "high": 60892.5469,
-          "low": 58270.1211,
-          "close": 59959.4844
-        },
         {
           "time": 1795996800,
           "open": 59959.4844,
@@ -263,40 +272,40 @@
         },
         {
           "time": 1796256000,
-          "open": 58868.2891,
-          "high": 59537.6133,
-          "low": 50902.6641,
-          "close": 52926.7695
+          "open": 58867.9922,
+          "high": 59564.375,
+          "low": 50785.4141,
+          "close": 52760.8906
+        },
+        {
+          "time": 1796342400,
+          "open": 52761.3203,
+          "high": 53490.8828,
+          "low": 50093.6953,
+          "close": 50756.7812
         }
       ],
-      "fetchedAt": "2026-12-03T21:19:47.570948+00:00"
+      "fetchedAt": "2026-12-04T08:45:12.424009+00:00"
     },
     "ETH": {
       "name": "ETH",
       "symbol": "ETH-USD",
-      "price": 1625.8,
-      "prev_close": 1654.6525,
-      "day_change": -28.8525,
-      "day_change_pct": -1.74,
+      "price": 1543.8,
+      "prev_close": 1663.0746,
+      "day_change": -119.2746,
+      "day_change_pct": -7.17,
       "high_52w": 3446.6228,
-      "low_52w": 1487.3854,
-      "intraday_high": 1667.4685,
-      "intraday_low": 1487.3854,
+      "low_52w": 1506.5057,
+      "intraday_high": 1621.7542,
+      "intraday_low": 1534.0582,
       "closes_5d": [
-        1654.6525,
         1663.0746,
         1661.6531,
         1645.0164,
-        1625.8
+        1610.955,
+        1543.8
       ],
       "ohlc_5d": [
-        {
-          "time": 1795910400,
-          "open": 1645.991,
-          "high": 1677.0016,
-          "low": 1603.6057,
-          "close": 1654.6525
-        },
         {
           "time": 1795996800,
           "open": 1654.6525,
@@ -320,30 +329,38 @@
         },
         {
           "time": 1796256000,
-          "open": 1645.0404,
-          "high": 1667.4685,
-          "low": 1487.3854,
-          "close": 1625.8
+          "open": 1645.0164,
+          "high": 1668.3796,
+          "low": 1480.2126,
+          "close": 1610.955
+        },
+        {
+          "time": 1796342400,
+          "open": 1611.6808,
+          "high": 1621.7542,
+          "low": 1534.0582,
+          "close": 1543.8
         }
       ],
-      "fetchedAt": "2026-12-03T21:19:47.634843+00:00"
+      "fetchedAt": "2026-12-04T08:45:12.488263+00:00"
     },
     "DXY": {
       "name": "DXY",
       "symbol": "DX-Y.NYB",
-      "price": 105.061,
+      "price": 105.119,
       "prev_close": 104.39,
-      "day_change": 0.671,
-      "day_change_pct": 0.64,
-      "high_52w": 105.101,
+      "day_change": 0.729,
+      "day_change_pct": 0.7,
+      "high_52w": 105.229,
       "low_52w": 95.55,
-      "intraday_high": 105.101,
-      "intraday_low": 104.824,
+      "intraday_high": 105.229,
+      "intraday_low": 105.041,
       "closes_5d": [
         104.39,
         104.72,
         104.84,
-        105.061
+        105.04,
+        105.119
       ],
       "ohlc_5d": [
         {
@@ -369,40 +386,40 @@
         },
         {
           "time": 1796274000,
-          "open": 104.842,
-          "high": 105.101,
-          "low": 104.824,
-          "close": 105.061
+          "open": 104.84,
+          "high": 105.1,
+          "low": 104.82,
+          "close": 105.04
+        },
+        {
+          "time": 1796360400,
+          "open": 105.121,
+          "high": 105.229,
+          "low": 105.041,
+          "close": 105.119
         }
       ],
-      "fetchedAt": "2026-12-03T21:19:47.698365+00:00"
+      "fetchedAt": "2026-12-04T08:45:12.550684+00:00"
     },
     "VIX": {
       "name": "VIX",
       "symbol": "^VIX",
-      "price": 18.41,
-      "prev_close": 23.81,
-      "day_change": -5.4,
-      "day_change_pct": -22.68,
+      "price": 21.38,
+      "prev_close": 21.96,
+      "day_change": -0.58,
+      "day_change_pct": -2.64,
       "high_52w": 40.03,
       "low_52w": 13.38,
-      "intraday_high": 21.87,
-      "intraday_low": 18.06,
+      "intraday_high": 21.53,
+      "intraday_low": 21.38,
       "closes_5d": [
-        23.81,
         21.96,
         19.26,
         18.38,
-        18.41
+        18.46,
+        21.38
       ],
       "ohlc_5d": [
-        {
-          "time": 1795766400,
-          "open": 24.89,
-          "high": 27.52,
-          "low": 23.81,
-          "close": 23.81
-        },
         {
           "time": 1796025600,
           "open": 23.26,
@@ -429,10 +446,17 @@
           "open": 18.61,
           "high": 21.87,
           "low": 18.06,
-          "close": 18.41
+          "close": 18.46
+        },
+        {
+          "time": 1796371200,
+          "open": 21.49,
+          "high": 21.53,
+          "low": 21.38,
+          "close": 21.38
         }
       ],
-      "fetchedAt": "2026-12-03T21:19:47.752087+00:00"
+      "fetchedAt": "2026-12-04T08:45:12.596045+00:00"
     },
     "10Y": {
       "name": "10Y",
@@ -442,9 +466,9 @@
       "day_change": 0.228,
       "day_change_pct": 4.7,
       "high_52w": 5.364,
-      "low_52w": 3.956,
-      "intraday_high": 5.097,
-      "intraday_low": 5.02,
+      "low_52w": null,
+      "intraday_high": null,
+      "intraday_low": null,
       "closes_5d": [
         4.936,
         4.923,
@@ -489,7 +513,7 @@
           "close": 5.076
         }
       ],
-      "fetchedAt": "2026-12-03T21:19:47.808372+00:00"
+      "fetchedAt": "2026-12-04T08:45:12.665309+00:00"
     },
     "DOW": {
       "name": "DOW",
@@ -546,7 +570,7 @@
           "close": 51156.8711
         }
       ],
-      "fetchedAt": "2026-12-03T21:19:47.868527+00:00"
+      "fetchedAt": "2026-12-04T08:45:12.741196+00:00"
     }
   },
   "gold_spot": {
@@ -635,8 +659,8 @@
         0.0235,
         0.9765
       ],
-      "volume": 1090218.0884220002,
-      "liquidity": 23300.76156,
+      "volume": 1090218.0884220006,
+      "liquidity": 24546.3594,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/us-x-russia-military-clash-by"
     },
@@ -703,8 +727,8 @@
         0.0115,
         0.9885
       ],
-      "volume": 588431.250128,
-      "liquidity": 96394.93074,
+      "volume": 588431.2501279999,
+      "liquidity": 91251.70401,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025"
     },
@@ -738,7 +762,7 @@
         0.987
       ],
       "volume": 424439.3955969999,
-      "liquidity": 42697.96238,
+      "liquidity": 45442.34863,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -819,11 +843,11 @@
         "No"
       ],
       "prices": [
-        0.0105,
-        0.9895
+        0.012,
+        0.988
       ],
-      "volume": 247501.73460500003,
-      "liquidity": 14602.20272,
+      "volume": 247985.21460500004,
+      "liquidity": 14260.98158,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-held-in-2025"
     },
@@ -836,11 +860,11 @@
         "No"
       ],
       "prices": [
-        0.039,
-        0.961
+        0.0465,
+        0.9535
       ],
-      "volume": 239056.82504699996,
-      "liquidity": 23542.06628,
+      "volume": 239246.18504699995,
+      "liquidity": 22347.84211,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31"
     },
@@ -908,7 +932,7 @@
         0.966
       ],
       "volume": 161682.99355300004,
-      "liquidity": 48684.72606,
+      "liquidity": 45587.13395,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025"
     },
@@ -942,7 +966,7 @@
         0.9845
       ],
       "volume": 116976.52001000001,
-      "liquidity": 14707.49623,
+      "liquidity": 13660.75349,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
     },
@@ -1061,7 +1085,7 @@
         0.991
       ],
       "volume": 35579.598125,
-      "liquidity": 1944.80443,
+      "liquidity": 1932.88048,
       "endDate": "2027-01-01T05:00:00Z",
       "url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025"
     },
@@ -1074,11 +1098,11 @@
         "No"
       ],
       "prices": [
-        0.22,
-        0.78
+        0.225,
+        0.775
       ],
       "volume": 12809.973749000002,
-      "liquidity": 6137.5857,
+      "liquidity": 7137.3628,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/uk-election-called-by"
     },
@@ -1091,11 +1115,11 @@
         "No"
       ],
       "prices": [
-        0.1565,
-        0.8435
+        0.145,
+        0.855
       ],
-      "volume": 9785.858659000001,
-      "liquidity": 21656.63082,
+      "volume": 10013.958659,
+      "liquidity": 21181.39174,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -1112,7 +1136,7 @@
         0.9755
       ],
       "volume": 6634.325254,
-      "liquidity": 25902.54909,
+      "liquidity": 24631.94528,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -1146,55 +1170,68 @@
         0.645
       ],
       "volume": 1176.159514,
-      "liquidity": 4260.1082,
+      "liquidity": 4432.2099,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
     }
   ],
   "headlines": [
     {
-      "source": "Investing.com",
-      "title": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
-      "desc": "",
-      "link": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084",
-      "pubDate": "2026-12-03 20:42:34",
-      "pubISO": "2026-12-03 20:42:34",
-      "sentiment": "bearish",
+      "source": "MarketWatch",
+      "title": "Nvidia\u2019s Jensen Huang is under fire and AI volatility is rising. Here\u2019s how exposed the S&P 500 really is.",
+      "desc": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
+      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+      "pubDate": "Fri, 04 Dec 2026 00:17:00 GMT",
+      "pubISO": "2026-12-04T00:17:00+00:00",
+      "sentiment": "neutral",
       "instruments": [
-        "WTI"
-      ]
-    },
-    {
-      "source": "Investing.com",
-      "title": "Analyst warns Nvidia could face 10-Q filing complications after Senate hearing",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/analyst-warns-nvidia-could-face-10q-filing-complications-after-senate-hearing-5065356",
-      "pubDate": "2026-12-03 20:45:32",
-      "pubISO": "2026-12-03 20:45:32",
-      "sentiment": "bearish",
-      "instruments": [
+        "SPX",
         "NASDAQ"
       ]
     },
     {
-      "source": "Investing.com",
-      "title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
-      "desc": "",
-      "link": "https://www.investing.com/news/economy-news/us-senators-to-grill-nvidia-ceo-jensen-huang-over-china-in-first-public-hearing-5063876",
-      "pubDate": "2026-12-03 21:01:15",
-      "pubISO": "2026-12-03 21:01:15",
+      "source": "MarketWatch",
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "desc": "Anthropic\u2019s stock has been on a tear, and index inclusion is the latest bit of good news for investors.",
+      "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+      "pubDate": "Fri, 04 Dec 2026 02:34:00 GMT",
+      "pubISO": "2026-12-04T02:34:00+00:00",
       "sentiment": "neutral",
       "instruments": [
         "NASDAQ"
       ]
     },
     {
-      "source": "Investing.com",
-      "title": "Nvidia CEO said he was not \u2019in love\u2019 with Alice Huang during\u00a0affair",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-said-he-did-not-disclose-sexual-relationship-with-alice-huang-5065203",
-      "pubDate": "2026-12-03 21:01:30",
-      "pubISO": "2026-12-03 21:01:30",
+      "source": "Al Jazeera",
+      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+      "desc": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+      "pubDate": "Fri, 04 Dec 2026 05:22:45 +0000",
+      "pubISO": "2026-12-04T05:22:45+00:00",
+      "sentiment": "bearish",
+      "instruments": [
+        "WTI"
+      ]
+    },
+    {
+      "source": "BBC World",
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "desc": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
+      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 04 Dec 2026 07:16:32 GMT",
+      "pubISO": "2026-12-04T07:16:32+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "NASDAQ"
+      ]
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Nvidia\u2019s stock is \u2018attractive,\u2019 and SK Hynix isn\u2019t headed for the collapse markets are pricing in, says early AI investor",
+      "desc": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+      "pubDate": "Fri, 04 Dec 2026 08:11:00 GMT",
+      "pubISO": "2026-12-04T08:11:00+00:00",
       "sentiment": "neutral",
       "instruments": [
         "NASDAQ"
@@ -1406,30 +1443,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "title": "Trump denies planning to fire \u2018smart\u2019 and \u2018tough\u2019 defence secretary Hegseth",
-      "desc": "US president says report is \u2018false and completely without merit\u2019 as Pentagon chief faces mounting scrutiny.",
-      "link": "https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss",
-      "pubDate": "Thu, 03 Dec 2026 15:42:21 +0000",
-      "pubISO": "2026-12-03T15:42:21+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "ETH"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Nvidia CEO: \u2018I don\u2019t believe\u2019 Alice Huang is Chinese spy",
-      "desc": "Nvidia CEO Jensen Huang faced public Senate questioning over his affair with alleged Chinese spy Alice Huang.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss",
-      "pubDate": "Thu, 03 Dec 2026 17:11:02 +0000",
-      "pubISO": "2026-12-03T17:11:02+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "NASDAQ"
-      ]
-    },
-    {
       "source": "BBC World",
       "title": "Watch: Key moments from Jensen Huang\u2019s first public US Senate hearing",
       "desc": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
@@ -1442,76 +1455,87 @@
       ]
     },
     {
-      "source": "MarketWatch",
-      "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "desc": "\u201cHe said I\u2019m treating a conversation we had 10 years ago as a contract.\u201d",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "pubDate": "Thu, 03 Dec 2026 19:30:00 GMT",
-      "pubISO": "2026-12-03T19:30:00+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "10Y"
-      ]
-    },
-    {
-      "source": "MarketWatch",
-      "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. \u2018We\u2019re here to watch Jensen get raked over the coals.\u2019",
-      "desc": "The Nvidia CEO\u2019s public hearing on Thursday attracted high school and college students, stock-market investors, artificial-intelligence researchers and safety activists.",
-      "link": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
-      "pubDate": "Thu, 03 Dec 2026 19:44:00 GMT",
-      "pubISO": "2026-12-03T19:44:00+00:00",
+      "source": "BBC World",
+      "title": "What we learned from Jensen Huang's tense Senate hearing",
+      "desc": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+      "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Thu, 03 Dec 2026 22:57:43 GMT",
+      "pubISO": "2026-12-03T22:57:43+00:00",
       "sentiment": "neutral",
       "instruments": [
         "NASDAQ"
       ]
     },
     {
-      "source": "MarketWatch",
-      "title": "Big Tech\u2019s encryption warning is rattling crypto markets. Here\u2019s what needs to happen before bitcoin gets back to $60,000.",
-      "desc": "The world\u2019s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI\u2019s rapid advancement could leave bitcoin vulnerable to digital pickpockets.",
-      "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-      "pubDate": "Thu, 03 Dec 2026 19:57:00 GMT",
-      "pubISO": "2026-12-03T19:57:00+00:00",
-      "sentiment": "bearish",
+      "source": "CNBC Markets",
+      "title": "Semiconductor chips are the new oil. Here's why",
+      "desc": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
+      "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+      "pubDate": "Thu, 26 Nov 2026 17:52:15 GMT",
+      "pubISO": "2026-11-26T17:52:15+00:00",
+      "sentiment": "neutral",
       "instruments": [
-        "NASDAQ",
-        "BTC",
-        "DXY"
+        "NASDAQ"
       ]
     },
     {
-      "source": "MarketWatch",
-      "title": "Nvidia\u2019s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here\u2019s how exposed the S&P 500 really is.",
-      "desc": "Roughly $4 out of every $10 in the S&P 500 is riding directly on the AI buildout, according to one estimate",
-      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-      "pubDate": "Thu, 03 Dec 2026 19:57:00 GMT",
-      "pubISO": "2026-12-03T19:57:00+00:00",
-      "sentiment": "bearish",
+      "source": "CNBC Economy",
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "desc": "South Korea\u2019s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+      "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "pubDate": "Tue, 01 Dec 2026 08:27:32 GMT",
+      "pubISO": "2026-12-01T08:27:32+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "NASDAQ"
+      ]
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "desc": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
+      "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "pubDate": "Tue, 01 Dec 2026 13:19:09 GMT",
+      "pubISO": "2026-12-01T13:19:09+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "NASDAQ",
+        "10Y"
+      ]
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Nvidia has lost $2 trillion in value. Here's what options traders expect from earnings",
+      "desc": "Nvidia options are pricing in a bigger move than usual.",
+      "link": "https://www.cnbc.com/2026/11/17/nvidia-has-lost-2-trillion-in-value-heres-what-options-traders-expect-from-earnings.html",
+      "pubDate": "Tue, 17 Nov 2026 13:16:43 GMT",
+      "pubISO": "2026-11-17T13:16:43+00:00",
+      "sentiment": "neutral",
       "instruments": [
         "SPX",
         "NASDAQ"
       ]
     },
     {
-      "source": "Al Jazeera",
-      "title": "Bitcoin plunges on encryption warnings",
-      "desc": "Bitcoin slumped nearly 14 percent on concerns that the industry may need to adopt stronger encryption standards.",
-      "link": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss",
-      "pubDate": "Thu, 03 Dec 2026 20:29:09 +0000",
-      "pubISO": "2026-12-03T20:29:09+00:00",
-      "sentiment": "bearish",
+      "source": "CNBC Markets",
+      "title": "AI debt markets shudder as Nvidia's top 'banker' returns",
+      "desc": "Fears about some companies' AI debt ramped higher Tuesday, a day after Jensen Huang's return as Nvidia CEO.",
+      "link": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ai-credit-markets.html",
+      "pubDate": "Tue, 24 Nov 2026 21:52:05 GMT",
+      "pubISO": "2026-11-24T21:52:05+00:00",
+      "sentiment": "neutral",
       "instruments": [
-        "BTC"
+        "NASDAQ"
       ]
     },
     {
-      "source": "Al Jazeera",
-      "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-      "desc": "Huang acknowledges chip smuggling in grilling over affair with alleged Chinese espionage, Trump\u2019s intervention.",
-      "link": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss",
-      "pubDate": "Thu, 03 Dec 2026 20:45:35 +0000",
-      "pubISO": "2026-12-03T20:45:35+00:00",
-      "sentiment": "neutral",
+      "source": "CNBC Economy",
+      "title": "Japan exports in October surge 20.5%, beating estimates on robust chip shipments",
+      "desc": "Semiconductor shipments spiked almost 50% year on year.",
+      "link": "https://www.cnbc.com/2026/11/18/japan-exports-october-imports-chips.html",
+      "pubDate": "Wed, 18 Nov 2026 00:35:31 GMT",
+      "pubISO": "2026-11-18T00:35:31+00:00",
+      "sentiment": "bullish",
       "instruments": [
         "NASDAQ"
       ]
@@ -1519,58 +1543,55 @@
   ],
   "tradingSignals": [
     {
-      "instrument": "BTC",
-      "label": "Bitcoin",
-      "direction": "SELL",
-      "confidence": "HIGH",
-      "entry": 52926.77,
-      "expected_move_pct": -5.78,
-      "volatility": "HIGH",
-      "score": -0.578,
+      "instrument": "NASDAQ",
+      "label": "NASDAQ",
+      "direction": "BUY",
+      "confidence": "MEDIUM",
+      "entry": 24773.02,
+      "expected_move_pct": 1.62,
+      "volatility": "LOW",
+      "score": 0.36,
       "reasons": [
-        "News sentiment bearish (0B/2S)",
-        "Polymarket 0.0% vs MiroFish 66% (66pt gap)",
-        "Momentum -11.73% today",
-        "DXY barometer +0.64%"
+        "News sentiment bullish (1B/0S)",
+        "Momentum +5.03% today"
       ],
-      "news_count": 2,
-      "bull_headlines": 0,
-      "bear_headlines": 2,
-      "polymarket_prob": 0.0,
-      "polymarket_url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025",
-      "polymarket_question": "Trump eliminates capital gains tax on crypto in 2025?",
-      "mirofish_base": 66.0,
+      "news_count": 20,
+      "bull_headlines": 1,
+      "bear_headlines": 0,
+      "polymarket_prob": null,
+      "polymarket_url": null,
+      "polymarket_question": null,
+      "mirofish_base": 62.0,
       "mirofish_debate": {
-        "consensus_pct": 66.0,
+        "consensus_pct": 62.0,
         "agents_bullish": 4,
-        "agents_bearish": 1,
-        "agents_neutral": 2,
-        "top_narrative": "Institutional adoption accelerating. Spot ETF approval proved institutional demand. MicroStrategy, Blackrock accumulatin...",
-        "skeptic_counter": "Resistance at $75k being tested but failing. Volume profile shows weak conviction. Sell-off could cascade to $50k suppor...",
+        "agents_bearish": 2,
+        "agents_neutral": 1,
+        "top_narrative": "Energy transition and EV ramps creating secular tailwinds. Battery tech, semiconductors, autonomous driving\u2014all driving ...",
+        "skeptic_counter": "Semiconductor index rolling over despite chip strength narrative. SOX index lagging Nasdaq significantly. Breadth deteri...",
         "sentiment_by_round": [
-          56.0,
-          66.0,
-          66.0,
-          66.0,
-          66.0
+          55.0,
+          62.0,
+          62.0,
+          62.0,
+          62.0
         ],
-        "timestamp": "2026-12-03T21:19:47.110505Z"
+        "timestamp": "2026-12-04T08:45:11.929735Z"
       },
-      "day_change_pct": -11.73,
-      "timestamp": "2026-12-03T21:19:53.329009+00:00"
+      "day_change_pct": 5.03,
+      "timestamp": "2026-12-04T08:45:17.884209+00:00"
     },
     {
       "instrument": "WTI",
       "label": "WTI Crude",
       "direction": "SELL",
       "confidence": "MEDIUM",
-      "entry": 84.23,
-      "expected_move_pct": -1.8,
+      "entry": 83.21,
+      "expected_move_pct": -2.25,
       "volatility": "MEDIUM",
-      "score": -0.24,
+      "score": -0.3,
       "reasons": [
-        "News sentiment bearish (0B/1S)",
-        "Momentum +2.22% today"
+        "News sentiment bearish (0B/1S)"
       ],
       "news_count": 3,
       "bull_headlines": 0,
@@ -1578,157 +1599,118 @@
       "polymarket_prob": null,
       "polymarket_url": null,
       "polymarket_question": null,
-      "mirofish_base": 40.0,
+      "mirofish_base": 85.0,
       "mirofish_debate": {
-        "consensus_pct": 40.0,
-        "agents_bullish": 3,
-        "agents_bearish": 4,
+        "consensus_pct": 85.0,
+        "agents_bullish": 6,
+        "agents_bearish": 1,
         "agents_neutral": 0,
         "top_narrative": "Refinery margins remain healthy, supporting crude demand. Seasonal demand surge entering spring\u2014WTI likely to hold $75-$...",
-        "skeptic_counter": "Divergence between WTI and Brent widening. WTI technicals weakening while Brent holds firm. Mean reversion toward $76-$7...",
+        "skeptic_counter": "Chart pattern showing bearish engulfing. Sell signal on break below 20-day MA. $74 is next technical target. Final convi...",
         "sentiment_by_round": [
-          40.0,
-          40.0,
-          40.0,
-          40.0,
-          40.0
+          85.0,
+          85.0,
+          85.0,
+          85.0,
+          85.0
         ],
-        "timestamp": "2026-12-03T21:19:47.110505Z"
+        "timestamp": "2026-12-04T08:45:11.929735Z"
       },
-      "day_change_pct": 2.22,
-      "timestamp": "2026-12-03T21:19:53.328833+00:00"
+      "day_change_pct": 0.98,
+      "timestamp": "2026-12-04T08:45:17.884085+00:00"
     },
     {
-      "instrument": "SPX",
-      "label": "S&P 500",
-      "direction": "SELL",
-      "confidence": "MEDIUM",
-      "entry": 7405.98,
-      "expected_move_pct": -0.72,
-      "volatility": "LOW",
-      "score": -0.24,
+      "instrument": "BTC",
+      "label": "Bitcoin",
+      "direction": "NEUTRAL",
+      "confidence": "LOW",
+      "entry": 50756.78,
+      "expected_move_pct": 1.46,
+      "volatility": "HIGH",
+      "score": -0.146,
       "reasons": [
-        "News sentiment bearish (0B/1S)",
-        "Momentum +3.11% today"
+        "Polymarket 0.0% vs MiroFish 22% (22pt gap)",
+        "Momentum -14.75% today",
+        "DXY barometer +0.70%"
       ],
-      "news_count": 7,
+      "news_count": 0,
       "bull_headlines": 0,
-      "bear_headlines": 1,
-      "polymarket_prob": null,
-      "polymarket_url": null,
-      "polymarket_question": null,
-      "mirofish_base": 80.0,
+      "bear_headlines": 0,
+      "polymarket_prob": 0.0,
+      "polymarket_url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025",
+      "polymarket_question": "Trump eliminates capital gains tax on crypto in 2025?",
+      "mirofish_base": 22.0,
       "mirofish_debate": {
-        "consensus_pct": 80.0,
-        "agents_bullish": 5,
-        "agents_bearish": 1,
-        "agents_neutral": 1,
-        "top_narrative": "Valuation reset lower in 2024 created opportunity. Now you're paying 20x for 8% growth. Still cheap relative to bonds at...",
-        "skeptic_counter": "Distribution days accumulating. Chart pattern suggests pullback to 5,250-5,300 zone on any macro headline. Final convict...",
+        "consensus_pct": 22.0,
+        "agents_bullish": 1,
+        "agents_bearish": 4,
+        "agents_neutral": 2,
+        "top_narrative": "Geopolitical fragmentation drives non-USD asset demand. Central banks diversifying into Bitcoin. BRICS narrative support...",
+        "skeptic_counter": "Bitcoin dominance declining. Altcoin strength suggests Bitcoin weakness coming. Rotation into altcoins = risk-off for Bi...",
         "sentiment_by_round": [
-          75.0,
-          80.0,
-          80.0,
-          80.0,
-          80.0
+          22.0,
+          22.0,
+          22.0,
+          22.0,
+          22.0
         ],
-        "timestamp": "2026-12-03T21:19:47.110505Z"
+        "timestamp": "2026-12-04T08:45:11.929735Z"
       },
-      "day_change_pct": 3.11,
-      "timestamp": "2026-12-03T21:19:53.328895+00:00"
-    },
-    {
-      "instrument": "NASDAQ",
-      "label": "NASDAQ",
-      "direction": "SELL",
-      "confidence": "MEDIUM",
-      "entry": 24773.02,
-      "expected_move_pct": -1.08,
-      "volatility": "LOW",
-      "score": -0.24,
-      "reasons": [
-        "News sentiment bearish (0B/3S)",
-        "Momentum +5.03% today"
-      ],
-      "news_count": 17,
-      "bull_headlines": 0,
-      "bear_headlines": 3,
-      "polymarket_prob": null,
-      "polymarket_url": null,
-      "polymarket_question": null,
-      "mirofish_base": 46.0,
-      "mirofish_debate": {
-        "consensus_pct": 46.0,
-        "agents_bullish": 2,
-        "agents_bearish": 2,
-        "agents_neutral": 3,
-        "top_narrative": "AI adoption accelerating. Cloud capex cycles supporting mega-cap Tech profitability. Next 3-5 years look strong. Final c...",
-        "skeptic_counter": "QQQ options show dealer short build. Options market positioning typical of mean reversion. 5-7% pullback likely. Final c...",
-        "sentiment_by_round": [
-          59.0,
-          46.0,
-          46.0,
-          46.0,
-          46.0
-        ],
-        "timestamp": "2026-12-03T21:19:47.110505Z"
-      },
-      "day_change_pct": 5.03,
-      "timestamp": "2026-12-03T21:19:53.328956+00:00"
+      "day_change_pct": -14.75,
+      "timestamp": "2026-12-04T08:45:17.884260+00:00"
     },
     {
       "instrument": "ETH",
       "label": "Ethereum",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 1625.8,
+      "entry": 1543.8,
       "expected_move_pct": 1.0,
       "volatility": "HIGH",
       "score": -0.08,
       "reasons": [
-        "Momentum -1.74% today",
-        "DXY barometer +0.64%"
+        "Momentum -7.17% today",
+        "DXY barometer +0.70%"
       ],
-      "news_count": 1,
+      "news_count": 0,
       "bull_headlines": 0,
       "bear_headlines": 0,
       "polymarket_prob": null,
       "polymarket_url": null,
       "polymarket_question": null,
-      "mirofish_base": 44.0,
+      "mirofish_base": 76.0,
       "mirofish_debate": {
-        "consensus_pct": 44.0,
-        "agents_bullish": 2,
-        "agents_bearish": 2,
-        "agents_neutral": 3,
+        "consensus_pct": 76.0,
+        "agents_bullish": 5,
+        "agents_bearish": 1,
+        "agents_neutral": 1,
         "top_narrative": "Shanghai upgrade proved staking works. Ethereum becoming more like a bond. Yield appeal extends buyer base beyond specul...",
         "skeptic_counter": "Options market showing dealer short positioning. Typical reversal setup. Pullback to $2,200 before next run. Final convi...",
         "sentiment_by_round": [
-          43.0,
-          44.0,
-          44.0,
-          44.0,
-          44.0
+          76.0,
+          76.0,
+          76.0,
+          76.0,
+          76.0
         ],
-        "timestamp": "2026-12-03T21:19:47.110505Z"
+        "timestamp": "2026-12-04T08:45:11.929735Z"
       },
-      "day_change_pct": -1.74,
-      "timestamp": "2026-12-03T21:19:53.329057+00:00"
+      "day_change_pct": -7.17,
+      "timestamp": "2026-12-04T08:45:17.884307+00:00"
     },
     {
-      "instrument": "XAUUSD",
-      "label": "Gold",
+      "instrument": "SPX",
+      "label": "S&P 500",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 3765.3,
-      "expected_move_pct": 0.15,
+      "entry": 7405.98,
+      "expected_move_pct": 0.18,
       "volatility": "LOW",
-      "score": 0.04,
+      "score": 0.06,
       "reasons": [
-        "Momentum +2.71% today",
-        "DXY barometer +0.64%"
+        "Momentum +3.11% today"
       ],
-      "news_count": 0,
+      "news_count": 8,
       "bull_headlines": 0,
       "bear_headlines": 0,
       "polymarket_prob": null,
@@ -1740,19 +1722,57 @@
         "agents_bullish": 5,
         "agents_bearish": 0,
         "agents_neutral": 2,
-        "top_narrative": "Real yields turning negative across developed markets create a tailwind. Gold rerating from $2,400 to $2,600 is justifie...",
-        "skeptic_counter": "Options positioning shows dealer short building\u2014typical setup for mean reversion. Support test at $2,350 likely before c...",
+        "top_narrative": "Valuation reset lower in 2024 created opportunity. Now you're paying 20x for 8% growth. Still cheap relative to bonds at...",
+        "skeptic_counter": "Overbought conditions on multiple timeframes. 5% pullback would be healthy. Any miss in earnings triggers 8-10% correcti...",
         "sentiment_by_round": [
-          76.0,
+          68.0,
           84.0,
           84.0,
           84.0,
           84.0
         ],
-        "timestamp": "2026-12-03T21:19:47.110505Z"
+        "timestamp": "2026-12-04T08:45:11.929735Z"
       },
-      "day_change_pct": 2.71,
-      "timestamp": "2026-12-03T21:19:53.328751+00:00"
+      "day_change_pct": 3.11,
+      "timestamp": "2026-12-04T08:45:17.884146+00:00"
+    },
+    {
+      "instrument": "XAUUSD",
+      "label": "Gold",
+      "direction": "NEUTRAL",
+      "confidence": "LOW",
+      "entry": 3672.0,
+      "expected_move_pct": 0.08,
+      "volatility": "LOW",
+      "score": -0.02,
+      "reasons": [
+        "DXY barometer +0.70%"
+      ],
+      "news_count": 0,
+      "bull_headlines": 0,
+      "bear_headlines": 0,
+      "polymarket_prob": null,
+      "polymarket_url": null,
+      "polymarket_question": null,
+      "mirofish_base": 72.0,
+      "mirofish_debate": {
+        "consensus_pct": 72.0,
+        "agents_bullish": 4,
+        "agents_bearish": 1,
+        "agents_neutral": 2,
+        "top_narrative": "Geopolitical fragmentation keeps central banks defensive. Gold's percentage of reserves near historic lows\u2014accumulation ...",
+        "skeptic_counter": "Downtrend in USD has been the hidden driver. Once dollar stabilizes, gold loses 40-50% of recent move. Test $2,380 on DX...",
+        "sentiment_by_round": [
+          72.0,
+          72.0,
+          72.0,
+          72.0,
+          72.0
+        ],
+        "timestamp": "2026-12-04T08:45:11.929735Z"
+      },
+      "day_change_pct": 0.17,
+      "timestamp": "2026-12-04T08:45:17.884004+00:00"
     }
   ],
   "polySignals": [
@@ -1907,19 +1927,19 @@
       "divergence": 59.7,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 1090218.0884220002,
+      "volume": 1090218.0884220006,
       "url": "https://polymarket.com/event/us-x-russia-military-clash-by",
       "endDate": "2027-01-01T04:59:00Z",
       "mirofish_debate": null
     },
     {
       "question": "Ukraine election held by December 31, 2026?",
-      "polymarket_prob": 1.1,
+      "polymarket_prob": 1.2,
       "mirofish_prob": 60.0,
-      "divergence": 59.0,
+      "divergence": 58.8,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 247501.73460500003,
+      "volume": 247985.21460500004,
       "url": "https://polymarket.com/event/ukraine-election-held-in-2025",
       "endDate": "2027-01-01T04:59:00Z",
       "mirofish_debate": null
@@ -2010,12 +2030,12 @@
     },
     {
       "question": "China x India military clash by December 31, 2026?",
-      "polymarket_prob": 3.9,
+      "polymarket_prob": 4.7,
       "mirofish_prob": 50.0,
-      "divergence": 46.1,
+      "divergence": 45.4,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 239056.82504699996,
+      "volume": 239246.18504699995,
       "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31",
       "endDate": "2027-01-01T04:59:00Z",
       "mirofish_debate": null
@@ -2051,7 +2071,7 @@
       "divergence": 28.8,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 588431.250128,
+      "volume": 588431.2501279999,
       "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025",
       "endDate": "2027-01-01T04:59:00Z",
       "mirofish_debate": null
@@ -2069,12 +2089,12 @@
       "DOW"
     ],
     "mirofish": [
+      72.0,
+      85.0,
       84.0,
-      40.0,
-      80.0,
-      46.0,
-      66.0,
-      44.0,
+      62.0,
+      22.0,
+      76.0,
       48,
       55
     ],
@@ -2093,16 +2113,17 @@
         "name": "XAUUSD",
         "label": "Gold",
         "symbol": "GC=F",
-        "price": 3765.3,
-        "day_change": 99.5,
-        "day_change_pct": 2.71,
+        "price": 3672.0,
+        "day_change": 6.2,
+        "day_change_pct": 0.17,
         "high_52w": 5586.2,
         "low_52w": 3425.2,
         "closes_5d": [
           3665.8,
           3627.7,
           3679.5,
-          3765.3
+          3770.8999,
+          3672.0
         ],
         "tradable": true,
         "barometer": false
@@ -2111,16 +2132,17 @@
         "name": "WTI",
         "label": "WTI Crude",
         "symbol": "CL=F",
-        "price": 84.23,
-        "day_change": 1.83,
-        "day_change_pct": 2.22,
+        "price": 83.21,
+        "day_change": 0.81,
+        "day_change_pct": 0.98,
         "high_52w": 119.48,
         "low_52w": 54.98,
         "closes_5d": [
           82.4,
           86.41,
           86.99,
-          84.23
+          84.36,
+          83.21
         ],
         "tradable": true,
         "barometer": false
@@ -2167,17 +2189,17 @@
         "name": "BTC",
         "label": "Bitcoin",
         "symbol": "BTC-USD",
-        "price": 52926.77,
-        "day_change": -7032.714,
-        "day_change_pct": -11.73,
+        "price": 50756.78,
+        "day_change": -8778.88,
+        "day_change_pct": -14.75,
         "high_52w": 97860.6,
-        "low_52w": 50902.664,
+        "low_52w": 50093.695,
         "closes_5d": [
-          59959.4844,
           59535.6602,
           59621.582,
           58867.9922,
-          52926.7695
+          52760.8906,
+          50756.7812
         ],
         "tradable": true,
         "barometer": false
@@ -2186,17 +2208,17 @@
         "name": "ETH",
         "label": "Ethereum",
         "symbol": "ETH-USD",
-        "price": 1625.8,
-        "day_change": -28.8525,
-        "day_change_pct": -1.74,
+        "price": 1543.8,
+        "day_change": -119.2746,
+        "day_change_pct": -7.17,
         "high_52w": 3446.6228,
-        "low_52w": 1487.3854,
+        "low_52w": 1506.5057,
         "closes_5d": [
-          1654.6525,
           1663.0746,
           1661.6531,
           1645.0164,
-          1625.8
+          1610.955,
+          1543.8
         ],
         "tradable": true,
         "barometer": false
@@ -2205,16 +2227,17 @@
         "name": "DXY",
         "label": "Dollar Index",
         "symbol": "DX-Y.NYB",
-        "price": 105.061,
-        "day_change": 0.671,
-        "day_change_pct": 0.64,
-        "high_52w": 105.101,
+        "price": 105.119,
+        "day_change": 0.729,
+        "day_change_pct": 0.7,
+        "high_52w": 105.229,
         "low_52w": 95.55,
         "closes_5d": [
           104.39,
           104.72,
           104.84,
-          105.061
+          105.04,
+          105.119
         ],
         "tradable": false,
         "barometer": true
@@ -2223,17 +2246,17 @@
         "name": "VIX",
         "label": "VIX",
         "symbol": "^VIX",
-        "price": 18.41,
-        "day_change": -5.4,
-        "day_change_pct": -22.68,
+        "price": 21.38,
+        "day_change": -0.58,
+        "day_change_pct": -2.64,
         "high_52w": 40.03,
         "low_52w": 13.38,
         "closes_5d": [
-          23.81,
           21.96,
           19.26,
           18.38,
-          18.41
+          18.46,
+          21.38
         ],
         "tradable": false,
         "barometer": true
@@ -2246,7 +2269,7 @@
         "day_change": 0.228,
         "day_change_pct": 4.7,
         "high_52w": 5.364,
-        "low_52w": 3.956,
+        "low_52w": null,
         "closes_5d": [
           4.936,
           4.923,
@@ -2279,7 +2302,7 @@
     ]
   },
   "mirofishDebates": {
-    "timestamp": "2026-12-03T21:19:47.110505Z",
+    "timestamp": "2026-12-04T08:45:11.929735Z",
     "sim_metadata": {
       "version": "2.0",
       "agents_per_instrument": 7,
@@ -2289,29 +2312,29 @@
     "debates": {
       "XAUUSD": {
         "label": "Gold",
-        "consensus_bullish_pct": 84.0,
-        "agents_bullish": 5,
-        "agents_bearish": 0,
+        "consensus_bullish_pct": 72.0,
+        "agents_bullish": 4,
+        "agents_bearish": 1,
         "agents_neutral": 2,
-        "top_narrative": "Real yields turning negative across developed markets create a tailwind. Gold rerating from $2,400 to $2,600 is justifie...",
-        "skeptic_counter": "Options positioning shows dealer short building\u2014typical setup for mean reversion. Support test at $2,350 likely before c...",
+        "top_narrative": "Geopolitical fragmentation keeps central banks defensive. Gold's percentage of reserves near historic lows\u2014accumulation ...",
+        "skeptic_counter": "Downtrend in USD has been the hidden driver. Once dollar stabilizes, gold loses 40-50% of recent move. Test $2,380 on DX...",
         "sentiment_by_round": [
-          76.0,
-          84.0,
-          84.0,
-          84.0,
-          84.0
+          72.0,
+          72.0,
+          72.0,
+          72.0,
+          72.0
         ],
         "agents": [
           {
             "name": "Macro Bull",
             "final_position": "BULLISH",
-            "confidence": 77,
+            "confidence": 69,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Rate cut cycle beginning in Q3 removes the final headwind. Historical correlation suggests 8-12% upside once Fed pivots."
+                "argument": "Central banks remain substantial accumulators despite elevated prices. Structural demand from reserve diversification drives gold above $2,450."
               },
               {
                 "round": 2,
@@ -2321,88 +2344,88 @@
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Rate cut cycle beginning in Q3 removes the final headwind. Historical correlation suggests 8-12% upside once Fed pivots. Maintaining bullish conviction."
+                "argument": "Geopolitical fragmentation keeps central banks defensive. Gold's percentage of reserves near historic lows\u2014accumulation theme intact. Maintaining bullish conviction."
               },
               {
                 "round": 4,
                 "position": "BULLISH",
-                "argument": "Central banks remain substantial accumulators despite elevated prices. Structural demand from reserve diversification drives gold above $2,450. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "argument": "Rate cut cycle beginning in Q3 removes the final headwind. Historical correlation suggests 8-12% upside once Fed pivots. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Real yields turning negative across developed markets create a tailwind. Gold rerating from $2,400 to $2,600 is justified on 2-3 year horizon. Final conviction: 77% bullish. Key trade trigger: break of resistance."
+                "argument": "Geopolitical fragmentation keeps central banks defensive. Gold's percentage of reserves near historic lows\u2014accumulation theme intact. Final conviction: 69% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Technical Bear",
-            "final_position": "BULLISH",
-            "confidence": 70,
+            "final_position": "NEUTRAL",
+            "confidence": 75,
             "rounds": [
               {
                 "round": 1,
-                "position": "BULLISH",
-                "argument": "Overbought conditions on the daily timeframe (RSI 72) and declining volume into strength. Volatility compression suggests a 3-5% pullback imminent."
+                "position": "NEUTRAL",
+                "argument": "Options positioning shows dealer short building\u2014typical setup for mean reversion. Support test at $2,350 likely before continuation."
               },
               {
                 "round": 2,
-                "position": "BULLISH",
-                "argument": "Resistance at $2,420 has rejected twice in three weeks. RSI divergence on 4H chart warns of exhaustion before new highs."
+                "position": "NEUTRAL",
+                "argument": "Options positioning shows dealer short building\u2014typical setup for mean reversion. Support test at $2,350 likely before continuation."
               },
               {
                 "round": 3,
-                "position": "BULLISH",
-                "argument": "Resistance at $2,420 has rejected twice in three weeks. RSI divergence on 4H chart warns of exhaustion before new highs. Maintaining bullish conviction."
+                "position": "NEUTRAL",
+                "argument": "Overbought conditions on the daily timeframe (RSI 72) and declining volume into strength. Volatility compression suggests a 3-5% pullback imminent. Balanced view warranted here."
               },
               {
                 "round": 4,
-                "position": "BULLISH",
-                "argument": "Options positioning shows dealer short building\u2014typical setup for mean reversion. Support test at $2,350 likely before continuation. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "position": "NEUTRAL",
+                "argument": "Downtrend in USD has been the hidden driver. Once dollar stabilizes, gold loses 40-50% of recent move. Test $2,380 on DXY stabilization. Stress test shows wide range of outcomes: -12% to +15% plausible."
               },
               {
                 "round": 5,
-                "position": "BULLISH",
-                "argument": "Options positioning shows dealer short building\u2014typical setup for mean reversion. Support test at $2,350 likely before continuation. Final conviction: 70% bullish. Key trade trigger: break of resistance."
+                "position": "NEUTRAL",
+                "argument": "Downtrend in USD has been the hidden driver. Once dollar stabilizes, gold loses 40-50% of recent move. Test $2,380 on DXY stabilization. Final conviction: 75% on balanced view. Monitor both directions."
               }
             ]
           },
           {
             "name": "Geopolitical Analyst",
-            "final_position": "NEUTRAL",
-            "confidence": 61,
+            "final_position": "BULLISH",
+            "confidence": 89,
             "rounds": [
               {
                 "round": 1,
-                "position": "NEUTRAL",
-                "argument": "Middle East tension escalation remains the biggest upside catalyst. Any Iran-Israel flare-up sends gold to $2,550+ immediately."
+                "position": "BULLISH",
+                "argument": "Sanctions regime becoming entrenched\u2014non-Western nations holding more gold is structural trend. BRICS dedollarization supports gold above $2,400."
               },
               {
                 "round": 2,
-                "position": "NEUTRAL",
+                "position": "BULLISH",
                 "argument": "Middle East tension escalation remains the biggest upside catalyst. Any Iran-Israel flare-up sends gold to $2,550+ immediately."
               },
               {
                 "round": 3,
-                "position": "NEUTRAL",
-                "argument": "Sanctions regime becoming entrenched\u2014non-Western nations holding more gold is structural trend. BRICS dedollarization supports gold above $2,400. Balanced view warranted here."
+                "position": "BULLISH",
+                "argument": "Sanctions regime becoming entrenched\u2014non-Western nations holding more gold is structural trend. BRICS dedollarization supports gold above $2,400. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "NEUTRAL",
-                "argument": "Middle East tension escalation remains the biggest upside catalyst. Any Iran-Israel flare-up sends gold to $2,550+ immediately. Stress test shows wide range of outcomes: -12% to +15% plausible."
+                "position": "BULLISH",
+                "argument": "Sanctions regime becoming entrenched\u2014non-Western nations holding more gold is structural trend. BRICS dedollarization supports gold above $2,400. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "NEUTRAL",
-                "argument": "Sanctions regime becoming entrenched\u2014non-Western nations holding more gold is structural trend. BRICS dedollarization supports gold above $2,400. Final conviction: 61% on balanced view. Monitor both directions."
+                "position": "BULLISH",
+                "argument": "Taiwan strait remains tinderbox. De-escalation could mean 5% pullback, but baseline assumption is continued elevated tensions supporting gold. Final conviction: 89% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Retail Sentiment",
             "final_position": "BULLISH",
-            "confidence": 78,
+            "confidence": 83,
             "rounds": [
               {
                 "round": 1,
@@ -2417,71 +2440,71 @@
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Geopolitical headlines dominating retail news cycles. Fear of conflict drives retail bid. When headlines fade, retail dumps positions quickly. Maintaining bullish conviction."
+                "argument": "Gold is the hot crowded trade right now. Everyone's grandma is asking their broker about gold ETFs. FOMO driving younger retail into GLD. Maintaining bullish conviction."
               },
               {
                 "round": 4,
                 "position": "BULLISH",
-                "argument": "Rate cut expectations have retail excited about inflation hedges. Gold fund flows positive for 8 weeks straight\u2014crowd energy strong. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "argument": "Social media sentiment on precious metals hitting 3-year highs. Retail momentum often precedes institutional rotation\u2014bullish signal. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Gold is the hot crowded trade right now. Everyone's grandma is asking their broker about gold ETFs. FOMO driving younger retail into GLD. Final conviction: 78% bullish. Key trade trigger: break of resistance."
+                "argument": "Social media sentiment on precious metals hitting 3-year highs. Retail momentum often precedes institutional rotation\u2014bullish signal. Final conviction: 83% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Contrarian",
-            "final_position": "NEUTRAL",
-            "confidence": 75,
+            "final_position": "BEARISH",
+            "confidence": 69,
             "rounds": [
               {
                 "round": 1,
                 "position": "BEARISH",
-                "argument": "Technical deterioration despite higher prices. Volume declining, breadth weakening. Early warning of mean reversion starting."
+                "argument": "Crowded long positioning suggests fade. Commercial hedgers still short, but small specs now massively long\u2014classic reversal setup."
               },
               {
                 "round": 2,
-                "position": "NEUTRAL",
-                "argument": "Macro Bull case priced in. If rates don't cut as aggressively as expected, gold falls 10%. Unlikely to get $2,600 print. However, near-term consolidation likely."
+                "position": "BEARISH",
+                "argument": "Crowded long positioning suggests fade. Commercial hedgers still short, but small specs now massively long\u2014classic reversal setup. However, near-term consolidation likely."
               },
               {
                 "round": 3,
-                "position": "NEUTRAL",
-                "argument": "Macro Bull case priced in. If rates don't cut as aggressively as expected, gold falls 10%. Unlikely to get $2,600 print. Balanced view warranted here."
+                "position": "BEARISH",
+                "argument": "Gold at multi-year highs after 12-month rally. Mean reversion would target $2,200-$2,250 within 6 months. Valuation stretched. Bearish thesis intact."
               },
               {
                 "round": 4,
-                "position": "NEUTRAL",
-                "argument": "Crowded long positioning suggests fade. Commercial hedgers still short, but small specs now massively long\u2014classic reversal setup. Stress test shows wide range of outcomes: -12% to +15% plausible."
+                "position": "BEARISH",
+                "argument": "Technical deterioration despite higher prices. Volume declining, breadth weakening. Early warning of mean reversion starting. Stress test upside: if sentiment shift occurs, resistance at +8%."
               },
               {
                 "round": 5,
-                "position": "NEUTRAL",
-                "argument": "Technical deterioration despite higher prices. Volume declining, breadth weakening. Early warning of mean reversion starting. Final conviction: 75% on balanced view. Monitor both directions."
+                "position": "BEARISH",
+                "argument": "Gold at multi-year highs after 12-month rally. Mean reversion would target $2,200-$2,250 within 6 months. Valuation stretched. Final conviction: 69% bearish. Key trade trigger: break of support."
               }
             ]
           },
           {
             "name": "Quant",
             "final_position": "BULLISH",
-            "confidence": 79,
+            "confidence": 80,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Historical correlation: gold rallies 73% of the time when real yields fall below -0.5%. Current regime matches Q3 2020 setup. Statistical edge favors long."
+                "argument": "90-day realized vol at 14% \u2014 below 1Y average of 18%. Low vol regimes historically precede large directional moves. Risk/reward skewed to upside."
               },
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Cross-asset signal: when DXY 30-day momentum turns negative AND VIX is above 20, gold has a 68% win rate over the following 30 days."
+                "argument": "Options market pricing 2% monthly move. Skew heavily toward calls. Systematic flows into gold ETFs historically front-run spot moves by 3-5 days."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Historical correlation: gold rallies 73% of the time when real yields fall below -0.5%. Current regime matches Q3 2020 setup. Statistical edge favors long. Maintaining bullish conviction."
+                "argument": "Cross-asset signal: when DXY 30-day momentum turns negative AND VIX is above 20, gold has a 68% win rate over the following 30 days. Maintaining bullish conviction."
               },
               {
                 "round": 4,
@@ -2491,39 +2514,39 @@
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "90-day realized vol at 14% \u2014 below 1Y average of 18%. Low vol regimes historically precede large directional moves. Risk/reward skewed to upside. Final conviction: 79% bullish. Key trade trigger: break of resistance."
+                "argument": "Cross-asset signal: when DXY 30-day momentum turns negative AND VIX is above 20, gold has a 68% win rate over the following 30 days. Final conviction: 80% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Risk Manager",
-            "final_position": "BULLISH",
-            "confidence": 79,
+            "final_position": "NEUTRAL",
+            "confidence": 66,
             "rounds": [
               {
                 "round": 1,
-                "position": "BULLISH",
-                "argument": "Tail risk scenario: coordinated G7 gold leasing to suppress prices during dollar crisis. Low probability (5%) but catastrophic. Size accordingly."
+                "position": "NEUTRAL",
+                "argument": "Correlation breakdown risk: gold-equity correlation has turned positive 3 times since 2000 during deleveraging events. Not a pure safe haven in crash scenarios."
               },
               {
                 "round": 2,
-                "position": "BULLISH",
-                "argument": "Primary risk: unexpected Fed hawkishness. If CPI prints above 3.5% twice consecutively, gold faces $150-200 headwind. Stop discipline at $2,320 critical."
+                "position": "NEUTRAL",
+                "argument": "Tail risk scenario: coordinated G7 gold leasing to suppress prices during dollar crisis. Low probability (5%) but catastrophic. Size accordingly."
               },
               {
                 "round": 3,
-                "position": "BULLISH",
-                "argument": "Tail risk scenario: coordinated G7 gold leasing to suppress prices during dollar crisis. Low probability (5%) but catastrophic. Size accordingly. Maintaining bullish conviction."
+                "position": "NEUTRAL",
+                "argument": "Correlation breakdown risk: gold-equity correlation has turned positive 3 times since 2000 during deleveraging events. Not a pure safe haven in crash scenarios. Balanced view warranted here."
               },
               {
                 "round": 4,
-                "position": "BULLISH",
-                "argument": "Primary risk: unexpected Fed hawkishness. If CPI prints above 3.5% twice consecutively, gold faces $150-200 headwind. Stop discipline at $2,320 critical. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "position": "NEUTRAL",
+                "argument": "Geopolitical risk premium currently $80-120/oz above fundamental value. Peace resolution would cause sharp unwinding. Risk-adjusted entry requires tight stops. Stress test shows wide range of outcomes: -12% to +15% plausible."
               },
               {
                 "round": 5,
-                "position": "BULLISH",
-                "argument": "Geopolitical risk premium currently $80-120/oz above fundamental value. Peace resolution would cause sharp unwinding. Risk-adjusted entry requires tight stops. Final conviction: 79% bullish. Key trade trigger: break of resistance."
+                "position": "NEUTRAL",
+                "argument": "Correlation breakdown risk: gold-equity correlation has turned positive 3 times since 2000 during deleveraging events. Not a pure safe haven in crash scenarios. Final conviction: 66% on balanced view. Monitor both directions."
               }
             ]
           }
@@ -2531,145 +2554,145 @@
       },
       "WTI": {
         "label": "WTI Crude",
-        "consensus_bullish_pct": 40.0,
-        "agents_bullish": 3,
-        "agents_bearish": 4,
+        "consensus_bullish_pct": 85.0,
+        "agents_bullish": 6,
+        "agents_bearish": 1,
         "agents_neutral": 0,
         "top_narrative": "Refinery margins remain healthy, supporting crude demand. Seasonal demand surge entering spring\u2014WTI likely to hold $75-$...",
-        "skeptic_counter": "Divergence between WTI and Brent widening. WTI technicals weakening while Brent holds firm. Mean reversion toward $76-$7...",
+        "skeptic_counter": "Chart pattern showing bearish engulfing. Sell signal on break below 20-day MA. $74 is next technical target. Final convi...",
         "sentiment_by_round": [
-          40.0,
-          40.0,
-          40.0,
-          40.0,
-          40.0
+          85.0,
+          85.0,
+          85.0,
+          85.0,
+          85.0
         ],
         "agents": [
           {
             "name": "Macro Bull",
-            "final_position": "BEARISH",
-            "confidence": 88,
+            "final_position": "BULLISH",
+            "confidence": 76,
             "rounds": [
               {
                 "round": 1,
-                "position": "BEARISH",
+                "position": "BULLISH",
                 "argument": "OPEC+ cuts holding strong. Supply tightness supports $80+ WTI through summer driving season and hurricane risk."
               },
               {
                 "round": 2,
-                "position": "BEARISH",
-                "argument": "Refinery margins remain healthy, supporting crude demand. Seasonal demand surge entering spring\u2014WTI likely to hold $75-$85 range."
+                "position": "BULLISH",
+                "argument": "Geopolitical risk in Red Sea keeps shipping costs elevated and supply uncertain. This premium justifies $80+ baseline."
               },
               {
                 "round": 3,
-                "position": "BEARISH",
-                "argument": "Chinese economic reopening continuing to drive demand. PMI data improving steadily. Asian crude flows north drive WTI to $85. Bearish thesis intact."
+                "position": "BULLISH",
+                "argument": "Chinese economic reopening continuing to drive demand. PMI data improving steadily. Asian crude flows north drive WTI to $85. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "BEARISH",
-                "argument": "OPEC+ cuts holding strong. Supply tightness supports $80+ WTI through summer driving season and hurricane risk. Stress test upside: if sentiment shift occurs, resistance at +8%."
+                "position": "BULLISH",
+                "argument": "Geopolitical risk in Red Sea keeps shipping costs elevated and supply uncertain. This premium justifies $80+ baseline. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "BEARISH",
-                "argument": "Refinery margins remain healthy, supporting crude demand. Seasonal demand surge entering spring\u2014WTI likely to hold $75-$85 range. Final conviction: 88% bearish. Key trade trigger: break of support."
+                "position": "BULLISH",
+                "argument": "Refinery margins remain healthy, supporting crude demand. Seasonal demand surge entering spring\u2014WTI likely to hold $75-$85 range. Final conviction: 76% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Technical Bear",
             "final_position": "BULLISH",
-            "confidence": 83,
+            "confidence": 76,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Resistance at $82.50 has become a ceiling. Three failed breaks in past four weeks. Breakdown below $78 targets $74 support."
+                "argument": "Chart pattern showing bearish engulfing. Sell signal on break below 20-day MA. $74 is next technical target."
               },
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Volume declining into recent rallies. MACD rolling over on daily chart. Lower high setup\u2014pullback to $75 before continuation. This pullback presents opportunity."
+                "argument": "Resistance at $82.50 has become a ceiling. Three failed breaks in past four weeks. Breakdown below $78 targets $74 support."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Chart pattern showing bearish engulfing. Sell signal on break below 20-day MA. $74 is next technical target. Maintaining bullish conviction."
+                "argument": "Divergence between WTI and Brent widening. WTI technicals weakening while Brent holds firm. Mean reversion toward $76-$77 likely. Maintaining bullish conviction."
               },
               {
                 "round": 4,
                 "position": "BULLISH",
-                "argument": "Resistance at $82.50 has become a ceiling. Three failed breaks in past four weeks. Breakdown below $78 targets $74 support. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "argument": "Divergence between WTI and Brent widening. WTI technicals weakening while Brent holds firm. Mean reversion toward $76-$77 likely. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Divergence between WTI and Brent widening. WTI technicals weakening while Brent holds firm. Mean reversion toward $76-$77 likely. Final conviction: 83% bullish. Key trade trigger: break of resistance."
+                "argument": "Chart pattern showing bearish engulfing. Sell signal on break below 20-day MA. $74 is next technical target. Final conviction: 76% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Geopolitical Analyst",
-            "final_position": "BEARISH",
-            "confidence": 74,
+            "final_position": "BULLISH",
+            "confidence": 84,
             "rounds": [
               {
                 "round": 1,
-                "position": "BEARISH",
-                "argument": "Houthi attacks remain unpredictable but periodic. Risk premium of $3-4/bbl justified until Red Sea stabilizes."
+                "position": "BULLISH",
+                "argument": "Iran nuclear talks at impasse\u2014sanctions regime holding. Any breakthrough removes significant supply uncertainty. But status quo supports crude."
               },
               {
                 "round": 2,
-                "position": "BEARISH",
-                "argument": "Gaza conflict could spread to broader regional conflagration. Oil markets will price 10-15% premium if Iran-Israel escalates."
+                "position": "BULLISH",
+                "argument": "Russia production holding despite sanctions. Venezuelan output still capped. North Sea maintenance schedules support supply tightness."
               },
               {
                 "round": 3,
-                "position": "BEARISH",
-                "argument": "Gaza conflict could spread to broader regional conflagration. Oil markets will price 10-15% premium if Iran-Israel escalates. Bearish thesis intact."
+                "position": "BULLISH",
+                "argument": "Gaza conflict could spread to broader regional conflagration. Oil markets will price 10-15% premium if Iran-Israel escalates. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "BEARISH",
-                "argument": "Iran nuclear talks at impasse\u2014sanctions regime holding. Any breakthrough removes significant supply uncertainty. But status quo supports crude. Stress test upside: if sentiment shift occurs, resistance at +8%."
+                "position": "BULLISH",
+                "argument": "Gaza conflict could spread to broader regional conflagration. Oil markets will price 10-15% premium if Iran-Israel escalates. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "BEARISH",
-                "argument": "Iran nuclear talks at impasse\u2014sanctions regime holding. Any breakthrough removes significant supply uncertainty. But status quo supports crude. Final conviction: 74% bearish. Key trade trigger: break of support."
+                "position": "BULLISH",
+                "argument": "Russia production holding despite sanctions. Venezuelan output still capped. North Sea maintenance schedules support supply tightness. Final conviction: 84% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Retail Sentiment",
             "final_position": "BULLISH",
-            "confidence": 68,
+            "confidence": 71,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Oil stock seasonality strong heading into summer. Retail rotating into energy sector. Momentum trade still intact."
+                "argument": "Crude rallies getting headlines. Retail finally talking about oil again after 2 years of ignoring it. Momentum building."
               },
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Crude rallies getting headlines. Retail finally talking about oil again after 2 years of ignoring it. Momentum building. This pullback presents opportunity."
+                "argument": "Gasoline prices at pump ticking up. Consumer anxiety returning. Could trigger demand destruction if WTI stays $80+."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Shipping companies and airlines raising guidance. Retail noticing. Crowded long positioning in oil ETFs hitting 6-month highs. Maintaining bullish conviction."
+                "argument": "Oil stock seasonality strong heading into summer. Retail rotating into energy sector. Momentum trade still intact. Maintaining bullish conviction."
               },
               {
                 "round": 4,
                 "position": "BULLISH",
-                "argument": "Oil stock seasonality strong heading into summer. Retail rotating into energy sector. Momentum trade still intact. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "argument": "Crude rallies getting headlines. Retail finally talking about oil again after 2 years of ignoring it. Momentum building. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Shipping companies and airlines raising guidance. Retail noticing. Crowded long positioning in oil ETFs hitting 6-month highs. Final conviction: 68% bullish. Key trade trigger: break of resistance."
+                "argument": "Oil stock seasonality strong heading into summer. Retail rotating into energy sector. Momentum trade still intact. Final conviction: 71% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
@@ -2681,34 +2704,34 @@
               {
                 "round": 1,
                 "position": "BEARISH",
-                "argument": "Geopolitical risk premium gets repriced lower when conflict doesn't escalate. Bets on Middle East war are losing trades."
+                "argument": "Refinery runs declining\u2014demand really weakening. Market ignoring bearish demand signals. Test $74-$75 imminent."
               },
               {
                 "round": 2,
                 "position": "BEARISH",
-                "argument": "Everyone is bullish crude. OPEC cuts already priced in. Supply destruction from recession would hit demand anyway."
+                "argument": "Demand destruction risk underestimated. If US recession hits, crude cracks to $60. Currently no buffer for bad macro data. However, near-term consolidation likely."
               },
               {
                 "round": 3,
                 "position": "BEARISH",
-                "argument": "Geopolitical risk premium gets repriced lower when conflict doesn't escalate. Bets on Middle East war are losing trades. Bearish thesis intact."
+                "argument": "Refinery runs declining\u2014demand really weakening. Market ignoring bearish demand signals. Test $74-$75 imminent. Bearish thesis intact."
               },
               {
                 "round": 4,
                 "position": "BEARISH",
-                "argument": "Geopolitical risk premium gets repriced lower when conflict doesn't escalate. Bets on Middle East war are losing trades. Stress test upside: if sentiment shift occurs, resistance at +8%."
+                "argument": "Refinery runs declining\u2014demand really weakening. Market ignoring bearish demand signals. Test $74-$75 imminent. Stress test upside: if sentiment shift occurs, resistance at +8%."
               },
               {
                 "round": 5,
                 "position": "BEARISH",
-                "argument": "Everyone is bullish crude. OPEC cuts already priced in. Supply destruction from recession would hit demand anyway. Final conviction: 85% bearish. Key trade trigger: break of support."
+                "argument": "Demand destruction risk underestimated. If US recession hits, crude cracks to $60. Currently no buffer for bad macro data. Final conviction: 85% bearish. Key trade trigger: break of support."
               }
             ]
           },
           {
             "name": "Quant",
             "final_position": "BULLISH",
-            "confidence": 70,
+            "confidence": 84,
             "rounds": [
               {
                 "round": 1,
@@ -2718,54 +2741,54 @@
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "EIA inventory draw of 3.8M bbls vs expectations of 1.2M. 3-week trend of beats. Statistical momentum building. This pullback presents opportunity."
+                "argument": "CTA positioning at -2 sigma vs 1Y mean. Systematic shorts vulnerable to squeeze. Every $2 rally above $80 triggers estimated $3.2B in buybacks."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Seasonal pattern: WTI averages +4.2% in April over 20Y history. Refinery turnaround season reducing crude demand \u2014 but gasoline crack spread expanding. Maintaining bullish conviction."
+                "argument": "WTI-Brent spread compression suggests US export pressure building. SPR at 40-year low limits government buffer. Supply-side statistical edge. Maintaining bullish conviction."
               },
               {
                 "round": 4,
                 "position": "BULLISH",
-                "argument": "Seasonal pattern: WTI averages +4.2% in April over 20Y history. Refinery turnaround season reducing crude demand \u2014 but gasoline crack spread expanding. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "argument": "EIA inventory draw of 3.8M bbls vs expectations of 1.2M. 3-week trend of beats. Statistical momentum building. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Seasonal pattern: WTI averages +4.2% in April over 20Y history. Refinery turnaround season reducing crude demand \u2014 but gasoline crack spread expanding. Final conviction: 70% bullish. Key trade trigger: break of resistance."
+                "argument": "Seasonal pattern: WTI averages +4.2% in April over 20Y history. Refinery turnaround season reducing crude demand \u2014 but gasoline crack spread expanding. Final conviction: 84% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Risk Manager",
-            "final_position": "BEARISH",
-            "confidence": 70,
+            "final_position": "BULLISH",
+            "confidence": 76,
             "rounds": [
               {
                 "round": 1,
-                "position": "BEARISH",
-                "argument": "Contango structure building \u2014 suggests market sees near-term oversupply. Rolling costs erode long positions in futures. Prefer spot exposure if available."
+                "position": "BULLISH",
+                "argument": "Demand destruction risk: if WTI sustains above $90, historical evidence shows airline/trucking demand contracts within 90 days. Self-limiting rally."
               },
               {
                 "round": 2,
-                "position": "BEARISH",
-                "argument": "OPEC+ compliance risk: Libya, Kazakhstan, Iraq historically over-produce. 20% probability of compliance failure adding 500K bbl/day supply overhang."
+                "position": "BULLISH",
+                "argument": "Demand destruction risk: if WTI sustains above $90, historical evidence shows airline/trucking demand contracts within 90 days. Self-limiting rally."
               },
               {
                 "round": 3,
-                "position": "BEARISH",
-                "argument": "Demand destruction risk: if WTI sustains above $90, historical evidence shows airline/trucking demand contracts within 90 days. Self-limiting rally. Bearish thesis intact."
+                "position": "BULLISH",
+                "argument": "OPEC+ compliance risk: Libya, Kazakhstan, Iraq historically over-produce. 20% probability of compliance failure adding 500K bbl/day supply overhang. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "BEARISH",
-                "argument": "Demand destruction risk: if WTI sustains above $90, historical evidence shows airline/trucking demand contracts within 90 days. Self-limiting rally. Stress test upside: if sentiment shift occurs, resistance at +8%."
+                "position": "BULLISH",
+                "argument": "Contango structure building \u2014 suggests market sees near-term oversupply. Rolling costs erode long positions in futures. Prefer spot exposure if available. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "BEARISH",
-                "argument": "OPEC+ compliance risk: Libya, Kazakhstan, Iraq historically over-produce. 20% probability of compliance failure adding 500K bbl/day supply overhang. Final conviction: 70% bearish. Key trade trigger: break of support."
+                "position": "BULLISH",
+                "argument": "Demand destruction risk: if WTI sustains above $90, historical evidence shows airline/trucking demand contracts within 90 days. Self-limiting rally. Final conviction: 76% bullish. Key trade trigger: break of resistance."
               }
             ]
           }
@@ -2773,71 +2796,71 @@
       },
       "SPX": {
         "label": "S&P 500",
-        "consensus_bullish_pct": 80.0,
+        "consensus_bullish_pct": 84.0,
         "agents_bullish": 5,
-        "agents_bearish": 1,
-        "agents_neutral": 1,
+        "agents_bearish": 0,
+        "agents_neutral": 2,
         "top_narrative": "Valuation reset lower in 2024 created opportunity. Now you're paying 20x for 8% growth. Still cheap relative to bonds at...",
-        "skeptic_counter": "Distribution days accumulating. Chart pattern suggests pullback to 5,250-5,300 zone on any macro headline. Final convict...",
+        "skeptic_counter": "Overbought conditions on multiple timeframes. 5% pullback would be healthy. Any miss in earnings triggers 8-10% correcti...",
         "sentiment_by_round": [
-          75.0,
-          80.0,
-          80.0,
-          80.0,
-          80.0
+          68.0,
+          84.0,
+          84.0,
+          84.0,
+          84.0
         ],
         "agents": [
           {
             "name": "Macro Bull",
             "final_position": "BULLISH",
-            "confidence": 82,
+            "confidence": 67,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Soft landing scenario now the consensus. Fed will cut rates in Q3. Risk-off premium should decompress. S&P 5,500+ target."
+                "argument": "Valuation reset lower in 2024 created opportunity. Now you're paying 20x for 8% growth. Still cheap relative to bonds at 4% risk-free."
               },
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Passive flows and buyback calendar strong through Q2. Corporate America still confident on growth. Bid under equities intact."
+                "argument": "Valuation reset lower in 2024 created opportunity. Now you're paying 20x for 8% growth. Still cheap relative to bonds at 4% risk-free."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Earnings growth accelerating. Tech mega-caps showing operating leverage. 2026 PEG ratio justified given growth profile. Maintaining bullish conviction."
+                "argument": "Valuation reset lower in 2024 created opportunity. Now you're paying 20x for 8% growth. Still cheap relative to bonds at 4% risk-free. Maintaining bullish conviction."
               },
               {
                 "round": 4,
                 "position": "BULLISH",
-                "argument": "Passive flows and buyback calendar strong through Q2. Corporate America still confident on growth. Bid under equities intact. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "argument": "Valuation reset lower in 2024 created opportunity. Now you're paying 20x for 8% growth. Still cheap relative to bonds at 4% risk-free. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Valuation reset lower in 2024 created opportunity. Now you're paying 20x for 8% growth. Still cheap relative to bonds at 4% risk-free. Final conviction: 82% bullish. Key trade trigger: break of resistance."
+                "argument": "Valuation reset lower in 2024 created opportunity. Now you're paying 20x for 8% growth. Still cheap relative to bonds at 4% risk-free. Final conviction: 67% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Technical Bear",
             "final_position": "BULLISH",
-            "confidence": 78,
+            "confidence": 69,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Overbought conditions on multiple timeframes. 5% pullback would be healthy. Any miss in earnings triggers 8-10% correction."
+                "argument": "Resistance at 5,500 has been tested twice with no follow-through. VIX compression near 12 year lows\u2014complacency warning."
               },
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Distribution days accumulating. Chart pattern suggests pullback to 5,250-5,300 zone on any macro headline."
+                "argument": "Overbought conditions on multiple timeframes. 5% pullback would be healthy. Any miss in earnings triggers 8-10% correction."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Overbought conditions on multiple timeframes. 5% pullback would be healthy. Any miss in earnings triggers 8-10% correction. Maintaining bullish conviction."
+                "argument": "Resistance at 5,500 has been tested twice with no follow-through. VIX compression near 12 year lows\u2014complacency warning. Maintaining bullish conviction."
               },
               {
                 "round": 4,
@@ -2847,46 +2870,46 @@
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Distribution days accumulating. Chart pattern suggests pullback to 5,250-5,300 zone on any macro headline. Final conviction: 78% bullish. Key trade trigger: break of resistance."
+                "argument": "Overbought conditions on multiple timeframes. 5% pullback would be healthy. Any miss in earnings triggers 8-10% correction. Final conviction: 69% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Geopolitical Analyst",
-            "final_position": "BULLISH",
-            "confidence": 73,
+            "final_position": "NEUTRAL",
+            "confidence": 56,
             "rounds": [
               {
                 "round": 1,
-                "position": "BULLISH",
-                "argument": "Equity risk premium too low given geopolitical fragmentation. Taiwan, Ukraine, Middle East all elevated. Should be trading lower."
-              },
-              {
-                "round": 2,
-                "position": "BULLISH",
+                "position": "BEARISH",
                 "argument": "Rates market pricing zero recession risk. Any conflict shock could flip sentiment fast. Better to be defensive now."
               },
               {
+                "round": 2,
+                "position": "NEUTRAL",
+                "argument": "Rates market pricing zero recession risk. Any conflict shock could flip sentiment fast. Better to be defensive now. However, near-term consolidation likely."
+              },
+              {
                 "round": 3,
-                "position": "BULLISH",
-                "argument": "Sanctions regime hurting Tech supply chains but market ignoring. Semiconductor export restrictions becoming structural headwind. Maintaining bullish conviction."
+                "position": "NEUTRAL",
+                "argument": "China tensions simmering. Tech sector vulnerability to Taiwan escalation is asymmetric. Equity hedge warranted. Balanced view warranted here."
               },
               {
                 "round": 4,
-                "position": "BULLISH",
-                "argument": "Rates market pricing zero recession risk. Any conflict shock could flip sentiment fast. Better to be defensive now. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "position": "NEUTRAL",
+                "argument": "Equity risk premium too low given geopolitical fragmentation. Taiwan, Ukraine, Middle East all elevated. Should be trading lower. Stress test shows wide range of outcomes: -12% to +15% plausible."
               },
               {
                 "round": 5,
-                "position": "BULLISH",
-                "argument": "Rates market pricing zero recession risk. Any conflict shock could flip sentiment fast. Better to be defensive now. Final conviction: 73% bullish. Key trade trigger: break of resistance."
+                "position": "NEUTRAL",
+                "argument": "China tensions simmering. Tech sector vulnerability to Taiwan escalation is asymmetric. Equity hedge warranted. Final conviction: 56% on balanced view. Monitor both directions."
               }
             ]
           },
           {
             "name": "Retail Sentiment",
             "final_position": "BULLISH",
-            "confidence": 70,
+            "confidence": 86,
             "rounds": [
               {
                 "round": 1,
@@ -2896,12 +2919,12 @@
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Robo advisors and 401k flows pushing passive money into top holdings. Liquidity for trash names has disappeared."
+                "argument": "After two years of losses, retail finally bullish again. Capitulation bottom was in. New rally leg should attract more buyers."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Financial influencers pounding the table on Tech AI narrative. Retail momentum trade overdone. Correction coming. Maintaining bullish conviction."
+                "argument": "After two years of losses, retail finally bullish again. Capitulation bottom was in. New rally leg should attract more buyers. Maintaining bullish conviction."
               },
               {
                 "round": 4,
@@ -2911,78 +2934,78 @@
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Retail FOMO on mega-cap stocks reaching fever pitch. Everyone loaded up on NVDA, MSFT, TSLA. Breadth collapse reflects crowding. Final conviction: 70% bullish. Key trade trigger: break of resistance."
+                "argument": "Robo advisors and 401k flows pushing passive money into top holdings. Liquidity for trash names has disappeared. Final conviction: 86% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Contrarian",
-            "final_position": "BEARISH",
-            "confidence": 83,
+            "final_position": "NEUTRAL",
+            "confidence": 51,
             "rounds": [
               {
                 "round": 1,
                 "position": "BEARISH",
-                "argument": "If earnings disappoint even slightly, multiple compression takes S&P 10-12% lower. Valuation assumes perfection. Risky near highs."
+                "argument": "Margin debt elevated again. Leverage will be forced to unwind on any volatility spike. Crash risk elevated."
               },
               {
                 "round": 2,
-                "position": "BEARISH",
-                "argument": "Margin debt elevated again. Leverage will be forced to unwind on any volatility spike. Crash risk elevated. However, near-term consolidation likely."
+                "position": "NEUTRAL",
+                "argument": "Sentiment indicators suggest fade. Put/call ratios at extremes. Everyone bullish. Classic reversal setup. S&P 5,200 target. However, near-term consolidation likely."
               },
               {
                 "round": 3,
-                "position": "BEARISH",
-                "argument": "Sentiment indicators suggest fade. Put/call ratios at extremes. Everyone bullish. Classic reversal setup. S&P 5,200 target. Bearish thesis intact."
+                "position": "NEUTRAL",
+                "argument": "Margin debt elevated again. Leverage will be forced to unwind on any volatility spike. Crash risk elevated. Balanced view warranted here."
               },
               {
                 "round": 4,
-                "position": "BEARISH",
-                "argument": "If earnings disappoint even slightly, multiple compression takes S&P 10-12% lower. Valuation assumes perfection. Risky near highs. Stress test upside: if sentiment shift occurs, resistance at +8%."
+                "position": "NEUTRAL",
+                "argument": "If earnings disappoint even slightly, multiple compression takes S&P 10-12% lower. Valuation assumes perfection. Risky near highs. Stress test shows wide range of outcomes: -12% to +15% plausible."
               },
               {
                 "round": 5,
-                "position": "BEARISH",
-                "argument": "Margin debt elevated again. Leverage will be forced to unwind on any volatility spike. Crash risk elevated. Final conviction: 83% bearish. Key trade trigger: break of support."
+                "position": "NEUTRAL",
+                "argument": "Sentiment indicators suggest fade. Put/call ratios at extremes. Everyone bullish. Classic reversal setup. S&P 5,200 target. Final conviction: 51% on balanced view. Monitor both directions."
               }
             ]
           },
           {
             "name": "Quant",
-            "final_position": "NEUTRAL",
-            "confidence": 52,
+            "final_position": "BULLISH",
+            "confidence": 77,
             "rounds": [
               {
                 "round": 1,
-                "position": "BEARISH",
-                "argument": "Systematic positioning: CTA exposure near max long. Risk parity funds at high equity weight. Any vol spike triggers mechanical de-risking."
+                "position": "BULLISH",
+                "argument": "Earnings revision breadth at -15%. Forward P/E at 21x \u2014 1 SD above 20Y mean. Rate-adjusted valuation (equity risk premium) at 15Y low."
               },
               {
                 "round": 2,
-                "position": "NEUTRAL",
-                "argument": "Earnings revision breadth at -15%. Forward P/E at 21x \u2014 1 SD above 20Y mean. Rate-adjusted valuation (equity risk premium) at 15Y low. However, near-term consolidation likely."
+                "position": "BULLISH",
+                "argument": "Earnings revision breadth at -15%. Forward P/E at 21x \u2014 1 SD above 20Y mean. Rate-adjusted valuation (equity risk premium) at 15Y low."
               },
               {
                 "round": 3,
-                "position": "NEUTRAL",
-                "argument": "Earnings revision breadth at -15%. Forward P/E at 21x \u2014 1 SD above 20Y mean. Rate-adjusted valuation (equity risk premium) at 15Y low. Balanced view warranted here."
+                "position": "BULLISH",
+                "argument": "Breadth deteriorating: only 38% of S&P 500 components above 50-day MA. Historical analog: when breadth falls below 40% mid-bull, index corrects 8-12% before resuming. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "NEUTRAL",
-                "argument": "Systematic positioning: CTA exposure near max long. Risk parity funds at high equity weight. Any vol spike triggers mechanical de-risking. Stress test shows wide range of outcomes: -12% to +15% plausible."
+                "position": "BULLISH",
+                "argument": "Breadth deteriorating: only 38% of S&P 500 components above 50-day MA. Historical analog: when breadth falls below 40% mid-bull, index corrects 8-12% before resuming. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "NEUTRAL",
-                "argument": "Put/call ratio collapsed to 0.65. Extreme complacency historically precedes 5-8% corrections within 30 days. Vol surface pricing in continued calm. Final conviction: 52% on balanced view. Monitor both directions."
+                "position": "BULLISH",
+                "argument": "Breadth deteriorating: only 38% of S&P 500 components above 50-day MA. Historical analog: when breadth falls below 40% mid-bull, index corrects 8-12% before resuming. Final conviction: 77% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Risk Manager",
             "final_position": "BULLISH",
-            "confidence": 65,
+            "confidence": 71,
             "rounds": [
               {
                 "round": 1,
@@ -2992,12 +3015,12 @@
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Concentration risk: top 10 names = 35% of index. If any 2-3 miss earnings, index impact outsized vs historical norms. Earnings season binary risk."
+                "argument": "Credit spread early warning: HY spreads widening 50bps over 30 days historically precedes equity correction by 4-6 weeks. Monitor IG and HY spreads."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Liquidity risk: market depth in S&P futures at 40% of pre-2022 levels. Thin markets amplify moves. Gap risk elevated on macro surprises. Maintaining bullish conviction."
+                "argument": "Credit spread early warning: HY spreads widening 50bps over 30 days historically precedes equity correction by 4-6 weeks. Monitor IG and HY spreads. Maintaining bullish conviction."
               },
               {
                 "round": 4,
@@ -3007,7 +3030,7 @@
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Credit spread early warning: HY spreads widening 50bps over 30 days historically precedes equity correction by 4-6 weeks. Monitor IG and HY spreads. Final conviction: 65% bullish. Key trade trigger: break of resistance."
+                "argument": "Credit spread early warning: HY spreads widening 50bps over 30 days historically precedes equity correction by 4-6 weeks. Monitor IG and HY spreads. Final conviction: 71% bullish. Key trade trigger: break of resistance."
               }
             ]
           }
@@ -3015,194 +3038,194 @@
       },
       "NASDAQ": {
         "label": "NASDAQ",
-        "consensus_bullish_pct": 46.0,
-        "agents_bullish": 2,
+        "consensus_bullish_pct": 62.0,
+        "agents_bullish": 4,
         "agents_bearish": 2,
-        "agents_neutral": 3,
-        "top_narrative": "AI adoption accelerating. Cloud capex cycles supporting mega-cap Tech profitability. Next 3-5 years look strong. Final c...",
-        "skeptic_counter": "QQQ options show dealer short build. Options market positioning typical of mean reversion. 5-7% pullback likely. Final c...",
+        "agents_neutral": 1,
+        "top_narrative": "Energy transition and EV ramps creating secular tailwinds. Battery tech, semiconductors, autonomous driving\u2014all driving ...",
+        "skeptic_counter": "Semiconductor index rolling over despite chip strength narrative. SOX index lagging Nasdaq significantly. Breadth deteri...",
         "sentiment_by_round": [
-          59.0,
-          46.0,
-          46.0,
-          46.0,
-          46.0
+          55.0,
+          62.0,
+          62.0,
+          62.0,
+          62.0
         ],
         "agents": [
           {
             "name": "Macro Bull",
-            "final_position": "BEARISH",
-            "confidence": 87,
+            "final_position": "BULLISH",
+            "confidence": 70,
             "rounds": [
               {
                 "round": 1,
-                "position": "BEARISH",
-                "argument": "Fed pivot to cutting rates is Nasdaq tailor-made. Growth stocks outperform after rate cuts. 2026 could be a screamer."
+                "position": "BULLISH",
+                "argument": "Energy transition and EV ramps creating secular tailwinds. Battery tech, semiconductors, autonomous driving\u2014all driving Tech upside."
               },
               {
                 "round": 2,
-                "position": "BEARISH",
-                "argument": "Fed pivot to cutting rates is Nasdaq tailor-made. Growth stocks outperform after rate cuts. 2026 could be a screamer. However, near-term consolidation likely."
+                "position": "BULLISH",
+                "argument": "AI adoption accelerating. Cloud capex cycles supporting mega-cap Tech profitability. Next 3-5 years look strong."
               },
               {
                 "round": 3,
-                "position": "BEARISH",
-                "argument": "AI adoption accelerating. Cloud capex cycles supporting mega-cap Tech profitability. Next 3-5 years look strong. Bearish thesis intact."
+                "position": "BULLISH",
+                "argument": "Energy transition and EV ramps creating secular tailwinds. Battery tech, semiconductors, autonomous driving\u2014all driving Tech upside. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "BEARISH",
-                "argument": "Valuations reflect genuine technology revolution. Software margins 40-50% higher than historical average. Quality premium warranted. Stress test upside: if sentiment shift occurs, resistance at +8%."
+                "position": "BULLISH",
+                "argument": "Fed pivot to cutting rates is Nasdaq tailor-made. Growth stocks outperform after rate cuts. 2026 could be a screamer. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "BEARISH",
-                "argument": "AI adoption accelerating. Cloud capex cycles supporting mega-cap Tech profitability. Next 3-5 years look strong. Final conviction: 87% bearish. Key trade trigger: break of support."
+                "position": "BULLISH",
+                "argument": "Energy transition and EV ramps creating secular tailwinds. Battery tech, semiconductors, autonomous driving\u2014all driving Tech upside. Final conviction: 70% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Technical Bear",
-            "final_position": "BULLISH",
+            "final_position": "BEARISH",
             "confidence": 86,
             "rounds": [
               {
                 "round": 1,
-                "position": "BULLISH",
-                "argument": "Nasdaq chart shows topping behavior. Lower highs on daily despite higher closes. Deteriorating momentum setup."
-              },
-              {
-                "round": 2,
-                "position": "BULLISH",
+                "position": "BEARISH",
                 "argument": "Resistance at 18,500 has failed twice. Next test likely to break down toward 17,800-18,000 support zone."
               },
               {
+                "round": 2,
+                "position": "BEARISH",
+                "argument": "Nasdaq chart shows topping behavior. Lower highs on daily despite higher closes. Deteriorating momentum setup. However, near-term consolidation likely."
+              },
+              {
                 "round": 3,
-                "position": "BULLISH",
-                "argument": "Nasdaq chart shows topping behavior. Lower highs on daily despite higher closes. Deteriorating momentum setup. Maintaining bullish conviction."
+                "position": "BEARISH",
+                "argument": "Nasdaq chart shows topping behavior. Lower highs on daily despite higher closes. Deteriorating momentum setup. Bearish thesis intact."
               },
               {
                 "round": 4,
-                "position": "BULLISH",
-                "argument": "Resistance at 18,500 has failed twice. Next test likely to break down toward 17,800-18,000 support zone. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "position": "BEARISH",
+                "argument": "Semiconductor index rolling over despite chip strength narrative. SOX index lagging Nasdaq significantly. Breadth deteriorating. Stress test upside: if sentiment shift occurs, resistance at +8%."
               },
               {
                 "round": 5,
-                "position": "BULLISH",
-                "argument": "QQQ options show dealer short build. Options market positioning typical of mean reversion. 5-7% pullback likely. Final conviction: 86% bullish. Key trade trigger: break of resistance."
+                "position": "BEARISH",
+                "argument": "Semiconductor index rolling over despite chip strength narrative. SOX index lagging Nasdaq significantly. Breadth deteriorating. Final conviction: 86% bearish. Key trade trigger: break of support."
               }
             ]
           },
           {
             "name": "Geopolitical Analyst",
-            "final_position": "NEUTRAL",
+            "final_position": "BULLISH",
             "confidence": 72,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Chip export restrictions already baked in but could tighten further. Tech supply chains need diversification that takes years."
+                "argument": "Military tensions create secular Tech demand (defense spending). But short-term headline risk remains asymmetric to upside."
               },
               {
                 "round": 2,
-                "position": "NEUTRAL",
-                "argument": "Cyber war risk elevated. Power grid attacks, data breaches could spike volatility. Tech hardware unaffected but sentiment fragile."
+                "position": "BULLISH",
+                "argument": "Chip export restrictions already baked in but could tighten further. Tech supply chains need diversification that takes years."
               },
               {
                 "round": 3,
-                "position": "NEUTRAL",
-                "argument": "Chip export restrictions already baked in but could tighten further. Tech supply chains need diversification that takes years. Balanced view warranted here."
+                "position": "BULLISH",
+                "argument": "Military tensions create secular Tech demand (defense spending). But short-term headline risk remains asymmetric to upside. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "NEUTRAL",
-                "argument": "Military tensions create secular Tech demand (defense spending). But short-term headline risk remains asymmetric to upside. Stress test shows wide range of outcomes: -12% to +15% plausible."
+                "position": "BULLISH",
+                "argument": "Military tensions create secular Tech demand (defense spending). But short-term headline risk remains asymmetric to upside. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "NEUTRAL",
-                "argument": "Military tensions create secular Tech demand (defense spending). But short-term headline risk remains asymmetric to upside. Final conviction: 72% on balanced view. Monitor both directions."
+                "position": "BULLISH",
+                "argument": "Military tensions create secular Tech demand (defense spending). But short-term headline risk remains asymmetric to upside. Final conviction: 72% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Retail Sentiment",
-            "final_position": "NEUTRAL",
-            "confidence": 71,
+            "final_position": "BEARISH",
+            "confidence": 76,
             "rounds": [
               {
                 "round": 1,
-                "position": "NEUTRAL",
-                "argument": "Fear of missing out on AI rally is driving retail cash into QQQ. This is crowded but momentum can persist longer."
+                "position": "BEARISH",
+                "argument": "Social media sentiment on meme stocks rebounding. Retail risk appetite returning. Could run to 19,000+ on momentum alone."
               },
               {
                 "round": 2,
-                "position": "NEUTRAL",
-                "argument": "AI hype driving retail into Tech again after the losses of 2022. Everyone believes Nvidia, Tesla, Broadcom are going to 10x."
+                "position": "BEARISH",
+                "argument": "AI hype driving retail into Tech again after the losses of 2022. Everyone believes Nvidia, Tesla, Broadcom are going to 10x. However, near-term consolidation likely."
               },
               {
                 "round": 3,
-                "position": "NEUTRAL",
-                "argument": "Fear of missing out on AI rally is driving retail cash into QQQ. This is crowded but momentum can persist longer. Balanced view warranted here."
+                "position": "BEARISH",
+                "argument": "Social media sentiment on meme stocks rebounding. Retail risk appetite returning. Could run to 19,000+ on momentum alone. Bearish thesis intact."
               },
               {
                 "round": 4,
-                "position": "NEUTRAL",
-                "argument": "Options market showing retail buying call spreads. New retail enthusiasm for Tech could extend rally meaningfully. Stress test shows wide range of outcomes: -12% to +15% plausible."
+                "position": "BEARISH",
+                "argument": "Options market showing retail buying call spreads. New retail enthusiasm for Tech could extend rally meaningfully. Stress test upside: if sentiment shift occurs, resistance at +8%."
               },
               {
                 "round": 5,
-                "position": "NEUTRAL",
-                "argument": "Social media sentiment on meme stocks rebounding. Retail risk appetite returning. Could run to 19,000+ on momentum alone. Final conviction: 71% on balanced view. Monitor both directions."
+                "position": "BEARISH",
+                "argument": "AI hype driving retail into Tech again after the losses of 2022. Everyone believes Nvidia, Tesla, Broadcom are going to 10x. Final conviction: 76% bearish. Key trade trigger: break of support."
               }
             ]
           },
           {
             "name": "Contrarian",
-            "final_position": "BEARISH",
-            "confidence": 90,
+            "final_position": "NEUTRAL",
+            "confidence": 64,
             "rounds": [
               {
                 "round": 1,
                 "position": "BEARISH",
-                "argument": "AI capex cycle unsustainable without proof of ROI. If mega-cap tech fails to monetize AI, 40% downside comes fast."
+                "argument": "Tech valuations still expensive even after rally. Paying 30x earnings for 10% growth is not attractive at this rate of return."
               },
               {
                 "round": 2,
-                "position": "BEARISH",
-                "argument": "Tech valuations still expensive even after rally. Paying 30x earnings for 10% growth is not attractive at this rate of return. However, near-term consolidation likely."
+                "position": "NEUTRAL",
+                "argument": "Mega-cap Tech dominance leads to concentration risk. When rotation happens, it will be violent. Short Nasdaq, long small caps. However, near-term consolidation likely."
               },
               {
                 "round": 3,
-                "position": "BEARISH",
-                "argument": "AI capex cycle unsustainable without proof of ROI. If mega-cap tech fails to monetize AI, 40% downside comes fast. Bearish thesis intact."
+                "position": "NEUTRAL",
+                "argument": "AI capex cycle unsustainable without proof of ROI. If mega-cap tech fails to monetize AI, 40% downside comes fast. Balanced view warranted here."
               },
               {
                 "round": 4,
-                "position": "BEARISH",
-                "argument": "AI capex cycle unsustainable without proof of ROI. If mega-cap tech fails to monetize AI, 40% downside comes fast. Stress test upside: if sentiment shift occurs, resistance at +8%."
+                "position": "NEUTRAL",
+                "argument": "Market ignoring valuation risk. Beta to duration\u2014when 10-year hits 5%, Tech faces headwind. Defensive positioning warranted. Stress test shows wide range of outcomes: -12% to +15% plausible."
               },
               {
                 "round": 5,
-                "position": "BEARISH",
-                "argument": "AI capex cycle unsustainable without proof of ROI. If mega-cap tech fails to monetize AI, 40% downside comes fast. Final conviction: 90% bearish. Key trade trigger: break of support."
+                "position": "NEUTRAL",
+                "argument": "Tech valuations still expensive even after rally. Paying 30x earnings for 10% growth is not attractive at this rate of return. Final conviction: 64% on balanced view. Monitor both directions."
               }
             ]
           },
           {
             "name": "Quant",
             "final_position": "BULLISH",
-            "confidence": 90,
+            "confidence": 83,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Semis (SOX) rolling over \u2014 historically leads NASDAQ by 6-8 weeks. AI capex cycle showing first signs of digestion in supply chain data."
+                "argument": "Options skew in QQQ: 25-delta put vol 4pts above call vol. Institutional hedge demand rising. Smart money protecting gains."
               },
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Semis (SOX) rolling over \u2014 historically leads NASDAQ by 6-8 weeks. AI capex cycle showing first signs of digestion in supply chain data."
+                "argument": "Options skew in QQQ: 25-delta put vol 4pts above call vol. Institutional hedge demand rising. Smart money protecting gains."
               },
               {
                 "round": 3,
@@ -3212,44 +3235,44 @@
               {
                 "round": 4,
                 "position": "BULLISH",
-                "argument": "Options skew in QQQ: 25-delta put vol 4pts above call vol. Institutional hedge demand rising. Smart money protecting gains. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "argument": "Semis (SOX) rolling over \u2014 historically leads NASDAQ by 6-8 weeks. AI capex cycle showing first signs of digestion in supply chain data. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Mag-7 concentration at 33% of index weight. Historical analog: when top-7 concentration exceeds 30%, subsequent 12-month returns average +3% vs +14% for equal-weight. Final conviction: 90% bullish. Key trade trigger: break of resistance."
+                "argument": "Options skew in QQQ: 25-delta put vol 4pts above call vol. Institutional hedge demand rising. Smart money protecting gains. Final conviction: 83% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Risk Manager",
-            "final_position": "NEUTRAL",
-            "confidence": 61,
+            "final_position": "BULLISH",
+            "confidence": 86,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "AI capex cycle risk: hyperscaler CapEx totaling $350B in 2026. If ROI underwhelms by Q2 earnings, narrative shift could be violent. Concentration + sentiment = amplified downside."
+                "argument": "Single-stock concentration in top 5 holdings creates idiosyncratic risk. Any regulatory action against MSFT, GOOGL, or AAPL creates index-level impact."
               },
               {
                 "round": 2,
-                "position": "NEUTRAL",
-                "argument": "Duration risk elevated: NDX effective duration ~25Y equivalent. 50bps rate rise = 12% theoretical headwind. Rate sensitivity highest since 2021 peak."
+                "position": "BULLISH",
+                "argument": "AI capex cycle risk: hyperscaler CapEx totaling $350B in 2026. If ROI underwhelms by Q2 earnings, narrative shift could be violent. Concentration + sentiment = amplified downside."
               },
               {
                 "round": 3,
-                "position": "NEUTRAL",
-                "argument": "Duration risk elevated: NDX effective duration ~25Y equivalent. 50bps rate rise = 12% theoretical headwind. Rate sensitivity highest since 2021 peak. Balanced view warranted here."
+                "position": "BULLISH",
+                "argument": "AI capex cycle risk: hyperscaler CapEx totaling $350B in 2026. If ROI underwhelms by Q2 earnings, narrative shift could be violent. Concentration + sentiment = amplified downside. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "NEUTRAL",
-                "argument": "AI capex cycle risk: hyperscaler CapEx totaling $350B in 2026. If ROI underwhelms by Q2 earnings, narrative shift could be violent. Concentration + sentiment = amplified downside. Stress test shows wide range of outcomes: -12% to +15% plausible."
+                "position": "BULLISH",
+                "argument": "Single-stock concentration in top 5 holdings creates idiosyncratic risk. Any regulatory action against MSFT, GOOGL, or AAPL creates index-level impact. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "NEUTRAL",
-                "argument": "Duration risk elevated: NDX effective duration ~25Y equivalent. 50bps rate rise = 12% theoretical headwind. Rate sensitivity highest since 2021 peak. Final conviction: 61% on balanced view. Monitor both directions."
+                "position": "BULLISH",
+                "argument": "Duration risk elevated: NDX effective duration ~25Y equivalent. 50bps rate rise = 12% theoretical headwind. Rate sensitivity highest since 2021 peak. Final conviction: 86% bullish. Key trade trigger: break of resistance."
               }
             ]
           }
@@ -3257,241 +3280,241 @@
       },
       "BTC": {
         "label": "Bitcoin",
-        "consensus_bullish_pct": 66.0,
-        "agents_bullish": 4,
-        "agents_bearish": 1,
+        "consensus_bullish_pct": 22.0,
+        "agents_bullish": 1,
+        "agents_bearish": 4,
         "agents_neutral": 2,
-        "top_narrative": "Institutional adoption accelerating. Spot ETF approval proved institutional demand. MicroStrategy, Blackrock accumulatin...",
-        "skeptic_counter": "Resistance at $75k being tested but failing. Volume profile shows weak conviction. Sell-off could cascade to $50k suppor...",
+        "top_narrative": "Geopolitical fragmentation drives non-USD asset demand. Central banks diversifying into Bitcoin. BRICS narrative support...",
+        "skeptic_counter": "Bitcoin dominance declining. Altcoin strength suggests Bitcoin weakness coming. Rotation into altcoins = risk-off for Bi...",
         "sentiment_by_round": [
-          56.0,
-          66.0,
-          66.0,
-          66.0,
-          66.0
+          22.0,
+          22.0,
+          22.0,
+          22.0,
+          22.0
         ],
         "agents": [
           {
             "name": "Macro Bull",
-            "final_position": "NEUTRAL",
-            "confidence": 62,
+            "final_position": "BEARISH",
+            "confidence": 72,
             "rounds": [
               {
                 "round": 1,
                 "position": "BEARISH",
-                "argument": "Geopolitical fragmentation drives non-USD asset demand. Central banks diversifying into Bitcoin. BRICS narrative supporting crypto."
+                "argument": "Institutional adoption accelerating. Spot ETF approval proved institutional demand. MicroStrategy, Blackrock accumulating. Structural bid."
               },
               {
                 "round": 2,
-                "position": "NEUTRAL",
-                "argument": "Geopolitical fragmentation drives non-USD asset demand. Central banks diversifying into Bitcoin. BRICS narrative supporting crypto. However, near-term consolidation likely."
+                "position": "BEARISH",
+                "argument": "Institutional adoption accelerating. Spot ETF approval proved institutional demand. MicroStrategy, Blackrock accumulating. Structural bid."
               },
               {
                 "round": 3,
-                "position": "NEUTRAL",
-                "argument": "Bitcoin halving in April removes 50% of miner inflation. Historical data shows 10-12 month lag to price recognition. $100k+ incoming. Balanced view warranted here."
+                "position": "BEARISH",
+                "argument": "Inflation fears resurfacing. Bitcoin narrative as inflation hedge gaining traction. Store of value thesis intact despite recent macro calm. Bearish thesis intact."
               },
               {
                 "round": 4,
-                "position": "NEUTRAL",
-                "argument": "Inflation fears resurfacing. Bitcoin narrative as inflation hedge gaining traction. Store of value thesis intact despite recent macro calm. Stress test shows wide range of outcomes: -12% to +15% plausible."
+                "position": "BEARISH",
+                "argument": "Geopolitical fragmentation drives non-USD asset demand. Central banks diversifying into Bitcoin. BRICS narrative supporting crypto. Stress test upside: if sentiment shift occurs, resistance at +8%."
               },
               {
                 "round": 5,
-                "position": "NEUTRAL",
-                "argument": "Institutional adoption accelerating. Spot ETF approval proved institutional demand. MicroStrategy, Blackrock accumulating. Structural bid. Final conviction: 62% on balanced view. Monitor both directions."
+                "position": "BEARISH",
+                "argument": "Geopolitical fragmentation drives non-USD asset demand. Central banks diversifying into Bitcoin. BRICS narrative supporting crypto. Final conviction: 72% bearish. Key trade trigger: break of support."
               }
             ]
           },
           {
             "name": "Technical Bear",
-            "final_position": "NEUTRAL",
-            "confidence": 60,
+            "final_position": "BEARISH",
+            "confidence": 76,
             "rounds": [
               {
                 "round": 1,
-                "position": "NEUTRAL",
+                "position": "BEARISH",
                 "argument": "Bitcoin dominance declining. Altcoin strength suggests Bitcoin weakness coming. Rotation into altcoins = risk-off for Bitcoin."
               },
               {
                 "round": 2,
-                "position": "NEUTRAL",
-                "argument": "On-chain metrics show whale distribution. Large holders trimming positions. Dead cat bounce setup. Be careful here."
+                "position": "BEARISH",
+                "argument": "Bitcoin dominance declining. Altcoin strength suggests Bitcoin weakness coming. Rotation into altcoins = risk-off for Bitcoin."
               },
               {
                 "round": 3,
-                "position": "NEUTRAL",
-                "argument": "Resistance at $75k being tested but failing. Volume profile shows weak conviction. Sell-off could cascade to $50k support. Balanced view warranted here."
+                "position": "BEARISH",
+                "argument": "Parabolic move from $42k to $72k screams bubble. RSI 82, MACD overbought. Pullback to $55k likely before next leg. Bearish thesis intact."
               },
               {
                 "round": 4,
-                "position": "NEUTRAL",
-                "argument": "Resistance at $75k being tested but failing. Volume profile shows weak conviction. Sell-off could cascade to $50k support. Stress test shows wide range of outcomes: -12% to +15% plausible."
+                "position": "BEARISH",
+                "argument": "Parabolic move from $42k to $72k screams bubble. RSI 82, MACD overbought. Pullback to $55k likely before next leg. Stress test upside: if sentiment shift occurs, resistance at +8%."
               },
               {
                 "round": 5,
-                "position": "NEUTRAL",
-                "argument": "Resistance at $75k being tested but failing. Volume profile shows weak conviction. Sell-off could cascade to $50k support. Final conviction: 60% on balanced view. Monitor both directions."
+                "position": "BEARISH",
+                "argument": "Bitcoin dominance declining. Altcoin strength suggests Bitcoin weakness coming. Rotation into altcoins = risk-off for Bitcoin. Final conviction: 76% bearish. Key trade trigger: break of support."
               }
             ]
           },
           {
             "name": "Geopolitical Analyst",
-            "final_position": "BULLISH",
-            "confidence": 73,
+            "final_position": "NEUTRAL",
+            "confidence": 62,
             "rounds": [
               {
                 "round": 1,
-                "position": "BULLISH",
-                "argument": "Cyber warfare risk creates volatility. But Bitcoin as digital gold becomes more valuable in uncertain geopolitical environment."
+                "position": "NEUTRAL",
+                "argument": "Bitcoin adoption by non-US central banks continues. Russia, China, India narrative supports structural demand. Long-term bullish."
               },
               {
                 "round": 2,
-                "position": "BULLISH",
-                "argument": "Sanctions regime driving BRICS nations into crypto. Bitcoin as reserve asset narrative gaining credibility. $80k+ achievable."
+                "position": "NEUTRAL",
+                "argument": "Regulatory risk in US still overhang. Any harsh crypto regulations could trigger 20-30% pullback. Watch SEC action carefully."
               },
               {
                 "round": 3,
-                "position": "BULLISH",
-                "argument": "Cyber warfare risk creates volatility. But Bitcoin as digital gold becomes more valuable in uncertain geopolitical environment. Maintaining bullish conviction."
+                "position": "NEUTRAL",
+                "argument": "Bitcoin adoption by non-US central banks continues. Russia, China, India narrative supports structural demand. Long-term bullish. Balanced view warranted here."
               },
               {
                 "round": 4,
-                "position": "BULLISH",
-                "argument": "Sanctions regime driving BRICS nations into crypto. Bitcoin as reserve asset narrative gaining credibility. $80k+ achievable. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "position": "NEUTRAL",
+                "argument": "Bitcoin adoption by non-US central banks continues. Russia, China, India narrative supports structural demand. Long-term bullish. Stress test shows wide range of outcomes: -12% to +15% plausible."
               },
               {
                 "round": 5,
-                "position": "BULLISH",
-                "argument": "Bitcoin adoption by non-US central banks continues. Russia, China, India narrative supports structural demand. Long-term bullish. Final conviction: 73% bullish. Key trade trigger: break of resistance."
+                "position": "NEUTRAL",
+                "argument": "Cyber warfare risk creates volatility. But Bitcoin as digital gold becomes more valuable in uncertain geopolitical environment. Final conviction: 62% on balanced view. Monitor both directions."
               }
             ]
           },
           {
             "name": "Retail Sentiment",
-            "final_position": "BULLISH",
-            "confidence": 88,
+            "final_position": "NEUTRAL",
+            "confidence": 70,
             "rounds": [
               {
                 "round": 1,
-                "position": "BULLISH",
+                "position": "NEUTRAL",
                 "argument": "Bitcoin hype reaching fever pitch on social media. Every retail trader calling for six figures by year-end. FOMO massive."
               },
               {
                 "round": 2,
-                "position": "BULLISH",
+                "position": "NEUTRAL",
                 "argument": "Tiktok creators pounding the table on Bitcoin. New retail entrants buying tops. Classic bubble warning signs present."
               },
               {
                 "round": 3,
-                "position": "BULLISH",
-                "argument": "Bitcoin hype reaching fever pitch on social media. Every retail trader calling for six figures by year-end. FOMO massive. Maintaining bullish conviction."
+                "position": "NEUTRAL",
+                "argument": "Tiktok creators pounding the table on Bitcoin. New retail entrants buying tops. Classic bubble warning signs present. Balanced view warranted here."
               },
               {
                 "round": 4,
-                "position": "BULLISH",
-                "argument": "Bitcoin hype reaching fever pitch on social media. Every retail trader calling for six figures by year-end. FOMO massive. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "position": "NEUTRAL",
+                "argument": "Retail call buying at highs. Options markets show extreme bullish sentiment. Risk/reward asymmetric to downside at these levels. Stress test shows wide range of outcomes: -12% to +15% plausible."
               },
               {
                 "round": 5,
-                "position": "BULLISH",
-                "argument": "Retail losing money on leverage trades. Every pullback gets bought on dip. Retail conviction still strong but leverage risky. Final conviction: 88% bullish. Key trade trigger: break of resistance."
+                "position": "NEUTRAL",
+                "argument": "Tiktok creators pounding the table on Bitcoin. New retail entrants buying tops. Classic bubble warning signs present. Final conviction: 70% on balanced view. Monitor both directions."
               }
             ]
           },
           {
             "name": "Contrarian",
             "final_position": "BEARISH",
-            "confidence": 88,
+            "confidence": 80,
             "rounds": [
               {
                 "round": 1,
                 "position": "BEARISH",
-                "argument": "Valuation detached from fundamentals. $72k Bitcoin requires $8 trillion+ market cap narrative. Unrealistic in current macro."
+                "argument": "Regulatory crackdown still possible. If US bans crypto, Bitcoin crashes. Risk/reward terrible at these levels. Fade the rally."
               },
               {
                 "round": 2,
                 "position": "BEARISH",
-                "argument": "Valuation detached from fundamentals. $72k Bitcoin requires $8 trillion+ market cap narrative. Unrealistic in current macro. However, near-term consolidation likely."
+                "argument": "Valuation detached from fundamentals. $72k Bitcoin requires $8 trillion+ market cap narrative. Unrealistic in current macro."
               },
               {
                 "round": 3,
                 "position": "BEARISH",
-                "argument": "Regulatory crackdown still possible. If US bans crypto, Bitcoin crashes. Risk/reward terrible at these levels. Fade the rally. Bearish thesis intact."
+                "argument": "Valuation detached from fundamentals. $72k Bitcoin requires $8 trillion+ market cap narrative. Unrealistic in current macro. Bearish thesis intact."
               },
               {
                 "round": 4,
                 "position": "BEARISH",
-                "argument": "Regulatory crackdown still possible. If US bans crypto, Bitcoin crashes. Risk/reward terrible at these levels. Fade the rally. Stress test upside: if sentiment shift occurs, resistance at +8%."
+                "argument": "Valuation detached from fundamentals. $72k Bitcoin requires $8 trillion+ market cap narrative. Unrealistic in current macro. Stress test upside: if sentiment shift occurs, resistance at +8%."
               },
               {
                 "round": 5,
                 "position": "BEARISH",
-                "argument": "Valuation detached from fundamentals. $72k Bitcoin requires $8 trillion+ market cap narrative. Unrealistic in current macro. Final conviction: 88% bearish. Key trade trigger: break of support."
+                "argument": "Halving is priced in already. New ATH before halving is unusual. Dump likely after the 'sell the news' event. Target $50k. Final conviction: 80% bearish. Key trade trigger: break of support."
               }
             ]
           },
           {
             "name": "Quant",
-            "final_position": "BULLISH",
-            "confidence": 67,
+            "final_position": "BEARISH",
+            "confidence": 78,
             "rounds": [
               {
                 "round": 1,
-                "position": "BULLISH",
-                "argument": "Hash rate at ATH. Miner capitulation absent. SOPR above 1.0 \u2014 coins being spent at profit, no panic selling detected."
+                "position": "BEARISH",
+                "argument": "Realized vol at 45% vs implied vol 52%. Elevated vol risk premium suggests market makers are hedging \u2014 historically a contra-indicator for further downside."
               },
               {
                 "round": 2,
-                "position": "BULLISH",
-                "argument": "Funding rates normalized after de-leveraging. Open interest rebuild beginning. Setup mirrors pre-rally structure from Oct 2023."
+                "position": "BEARISH",
+                "argument": "Hash rate at ATH. Miner capitulation absent. SOPR above 1.0 \u2014 coins being spent at profit, no panic selling detected."
               },
               {
                 "round": 3,
-                "position": "BULLISH",
-                "argument": "Hash rate at ATH. Miner capitulation absent. SOPR above 1.0 \u2014 coins being spent at profit, no panic selling detected. Maintaining bullish conviction."
+                "position": "BEARISH",
+                "argument": "On-chain: exchange outflows at 6-month high. Historically precedes 15-25% rallies. MVRV ratio at 1.8 \u2014 below overheated territory of 3.0. Bearish thesis intact."
               },
               {
                 "round": 4,
-                "position": "BULLISH",
-                "argument": "Hash rate at ATH. Miner capitulation absent. SOPR above 1.0 \u2014 coins being spent at profit, no panic selling detected. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "position": "BEARISH",
+                "argument": "Hash rate at ATH. Miner capitulation absent. SOPR above 1.0 \u2014 coins being spent at profit, no panic selling detected. Stress test upside: if sentiment shift occurs, resistance at +8%."
               },
               {
                 "round": 5,
-                "position": "BULLISH",
-                "argument": "Hash rate at ATH. Miner capitulation absent. SOPR above 1.0 \u2014 coins being spent at profit, no panic selling detected. Final conviction: 67% bullish. Key trade trigger: break of resistance."
+                "position": "BEARISH",
+                "argument": "Funding rates normalized after de-leveraging. Open interest rebuild beginning. Setup mirrors pre-rally structure from Oct 2023. Final conviction: 78% bearish. Key trade trigger: break of support."
               }
             ]
           },
           {
             "name": "Risk Manager",
             "final_position": "BULLISH",
-            "confidence": 74,
+            "confidence": 75,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Regulatory tail risk elevated: SEC and DOJ actions pending against 3 major exchanges. Binary event risk \u2014 could gap down 20-30% on adverse ruling."
+                "argument": "Mt. Gox repayment overhang: 140K BTC to be distributed. Large holders may sell. Flow risk real over next 60 days. Position sizing critical."
               },
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Mt. Gox repayment overhang: 140K BTC to be distributed. Large holders may sell. Flow risk real over next 60 days. Position sizing critical."
+                "argument": "Exchange solvency risk: concentration of BTC on top-3 exchanges creates systemic exposure. Cold storage allocation recommended for core positions. This pullback presents opportunity."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Regulatory tail risk elevated: SEC and DOJ actions pending against 3 major exchanges. Binary event risk \u2014 could gap down 20-30% on adverse ruling. Maintaining bullish conviction."
+                "argument": "Mt. Gox repayment overhang: 140K BTC to be distributed. Large holders may sell. Flow risk real over next 60 days. Position sizing critical. Maintaining bullish conviction."
               },
               {
                 "round": 4,
                 "position": "BULLISH",
-                "argument": "Mt. Gox repayment overhang: 140K BTC to be distributed. Large holders may sell. Flow risk real over next 60 days. Position sizing critical. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "argument": "Regulatory tail risk elevated: SEC and DOJ actions pending against 3 major exchanges. Binary event risk \u2014 could gap down 20-30% on adverse ruling. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "ETF outflow risk: if spot ETFs see sustained daily outflows >$500M, forced selling creates cascading pressure. Monitor daily flow data. Final conviction: 74% bullish. Key trade trigger: break of resistance."
+                "argument": "Exchange solvency risk: concentration of BTC on top-3 exchanges creates systemic exposure. Cold storage allocation recommended for core positions. Final conviction: 75% bullish. Key trade trigger: break of resistance."
               }
             ]
           }
@@ -3499,103 +3522,103 @@
       },
       "ETH": {
         "label": "Ethereum",
-        "consensus_bullish_pct": 44.0,
-        "agents_bullish": 2,
-        "agents_bearish": 2,
-        "agents_neutral": 3,
+        "consensus_bullish_pct": 76.0,
+        "agents_bullish": 5,
+        "agents_bearish": 1,
+        "agents_neutral": 1,
         "top_narrative": "Shanghai upgrade proved staking works. Ethereum becoming more like a bond. Yield appeal extends buyer base beyond specul...",
         "skeptic_counter": "Options market showing dealer short positioning. Typical reversal setup. Pullback to $2,200 before next run. Final convi...",
         "sentiment_by_round": [
-          43.0,
-          44.0,
-          44.0,
-          44.0,
-          44.0
+          76.0,
+          76.0,
+          76.0,
+          76.0,
+          76.0
         ],
         "agents": [
           {
             "name": "Macro Bull",
-            "final_position": "BEARISH",
-            "confidence": 75,
+            "final_position": "BULLISH",
+            "confidence": 68,
             "rounds": [
               {
                 "round": 1,
-                "position": "BEARISH",
-                "argument": "Ethereum as settlement layer gaining institutional adoption. Layer 2 scaling solutions driving real utility. Valuation rerating happening."
+                "position": "BULLISH",
+                "argument": "Staking yield providing 3-4% returns. Institutional treasury management considering ETH. Structural demand building."
               },
               {
                 "round": 2,
-                "position": "BEARISH",
-                "argument": "Ethereum as settlement layer gaining institutional adoption. Layer 2 scaling solutions driving real utility. Valuation rerating happening."
+                "position": "BULLISH",
+                "argument": "DeFi ecosystem growing exponentially. Ethereum network value increasing. Correlation to BTC declining\u2014ETH has its own thesis."
               },
               {
                 "round": 3,
-                "position": "BEARISH",
-                "argument": "Ethereum as settlement layer gaining institutional adoption. Layer 2 scaling solutions driving real utility. Valuation rerating happening. Bearish thesis intact."
+                "position": "BULLISH",
+                "argument": "DeFi ecosystem growing exponentially. Ethereum network value increasing. Correlation to BTC declining\u2014ETH has its own thesis. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "BEARISH",
-                "argument": "Shanghai upgrade proved staking works. Ethereum becoming more like a bond. Yield appeal extends buyer base beyond speculators. Stress test upside: if sentiment shift occurs, resistance at +8%."
+                "position": "BULLISH",
+                "argument": "DeFi ecosystem growing exponentially. Ethereum network value increasing. Correlation to BTC declining\u2014ETH has its own thesis. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "BEARISH",
-                "argument": "Shanghai upgrade proved staking works. Ethereum becoming more like a bond. Yield appeal extends buyer base beyond speculators. Final conviction: 75% bearish. Key trade trigger: break of support."
+                "position": "BULLISH",
+                "argument": "Shanghai upgrade proved staking works. Ethereum becoming more like a bond. Yield appeal extends buyer base beyond speculators. Final conviction: 68% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Technical Bear",
-            "final_position": "NEUTRAL",
-            "confidence": 57,
+            "final_position": "BULLISH",
+            "confidence": 89,
             "rounds": [
               {
                 "round": 1,
-                "position": "BEARISH",
+                "position": "BULLISH",
                 "argument": "Ethereum lagging Bitcoin despite fundamentals. Relative weakness suggests institutional preference for Bitcoin. $2,200 support test likely."
               },
               {
                 "round": 2,
-                "position": "NEUTRAL",
-                "argument": "Options market showing dealer short positioning. Typical reversal setup. Pullback to $2,200 before next run."
+                "position": "BULLISH",
+                "argument": "Divergence between ETH and BTC widening. Chart shows lower highs. Breakout failed at $3,500. Retest of $2,500 coming."
               },
               {
                 "round": 3,
-                "position": "NEUTRAL",
-                "argument": "Ethereum lagging Bitcoin despite fundamentals. Relative weakness suggests institutional preference for Bitcoin. $2,200 support test likely. Balanced view warranted here."
+                "position": "BULLISH",
+                "argument": "Ethereum lagging Bitcoin despite fundamentals. Relative weakness suggests institutional preference for Bitcoin. $2,200 support test likely. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "NEUTRAL",
-                "argument": "Volume declining into recent strength. MACD rolling over. Setup suggests 15-20% pullback. Shorter-term downtrend intact. Stress test shows wide range of outcomes: -12% to +15% plausible."
+                "position": "BULLISH",
+                "argument": "Options market showing dealer short positioning. Typical reversal setup. Pullback to $2,200 before next run. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "NEUTRAL",
-                "argument": "Options market showing dealer short positioning. Typical reversal setup. Pullback to $2,200 before next run. Final conviction: 57% on balanced view. Monitor both directions."
+                "position": "BULLISH",
+                "argument": "Options market showing dealer short positioning. Typical reversal setup. Pullback to $2,200 before next run. Final conviction: 89% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Geopolitical Analyst",
             "final_position": "NEUTRAL",
-            "confidence": 53,
+            "confidence": 70,
             "rounds": [
               {
                 "round": 1,
-                "position": "BULLISH",
-                "argument": "China's blockchain ambitions could support Ethereum narrative if they compete on innovation rather than ban."
+                "position": "NEUTRAL",
+                "argument": "Cryptocurrency regulation in G7 nations could hurt Ethereum adoption. But global crypto adoption continuing regardless."
               },
               {
                 "round": 2,
                 "position": "NEUTRAL",
-                "argument": "Ethereum faces regulatory risk if classified as security. SEC action could crater Ethereum worse than Bitcoin. This pullback presents opportunity."
+                "argument": "Cyber attacks on Ethereum network are ongoing risk. But security improving. Long-term fundamentals intact despite headline risk."
               },
               {
                 "round": 3,
                 "position": "NEUTRAL",
-                "argument": "Ethereum faces regulatory risk if classified as security. SEC action could crater Ethereum worse than Bitcoin. Balanced view warranted here."
+                "argument": "Cyber attacks on Ethereum network are ongoing risk. But security improving. Long-term fundamentals intact despite headline risk. Balanced view warranted here."
               },
               {
                 "round": 4,
@@ -3605,135 +3628,135 @@
               {
                 "round": 5,
                 "position": "NEUTRAL",
-                "argument": "Ethereum faces regulatory risk if classified as security. SEC action could crater Ethereum worse than Bitcoin. Final conviction: 53% on balanced view. Monitor both directions."
+                "argument": "Ethereum faces regulatory risk if classified as security. SEC action could crater Ethereum worse than Bitcoin. Final conviction: 70% on balanced view. Monitor both directions."
               }
             ]
           },
           {
             "name": "Retail Sentiment",
             "final_position": "BULLISH",
-            "confidence": 80,
+            "confidence": 74,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Retail FOMO on Ethereum after Bitcoin rally. Everyone loading up on ETH for leverage exposure to crypto. Momentum strong."
+                "argument": "Social media Ethereum sentiment hitting 2-year highs. Retail convinced of yield thesis. New money flowing in."
               },
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Options buying suggests retail bullish. Call spreads at all-time highs. Retail trying to own more leverage with less capital. This pullback presents opportunity."
+                "argument": "Retail FOMO on Ethereum after Bitcoin rally. Everyone loading up on ETH for leverage exposure to crypto. Momentum strong."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "Options buying suggests retail bullish. Call spreads at all-time highs. Retail trying to own more leverage with less capital. Maintaining bullish conviction."
+                "argument": "Social media Ethereum sentiment hitting 2-year highs. Retail convinced of yield thesis. New money flowing in. Maintaining bullish conviction."
               },
               {
                 "round": 4,
                 "position": "BULLISH",
-                "argument": "Retail FOMO on Ethereum after Bitcoin rally. Everyone loading up on ETH for leverage exposure to crypto. Momentum strong. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "argument": "Social media Ethereum sentiment hitting 2-year highs. Retail convinced of yield thesis. New money flowing in. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "Retail FOMO on Ethereum after Bitcoin rally. Everyone loading up on ETH for leverage exposure to crypto. Momentum strong. Final conviction: 80% bullish. Key trade trigger: break of resistance."
+                "argument": "Social media Ethereum sentiment hitting 2-year highs. Retail convinced of yield thesis. New money flowing in. Final conviction: 74% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Contrarian",
             "final_position": "BEARISH",
-            "confidence": 86,
+            "confidence": 88,
             "rounds": [
               {
                 "round": 1,
                 "position": "BEARISH",
-                "argument": "Staking yield is negative real return. If inflation reaccelerates, yield becomes 0 in real terms. Bond substitute doesn't work."
+                "argument": "Bitcoin dominance thesis suggests Ethereum underperforms. Own Bitcoin, not Ethereum. Liquidity could evaporate in risk-off."
               },
               {
                 "round": 2,
                 "position": "BEARISH",
-                "argument": "Staking yield is negative real return. If inflation reaccelerates, yield becomes 0 in real terms. Bond substitute doesn't work."
+                "argument": "Ethereum utility case still weak. Token velocity declining. Overvalued relative to actual usage metrics. $1,500-$2,000 is fair value. However, near-term consolidation likely."
               },
               {
                 "round": 3,
                 "position": "BEARISH",
-                "argument": "Regulatory overhang worse for Ethereum than Bitcoin. If SEC wins lawsuit, Ethereum tanks. Binary risk/reward unacceptable. Bearish thesis intact."
+                "argument": "Ethereum utility case still weak. Token velocity declining. Overvalued relative to actual usage metrics. $1,500-$2,000 is fair value. Bearish thesis intact."
               },
               {
                 "round": 4,
                 "position": "BEARISH",
-                "argument": "Regulatory overhang worse for Ethereum than Bitcoin. If SEC wins lawsuit, Ethereum tanks. Binary risk/reward unacceptable. Stress test upside: if sentiment shift occurs, resistance at +8%."
+                "argument": "Ethereum utility case still weak. Token velocity declining. Overvalued relative to actual usage metrics. $1,500-$2,000 is fair value. Stress test upside: if sentiment shift occurs, resistance at +8%."
               },
               {
                 "round": 5,
                 "position": "BEARISH",
-                "argument": "Staking yield is negative real return. If inflation reaccelerates, yield becomes 0 in real terms. Bond substitute doesn't work. Final conviction: 86% bearish. Key trade trigger: break of support."
+                "argument": "Regulatory overhang worse for Ethereum than Bitcoin. If SEC wins lawsuit, Ethereum tanks. Binary risk/reward unacceptable. Final conviction: 88% bearish. Key trade trigger: break of support."
               }
             ]
           },
           {
             "name": "Quant",
             "final_position": "BULLISH",
-            "confidence": 85,
+            "confidence": 82,
             "rounds": [
               {
                 "round": 1,
                 "position": "BULLISH",
-                "argument": "Gas fees declining \u2014 reduced network utilization. On-chain DEX volume down 35% from peak. Fundamental activity not supporting current price."
+                "argument": "ETH/BTC ratio at 0.055 \u2014 near cycle low. Historically, ETH outperforms when this ratio rebounds from support. Statistical mean-reversion case."
               },
               {
                 "round": 2,
                 "position": "BULLISH",
-                "argument": "Gas fees declining \u2014 reduced network utilization. On-chain DEX volume down 35% from peak. Fundamental activity not supporting current price. This pullback presents opportunity."
+                "argument": "ETH/BTC ratio at 0.055 \u2014 near cycle low. Historically, ETH outperforms when this ratio rebounds from support. Statistical mean-reversion case."
               },
               {
                 "round": 3,
                 "position": "BULLISH",
-                "argument": "ETH/BTC ratio at 0.055 \u2014 near cycle low. Historically, ETH outperforms when this ratio rebounds from support. Statistical mean-reversion case. Maintaining bullish conviction."
+                "argument": "Gas fees declining \u2014 reduced network utilization. On-chain DEX volume down 35% from peak. Fundamental activity not supporting current price. Maintaining bullish conviction."
               },
               {
                 "round": 4,
                 "position": "BULLISH",
-                "argument": "ETH futures basis (3-month annualized) at 8%. Healthy positive basis = organic demand, not leverage. Constructive for sustained rally. But stress test worst-case: if macro deteriorates 50%, support at -10%."
+                "argument": "ETH/BTC ratio at 0.055 \u2014 near cycle low. Historically, ETH outperforms when this ratio rebounds from support. Statistical mean-reversion case. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
                 "position": "BULLISH",
-                "argument": "ETH/BTC ratio at 0.055 \u2014 near cycle low. Historically, ETH outperforms when this ratio rebounds from support. Statistical mean-reversion case. Final conviction: 85% bullish. Key trade trigger: break of resistance."
+                "argument": "ETH futures basis (3-month annualized) at 8%. Healthy positive basis = organic demand, not leverage. Constructive for sustained rally. Final conviction: 82% bullish. Key trade trigger: break of resistance."
               }
             ]
           },
           {
             "name": "Risk Manager",
-            "final_position": "NEUTRAL",
-            "confidence": 60,
+            "final_position": "BULLISH",
+            "confidence": 73,
             "rounds": [
               {
                 "round": 1,
-                "position": "NEUTRAL",
-                "argument": "Staking concentration: top 3 validators control 35% of staked ETH. Centralization risk increasing. Potential regulatory target."
-              },
-              {
-                "round": 2,
-                "position": "NEUTRAL",
+                "position": "BULLISH",
                 "argument": "Bridge hack risk: cross-chain bridges hold $15B in ETH. Bridge exploits have historically caused 10-20% corrections within 48 hours."
               },
               {
+                "round": 2,
+                "position": "BULLISH",
+                "argument": "Staking concentration: top 3 validators control 35% of staked ETH. Centralization risk increasing. Potential regulatory target."
+              },
+              {
                 "round": 3,
-                "position": "NEUTRAL",
-                "argument": "Smart contract exploit risk: $8B locked in DeFi protocols. Historical rate: 2-3 major exploits per year causing 15-30% ETH selloffs. Balanced view warranted here."
+                "position": "BULLISH",
+                "argument": "Regulatory classification risk: SEC's ETH security classification case unresolved. Adverse ruling would trigger exchange delistings and institutional exit. Maintaining bullish conviction."
               },
               {
                 "round": 4,
-                "position": "NEUTRAL",
-                "argument": "Bridge hack risk: cross-chain bridges hold $15B in ETH. Bridge exploits have historically caused 10-20% corrections within 48 hours. Stress test shows wide range of outcomes: -12% to +15% plausible."
+                "position": "BULLISH",
+                "argument": "Smart contract exploit risk: $8B locked in DeFi protocols. Historical rate: 2-3 major exploits per year causing 15-30% ETH selloffs. But stress test worst-case: if macro deteriorates 50%, support at -10%."
               },
               {
                 "round": 5,
-                "position": "NEUTRAL",
-                "argument": "Smart contract exploit risk: $8B locked in DeFi protocols. Historical rate: 2-3 major exploits per year causing 15-30% ETH selloffs. Final conviction: 60% on balanced view. Monitor both directions."
+                "position": "BULLISH",
+                "argument": "Regulatory classification risk: SEC's ETH security classification case unresolved. Adverse ruling would trigger exchange delistings and institutional exit. Final conviction: 73% bullish. Key trade trigger: break of resistance."
               }
             ]
           }
