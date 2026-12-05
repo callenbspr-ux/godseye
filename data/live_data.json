@@ -1,14 +1,14 @@
 {
-  "fetchedAt": "2026-12-05T05:23:40.472019+00:00",
-  "fetchedDisplay": "2026-12-05 05:23 UTC",
+  "fetchedAt": "2026-12-05T14:56:40.105074+00:00",
+  "fetchedDisplay": "2026-12-05 14:56 UTC",
   "prices": {
     "XAUUSD": {
       "name": "XAUUSD",
       "symbol": "GC=F",
-      "price": 3820.1,
+      "price": 3783.3,
       "prev_close": 3665.8,
-      "day_change": 154.3,
-      "day_change_pct": 4.21,
+      "day_change": 117.5,
+      "day_change_pct": 3.21,
       "high_52w": 5586.2,
       "low_52w": 3425.2,
       "intraday_high": 3821.8,
@@ -57,15 +57,15 @@
           "close": 3783.3
         }
       ],
-      "fetchedAt": "2026-12-05T05:23:29.142970+00:00"
+      "fetchedAt": "2026-12-05T14:56:34.800141+00:00"
     },
     "WTI": {
       "name": "WTI",
       "symbol": "CL=F",
-      "price": 83.07,
+      "price": 83.15,
       "prev_close": 82.4,
-      "day_change": 0.67,
-      "day_change_pct": 0.81,
+      "day_change": 0.75,
+      "day_change_pct": 0.91,
       "high_52w": 119.48,
       "low_52w": 54.98,
       "intraday_high": 84.58,
@@ -114,7 +114,7 @@
           "close": 83.15
         }
       ],
-      "fetchedAt": "2026-12-05T05:23:29.254017+00:00"
+      "fetchedAt": "2026-12-05T14:56:34.865465+00:00"
     },
     "SPX": {
       "name": "SPX",
@@ -171,7 +171,7 @@
           "close": 7297.0698
         }
       ],
-      "fetchedAt": "2026-12-05T05:23:29.369622+00:00"
+      "fetchedAt": "2026-12-05T14:56:34.896615+00:00"
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -228,24 +228,25 @@
           "close": 24186.7793
         }
       ],
-      "fetchedAt": "2026-12-05T05:23:29.477423+00:00"
+      "fetchedAt": "2026-12-05T14:56:34.955471+00:00"
     },
     "BTC": {
       "name": "BTC",
       "symbol": "BTC-USD",
-      "price": 44976.01,
+      "price": 42889.6,
       "prev_close": 59621.582,
-      "day_change": -14645.572,
-      "day_change_pct": -24.56,
+      "day_change": -16731.982,
+      "day_change_pct": -28.06,
       "high_52w": 97860.6,
-      "low_52w": 43277.99,
+      "low_52w": 41185.41,
       "intraday_high": 45419.41,
-      "intraday_low": 43277.99,
+      "intraday_low": 41185.41,
       "closes_5d": [
         59621.582,
         58867.9922,
         52760.8906,
-        44976.0117
+        45358.2891,
+        42889.6016
       ],
       "ohlc_5d": [
         {
@@ -270,31 +271,39 @@
           "close": 52760.8906
         },
         {
+          "time": 1796342400,
+          "open": 52760.8906,
+          "high": 53516.5742,
+          "low": 41949.0352,
+          "close": 45358.2891
+        },
+        {
           "time": 1796428800,
           "open": 45419.4102,
           "high": 45419.4102,
-          "low": 43277.9883,
-          "close": 44976.0117
+          "low": 41185.4102,
+          "close": 42889.6016
         }
       ],
-      "fetchedAt": "2026-12-05T05:23:29.597769+00:00"
+      "fetchedAt": "2026-12-05T14:56:35.006995+00:00"
     },
     "ETH": {
       "name": "ETH",
       "symbol": "ETH-USD",
-      "price": 1413.11,
+      "price": 1308.3,
       "prev_close": 1661.6531,
-      "day_change": -248.5431,
-      "day_change_pct": -14.96,
+      "day_change": -353.3531,
+      "day_change_pct": -21.27,
       "high_52w": 3446.6228,
-      "low_52w": 1360.8191,
+      "low_52w": 1262.8961,
       "intraday_high": 1422.0745,
-      "intraday_low": 1360.8191,
+      "intraday_low": 1262.8961,
       "closes_5d": [
         1661.6531,
         1645.0164,
         1610.955,
-        1413.11
+        1412.3503,
+        1308.3
       ],
       "ohlc_5d": [
         {
@@ -319,14 +328,21 @@
           "close": 1610.955
         },
         {
+          "time": 1796342400,
+          "open": 1610.955,
+          "high": 1623.728,
+          "low": 1331.8544,
+          "close": 1412.3503
+        },
+        {
           "time": 1796428800,
           "open": 1413.0953,
           "high": 1422.0745,
-          "low": 1360.8191,
-          "close": 1413.11
+          "low": 1262.8961,
+          "close": 1308.3
         }
       ],
-      "fetchedAt": "2026-12-05T05:23:29.709834+00:00"
+      "fetchedAt": "2026-12-05T14:56:35.058052+00:00"
     },
     "DXY": {
       "name": "DXY",
@@ -335,7 +351,7 @@
       "prev_close": 104.39,
       "day_change": 0.555,
       "day_change_pct": 0.53,
-      "high_52w": 105.308,
+      "high_52w": 105.31,
       "low_52w": 95.55,
       "intraday_high": 105.308,
       "intraday_low": 104.65,
@@ -383,7 +399,7 @@
           "close": 104.9
         }
       ],
-      "fetchedAt": "2026-12-05T05:23:29.805049+00:00"
+      "fetchedAt": "2026-12-05T14:56:35.133494+00:00"
     },
     "VIX": {
       "name": "VIX",
@@ -440,7 +456,7 @@
           "close": 21.67
         }
       ],
-      "fetchedAt": "2026-12-05T05:23:29.951425+00:00"
+      "fetchedAt": "2026-12-05T14:56:35.191203+00:00"
     },
     "10Y": {
       "name": "10Y",
@@ -450,9 +466,9 @@
       "day_change": 0.099,
       "day_change_pct": 2.01,
       "high_52w": 5.364,
-      "low_52w": 3.956,
-      "intraday_high": 5.078,
-      "intraday_low": 4.996,
+      "low_52w": null,
+      "intraday_high": null,
+      "intraday_low": null,
       "closes_5d": [
         4.923,
         5.054,
@@ -497,7 +513,7 @@
           "close": 5.022
         }
       ],
-      "fetchedAt": "2026-12-05T05:23:30.059669+00:00"
+      "fetchedAt": "2026-12-05T14:56:35.249903+00:00"
     },
     "DOW": {
       "name": "DOW",
@@ -554,7 +570,7 @@
           "close": 50760.7891
         }
       ],
-      "fetchedAt": "2026-12-05T05:23:30.172165+00:00"
+      "fetchedAt": "2026-12-05T14:56:35.301899+00:00"
     }
   },
   "gold_spot": {
@@ -640,11 +656,11 @@
         "No"
       ],
       "prices": [
-        0.0235,
-        0.9765
+        0.022,
+        0.978
       ],
-      "volume": 1090218.0884220004,
-      "liquidity": 20145.40876,
+      "volume": 1090230.3308710004,
+      "liquidity": 21555.5169,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/us-x-russia-military-clash-by"
     },
@@ -708,11 +724,11 @@
         "No"
       ],
       "prices": [
-        0.0135,
-        0.9865
+        0.0115,
+        0.9885
       ],
-      "volume": 598128.0901279999,
-      "liquidity": 76121.0846,
+      "volume": 598384.0001279998,
+      "liquidity": 74595.96215,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025"
     },
@@ -742,11 +758,11 @@
         "No"
       ],
       "prices": [
-        0.025,
-        0.975
+        0.0235,
+        0.9765
       ],
-      "volume": 429062.88559699996,
-      "liquidity": 51450.8454,
+      "volume": 429520.585597,
+      "liquidity": 39019.56878,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -830,8 +846,8 @@
         0.012,
         0.988
       ],
-      "volume": 248337.36460500004,
-      "liquidity": 13600.00948,
+      "volume": 248337.364605,
+      "liquidity": 13712.7277,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-held-in-2025"
     },
@@ -844,11 +860,11 @@
         "No"
       ],
       "prices": [
-        0.046,
-        0.954
+        0.0305,
+        0.9695
       ],
-      "volume": 239288.845047,
-      "liquidity": 22184.86729,
+      "volume": 239420.956046,
+      "liquidity": 23430.33558,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31"
     },
@@ -912,11 +928,11 @@
         "No"
       ],
       "prices": [
-        0.028,
-        0.972
+        0.0295,
+        0.9705
       ],
       "volume": 161682.99355300004,
-      "liquidity": 43987.79992,
+      "liquidity": 42262.75781,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025"
     },
@@ -950,7 +966,7 @@
         0.982
       ],
       "volume": 116976.52001000001,
-      "liquidity": 14097.91009,
+      "liquidity": 15399.31661,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
     },
@@ -1069,7 +1085,7 @@
         0.9915
       ],
       "volume": 35579.598125,
-      "liquidity": 1941.4101,
+      "liquidity": 1931.94303,
       "endDate": "2027-01-01T05:00:00Z",
       "url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025"
     },
@@ -1086,26 +1102,9 @@
         0.775
       ],
       "volume": 12809.973749000002,
-      "liquidity": 7137.2836,
+      "liquidity": 7077.3252,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/uk-election-called-by"
-    },
-    {
-      "id": "6421100",
-      "question": "Will any country leave NATO by December 31, 2027?",
-      "slug": "will-any-country-leave-nato-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.1295,
-        0.8705
-      ],
-      "volume": 10585.971149,
-      "liquidity": 21613.36867,
-      "endDate": "2028-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
     {
       "id": "6421101",
@@ -1116,12 +1115,29 @@
         "No"
       ],
       "prices": [
-        0.0245,
-        0.9755
+        0.029,
+        0.971
       ],
-      "volume": 6634.325254,
-      "liquidity": 23939.00344,
+      "volume": 11477.205254,
+      "liquidity": 22470.8302,
       "endDate": "2027-07-01T03:59:00Z",
+      "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
+    },
+    {
+      "id": "6421100",
+      "question": "Will any country leave NATO by December 31, 2027?",
+      "slug": "will-any-country-leave-nato-in-2025",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.128,
+        0.872
+      ],
+      "volume": 10585.971148999999,
+      "liquidity": 22708.62975,
+      "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
     {
@@ -1154,7 +1170,7 @@
         0.665
       ],
       "volume": 1176.159514,
-      "liquidity": 14581.9596,
+      "liquidity": 15062.9816,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
     }
@@ -1162,27 +1178,39 @@
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Nvidia delays quarterly filing after uncovering internal control weaknesses",
+      "title": "Bitcoin down 13.8% at $41,399",
       "desc": "",
-      "link": "https://www.investing.com/news/company-news/nvidia-delays-quarterly-filing-after-uncovering-internal-control-weaknesses-5068583",
-      "pubDate": "2026-12-05 04:59:11",
-      "pubISO": "2026-12-05 04:59:11",
+      "link": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949",
+      "pubDate": "2026-12-05 13:18:22",
+      "pubISO": "2026-12-05 13:18:22",
+      "sentiment": "neutral",
+      "instruments": [
+        "BTC"
+      ]
+    },
+    {
+      "source": "Investing.com",
+      "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
+      "pubDate": "2026-12-05 14:00:22",
+      "pubISO": "2026-12-05 14:00:22",
       "sentiment": "neutral",
       "instruments": [
         "NASDAQ"
       ]
     },
     {
-      "source": "BBC World",
-      "title": "Wall Street to launch all-night share trading",
-      "desc": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 13:26:00 GMT",
-      "pubISO": "2026-12-04T13:26:00+00:00",
-      "sentiment": "neutral",
+      "source": "Investing.com",
+      "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
+      "pubDate": "2026-12-05 14:30:21",
+      "pubISO": "2026-12-05 14:30:21",
+      "sentiment": "bearish",
       "instruments": [
-        "SPX",
-        "NASDAQ"
+        "NASDAQ",
+        "BTC"
       ]
     },
     {
@@ -1198,30 +1226,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
-      "desc": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
-      "link": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss",
-      "pubDate": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "pubISO": "2026-12-04T21:02:42+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "NASDAQ"
-      ]
-    },
-    {
-      "source": "BBC World",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "desc": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 21:14:42 GMT",
-      "pubISO": "2026-12-04T21:14:42+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "NASDAQ"
-      ]
-    },
-    {
       "source": "CNBC Markets",
       "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
       "desc": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
@@ -1231,54 +1235,6 @@
       "sentiment": "neutral",
       "instruments": [
         "NASDAQ"
-      ]
-    },
-    {
-      "source": "MarketWatch",
-      "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "desc": "\u201cHe said I\u2019m treating a conversation we had 10 years ago as a contract.\u201d",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "pubDate": "Fri, 04 Dec 2026 23:01:00 GMT",
-      "pubISO": "2026-12-04T23:01:00+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "10Y"
-      ]
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Here\u2019s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-      "desc": "Also in Weekend Reads: What\u2019s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "pubDate": "Fri, 04 Dec 2026 23:07:00 GMT",
-      "pubISO": "2026-12-04T23:07:00+00:00",
-      "sentiment": "bearish",
-      "instruments": [
-        "NASDAQ"
-      ]
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols",
-      "desc": "The company says senior leaders \u201cfailed to set an appropriate tone.\u201d",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-      "pubDate": "Fri, 04 Dec 2026 23:08:00 GMT",
-      "pubISO": "2026-12-04T23:08:00+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "NASDAQ"
-      ]
-    },
-    {
-      "source": "MarketWatch",
-      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-      "desc": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21.",
-      "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-      "pubDate": "Fri, 04 Dec 2026 23:38:00 GMT",
-      "pubISO": "2026-12-04T23:38:00+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "SPX"
       ]
     },
     {
@@ -1403,30 +1359,6 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-      "desc": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-      "pubDate": "Sat, 05 Dec 2026 00:00:00 +0000",
-      "pubISO": "2026-12-05T00:00:00+00:00",
-      "sentiment": "bearish",
-      "instruments": [
-        "WTI"
-      ]
-    },
-    {
-      "source": "MarketWatch",
-      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-      "desc": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours.",
-      "link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-      "pubDate": "Sat, 05 Dec 2026 02:02:00 GMT",
-      "pubISO": "2026-12-05T02:02:00+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "NASDAQ"
-      ]
-    },
-    {
       "source": "BBC World",
       "title": "The biggest revelations of Jensen Huang's week in Washington",
       "desc": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
@@ -1439,36 +1371,12 @@
       ]
     },
     {
-      "source": "Al Jazeera",
-      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz \u2018in good shape\u2019",
-      "desc": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
-      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-      "pubDate": "Sat, 05 Dec 2026 02:14:48 +0000",
-      "pubISO": "2026-12-05T02:14:48+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "WTI"
-      ]
-    },
-    {
       "source": "BBC World",
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "desc": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
       "pubDate": "Sat, 05 Dec 2026 02:34:15 GMT",
       "pubISO": "2026-12-05T02:34:15+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "NASDAQ"
-      ]
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Why Nvidia\u2019s CEO says he cut off contact with Alice Huang \u2014 and other takeaways from his House testimony",
-      "desc": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing.",
-      "link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-      "pubDate": "Sat, 05 Dec 2026 03:07:00 GMT",
-      "pubISO": "2026-12-05T03:07:00+00:00",
       "sentiment": "neutral",
       "instruments": [
         "NASDAQ"
@@ -1488,14 +1396,14 @@
     },
     {
       "source": "Al Jazeera",
-      "title": "Nvidia CEO accused of \u2018willful blindness\u2019 after transcript released",
-      "desc": "Transcript shows Jensen Huang said &#039;I don&#039;t recall&#039; and &#039;I don\u2019t know&#039; at least 200 times during closed-door testimony.",
-      "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss",
-      "pubDate": "Sat, 05 Dec 2026 03:48:59 +0000",
-      "pubISO": "2026-12-05T03:48:59+00:00",
-      "sentiment": "neutral",
+      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+      "desc": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+      "pubDate": "Sat, 05 Dec 2026 11:29:30 +0000",
+      "pubISO": "2026-12-05T11:29:30+00:00",
+      "sentiment": "bearish",
       "instruments": [
-        "NASDAQ"
+        "WTI"
       ]
     },
     {
@@ -1503,23 +1411,133 @@
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "pubDate": "Sat, 05 Dec 2026 03:57:42 GMT",
-      "pubISO": "2026-12-05T03:57:42+00:00",
+      "pubDate": "Sat, 05 Dec 2026 12:28:39 GMT",
+      "pubISO": "2026-12-05T12:28:39+00:00",
       "sentiment": "neutral",
       "instruments": [
         "WTI"
       ]
     },
     {
-      "source": "Al Jazeera",
-      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
-      "desc": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss",
-      "pubDate": "Sat, 05 Dec 2026 04:16:28 +0000",
-      "pubISO": "2026-12-05T04:16:28+00:00",
+      "source": "MarketWatch",
+      "title": "Why has the stock market\u2019s most famous predictor failed?",
+      "desc": "The market might not be as overvalued as we thought, but it\u2019s not all good news",
+      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+      "pubDate": "Sat, 05 Dec 2026 13:14:00 GMT",
+      "pubISO": "2026-12-05T13:14:00+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "SPX"
+      ]
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Here\u2019s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+      "desc": "Also in Weekend Reads: What\u2019s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+      "pubDate": "Sat, 05 Dec 2026 13:24:00 GMT",
+      "pubISO": "2026-12-05T13:24:00+00:00",
       "sentiment": "bearish",
       "instruments": [
-        "WTI"
+        "NASDAQ"
+      ]
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Top Wall Street analysts like these 3 dividend stocks for consistent income",
+      "desc": "Three dividend-paying stocks that are highlighted by Wall Street\u2019s top pros, as tracked by TipRanks.",
+      "link": "https://www.cnbc.com/2026/11/08/top-analysts-like-these-3-dividend-stocks-for-consistent-income.html",
+      "pubDate": "Sun, 08 Nov 2026 11:47:24 GMT",
+      "pubISO": "2026-11-08T11:47:24+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "SPX"
+      ]
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "The Nasdaq is in freefall. Here's one stock to look at",
+      "desc": "Elevated options premiums are creating an opportunity in Amazon",
+      "link": "https://www.cnbc.com/2026/11/22/the-nasdaq-is-in-freefall-heres-one-stock-to-look-at.html",
+      "pubDate": "Sun, 22 Nov 2026 12:10:39 GMT",
+      "pubISO": "2026-11-22T12:10:39+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "NASDAQ"
+      ]
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Top Wall Street analysts favor these 3 dividend stocks for strong returns",
+      "desc": "Wall Street analysts can help shortlist attractive dividend-paying stocks, as their recommendations are backed by thorough analysis of a company's financials.",
+      "link": "https://www.cnbc.com/2026/11/22/top-wall-street-analysts-favor-these-stocks-for-strong-returns.html",
+      "pubDate": "Sun, 22 Nov 2026 12:13:56 GMT",
+      "pubISO": "2026-11-22T12:13:56+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "SPX"
+      ]
+    },
+    {
+      "source": "BBC World",
+      "title": "Watch: Key moments from Jensen Huang\u2019s first public US Senate hearing",
+      "desc": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+      "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Thu, 03 Dec 2026 17:17:29 GMT",
+      "pubISO": "2026-12-03T17:17:29+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "NASDAQ"
+      ]
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Semiconductor chips are the new oil. Here's why",
+      "desc": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
+      "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+      "pubDate": "Thu, 26 Nov 2026 17:52:15 GMT",
+      "pubISO": "2026-11-26T17:52:15+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "NASDAQ"
+      ]
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "South Korea exports more than double in November as chip shipments surge 265%",
+      "desc": "South Korea\u2019s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
+      "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+      "pubDate": "Tue, 01 Dec 2026 08:27:32 GMT",
+      "pubISO": "2026-12-01T08:27:32+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "NASDAQ"
+      ]
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "desc": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
+      "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "pubDate": "Tue, 01 Dec 2026 13:19:09 GMT",
+      "pubISO": "2026-12-01T13:19:09+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "NASDAQ",
+        "10Y"
+      ]
+    },
+    {
+      "source": "CNBC Markets",
+      "title": "Nvidia has lost $2 trillion in value. Here's what options traders expect from earnings",
+      "desc": "Nvidia options are pricing in a bigger move than usual.",
+      "link": "https://www.cnbc.com/2026/11/17/nvidia-has-lost-2-trillion-in-value-heres-what-options-traders-expect-from-earnings.html",
+      "pubDate": "Tue, 17 Nov 2026 13:16:43 GMT",
+      "pubISO": "2026-11-17T13:16:43+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "SPX",
+        "NASDAQ"
       ]
     }
   ],
@@ -1528,19 +1546,20 @@
       "instrument": "BTC",
       "label": "Bitcoin",
       "direction": "SELL",
-      "confidence": "MEDIUM",
-      "entry": 44976.01,
-      "expected_move_pct": -3.35,
+      "confidence": "HIGH",
+      "entry": 42889.6,
+      "expected_move_pct": -6.0,
       "volatility": "HIGH",
-      "score": -0.335,
+      "score": -0.635,
       "reasons": [
+        "News sentiment bearish (0B/1S)",
         "Polymarket 0.0% vs MiroFish 85% (85pt gap)",
-        "Momentum -24.56% today",
+        "Momentum -28.06% today",
         "DXY barometer +0.53%"
       ],
-      "news_count": 0,
+      "news_count": 2,
       "bull_headlines": 0,
-      "bear_headlines": 0,
+      "bear_headlines": 1,
       "polymarket_prob": 0.0,
       "polymarket_url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025",
       "polymarket_question": "Trump eliminates capital gains tax on crypto in 2025?",
@@ -1559,26 +1578,26 @@
           85.0,
           85.0
         ],
-        "timestamp": "2026-12-05T05:23:28.540866Z"
+        "timestamp": "2026-12-05T14:56:34.324393Z"
       },
-      "day_change_pct": -24.56,
-      "timestamp": "2026-12-05T05:23:40.471443+00:00"
+      "day_change_pct": -28.06,
+      "timestamp": "2026-12-05T14:56:40.104358+00:00"
     },
     {
       "instrument": "WTI",
       "label": "WTI Crude",
       "direction": "SELL",
       "confidence": "MEDIUM",
-      "entry": 83.07,
+      "entry": 83.15,
       "expected_move_pct": -2.25,
       "volatility": "MEDIUM",
       "score": -0.3,
       "reasons": [
-        "News sentiment bearish (0B/2S)"
+        "News sentiment bearish (0B/1S)"
       ],
-      "news_count": 6,
+      "news_count": 4,
       "bull_headlines": 0,
-      "bear_headlines": 2,
+      "bear_headlines": 1,
       "polymarket_prob": null,
       "polymarket_url": null,
       "polymarket_question": null,
@@ -1597,10 +1616,10 @@
           47.0,
           47.0
         ],
-        "timestamp": "2026-12-05T05:23:28.540866Z"
+        "timestamp": "2026-12-05T14:56:34.324393Z"
       },
-      "day_change_pct": 0.81,
-      "timestamp": "2026-12-05T05:23:40.471284+00:00"
+      "day_change_pct": 0.91,
+      "timestamp": "2026-12-05T14:56:40.104154+00:00"
     },
     {
       "instrument": "NASDAQ",
@@ -1612,11 +1631,11 @@
       "volatility": "LOW",
       "score": -0.3,
       "reasons": [
-        "News sentiment bearish (0B/1S)"
+        "News sentiment bearish (0B/2S)"
       ],
       "news_count": 20,
       "bull_headlines": 0,
-      "bear_headlines": 1,
+      "bear_headlines": 2,
       "polymarket_prob": null,
       "polymarket_url": null,
       "polymarket_question": null,
@@ -1635,22 +1654,22 @@
           38.0,
           38.0
         ],
-        "timestamp": "2026-12-05T05:23:28.540866Z"
+        "timestamp": "2026-12-05T14:56:34.324393Z"
       },
       "day_change_pct": 0.24,
-      "timestamp": "2026-12-05T05:23:40.471397+00:00"
+      "timestamp": "2026-12-05T14:56:40.104298+00:00"
     },
     {
       "instrument": "ETH",
       "label": "Ethereum",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 1413.11,
+      "entry": 1308.3,
       "expected_move_pct": 1.0,
       "volatility": "HIGH",
       "score": -0.08,
       "reasons": [
-        "Momentum -14.96% today",
+        "Momentum -21.27% today",
         "DXY barometer +0.53%"
       ],
       "news_count": 0,
@@ -1674,22 +1693,22 @@
           76.0,
           76.0
         ],
-        "timestamp": "2026-12-05T05:23:28.540866Z"
+        "timestamp": "2026-12-05T14:56:34.324393Z"
       },
-      "day_change_pct": -14.96,
-      "timestamp": "2026-12-05T05:23:40.471484+00:00"
+      "day_change_pct": -21.27,
+      "timestamp": "2026-12-05T14:56:40.104442+00:00"
     },
     {
       "instrument": "XAUUSD",
       "label": "Gold",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 3820.1,
+      "entry": 3783.3,
       "expected_move_pct": 0.15,
       "volatility": "LOW",
       "score": 0.04,
       "reasons": [
-        "Momentum +4.21% today",
+        "Momentum +3.21% today",
         "DXY barometer +0.53%"
       ],
       "news_count": 0,
@@ -1713,10 +1732,10 @@
           86.0,
           86.0
         ],
-        "timestamp": "2026-12-05T05:23:28.540866Z"
+        "timestamp": "2026-12-05T14:56:34.324393Z"
       },
-      "day_change_pct": 4.21,
-      "timestamp": "2026-12-05T05:23:40.471175+00:00"
+      "day_change_pct": 3.21,
+      "timestamp": "2026-12-05T14:56:40.104063+00:00"
     },
     {
       "instrument": "SPX",
@@ -1730,7 +1749,7 @@
       "reasons": [
         "No strong directional catalyst"
       ],
-      "news_count": 4,
+      "news_count": 6,
       "bull_headlines": 0,
       "bear_headlines": 0,
       "polymarket_prob": null,
@@ -1751,10 +1770,10 @@
           47.0,
           47.0
         ],
-        "timestamp": "2026-12-05T05:23:28.540866Z"
+        "timestamp": "2026-12-05T14:56:34.324393Z"
       },
       "day_change_pct": -0.01,
-      "timestamp": "2026-12-05T05:23:40.471339+00:00"
+      "timestamp": "2026-12-05T14:56:40.104225+00:00"
     }
   ],
   "polySignals": [
@@ -1904,12 +1923,12 @@
     },
     {
       "question": "US x Russia military clash by December 31, 2026?",
-      "polymarket_prob": 2.4,
+      "polymarket_prob": 2.2,
       "mirofish_prob": 62.0,
-      "divergence": 59.7,
+      "divergence": 59.8,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 1090218.0884220004,
+      "volume": 1090230.3308710004,
       "url": "https://polymarket.com/event/us-x-russia-military-clash-by",
       "endDate": "2027-01-01T04:59:00Z",
       "mirofish_debate": null
@@ -1921,7 +1940,7 @@
       "divergence": 58.8,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 248337.36460500004,
+      "volume": 248337.364605,
       "url": "https://polymarket.com/event/ukraine-election-held-in-2025",
       "endDate": "2027-01-01T04:59:00Z",
       "mirofish_debate": null
@@ -1940,9 +1959,9 @@
     },
     {
       "question": "NATO/EU troops fighting in Ukraine by December 31, 2026?",
-      "polymarket_prob": 2.8,
+      "polymarket_prob": 2.9,
       "mirofish_prob": 60.0,
-      "divergence": 57.2,
+      "divergence": 57.0,
       "direction": "YES likely",
       "confidence": "HIGH",
       "volume": 161682.99355300004,
@@ -2000,24 +2019,24 @@
     },
     {
       "question": "Will any country leave NATO by December 31, 2026?",
-      "polymarket_prob": 2.5,
+      "polymarket_prob": 2.4,
       "mirofish_prob": 50.0,
-      "divergence": 47.5,
+      "divergence": 47.6,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 429062.88559699996,
+      "volume": 429520.585597,
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025",
       "endDate": "2027-01-01T04:59:00Z",
       "mirofish_debate": null
     },
     {
       "question": "China x India military clash by December 31, 2026?",
-      "polymarket_prob": 4.6,
+      "polymarket_prob": 3.0,
       "mirofish_prob": 50.0,
-      "divergence": 45.4,
+      "divergence": 47.0,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 239288.845047,
+      "volume": 239420.956046,
       "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31",
       "endDate": "2027-01-01T04:59:00Z",
       "mirofish_debate": null
@@ -2048,12 +2067,12 @@
     },
     {
       "question": "Will Russia invade a NATO country by December 31, 2026?",
-      "polymarket_prob": 1.4,
+      "polymarket_prob": 1.1,
       "mirofish_prob": 30.0,
-      "divergence": 28.6,
+      "divergence": 28.8,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 598128.0901279999,
+      "volume": 598384.0001279998,
       "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025",
       "endDate": "2027-01-01T04:59:00Z",
       "mirofish_debate": null
@@ -2095,9 +2114,9 @@
         "name": "XAUUSD",
         "label": "Gold",
         "symbol": "GC=F",
-        "price": 3820.1,
-        "day_change": 154.3,
-        "day_change_pct": 4.21,
+        "price": 3783.3,
+        "day_change": 117.5,
+        "day_change_pct": 3.21,
         "high_52w": 5586.2,
         "low_52w": 3425.2,
         "closes_5d": [
@@ -2114,9 +2133,9 @@
         "name": "WTI",
         "label": "WTI Crude",
         "symbol": "CL=F",
-        "price": 83.07,
-        "day_change": 0.67,
-        "day_change_pct": 0.81,
+        "price": 83.15,
+        "day_change": 0.75,
+        "day_change_pct": 0.91,
         "high_52w": 119.48,
         "low_52w": 54.98,
         "closes_5d": [
@@ -2171,16 +2190,17 @@
         "name": "BTC",
         "label": "Bitcoin",
         "symbol": "BTC-USD",
-        "price": 44976.01,
-        "day_change": -14645.572,
-        "day_change_pct": -24.56,
+        "price": 42889.6,
+        "day_change": -16731.982,
+        "day_change_pct": -28.06,
         "high_52w": 97860.6,
-        "low_52w": 43277.99,
+        "low_52w": 41185.41,
         "closes_5d": [
           59621.582,
           58867.9922,
           52760.8906,
-          44976.0117
+          45358.2891,
+          42889.6016
         ],
         "tradable": true,
         "barometer": false
@@ -2189,16 +2209,17 @@
         "name": "ETH",
         "label": "Ethereum",
         "symbol": "ETH-USD",
-        "price": 1413.11,
-        "day_change": -248.5431,
-        "day_change_pct": -14.96,
+        "price": 1308.3,
+        "day_change": -353.3531,
+        "day_change_pct": -21.27,
         "high_52w": 3446.6228,
-        "low_52w": 1360.8191,
+        "low_52w": 1262.8961,
         "closes_5d": [
           1661.6531,
           1645.0164,
           1610.955,
-          1413.11
+          1412.3503,
+          1308.3
         ],
         "tradable": true,
         "barometer": false
@@ -2210,7 +2231,7 @@
         "price": 104.945,
         "day_change": 0.555,
         "day_change_pct": 0.53,
-        "high_52w": 105.308,
+        "high_52w": 105.31,
         "low_52w": 95.55,
         "closes_5d": [
           104.39,
@@ -2249,7 +2270,7 @@
         "day_change": 0.099,
         "day_change_pct": 2.01,
         "high_52w": 5.364,
-        "low_52w": 3.956,
+        "low_52w": null,
         "closes_5d": [
           4.923,
           5.054,
@@ -2282,7 +2303,7 @@
     ]
   },
   "mirofishDebates": {
-    "timestamp": "2026-12-05T05:23:28.540866Z",
+    "timestamp": "2026-12-05T14:56:34.324393Z",
     "sim_metadata": {
       "version": "2.0",
       "agents_per_instrument": 7,
