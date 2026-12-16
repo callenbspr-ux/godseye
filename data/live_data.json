@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "2026-12-16T06:11:59.900302+00:00",
-  "fetchedDisplay": "2026-12-16 06:11 UTC",
+  "fetchedAt": "2026-12-16T09:42:11.527723+00:00",
+  "fetchedDisplay": "2026-12-16 09:42 UTC",
   "prices": {
     "XAUUSD": {
       "name": "XAUUSD",
       "symbol": "GC=F",
-      "price": 3704.1,
+      "price": 3677.7,
       "prev_close": 3743.7,
-      "day_change": -39.6,
-      "day_change_pct": -1.06,
+      "day_change": -66.0,
+      "day_change_pct": -1.76,
       "high_52w": 5586.2,
       "low_52w": 3425.2,
       "intraday_high": 3727.2,
-      "intraday_low": 3691.3,
+      "intraday_low": 3667.7,
       "closes_5d": [
         3743.7,
         3689.6001,
         3738.1001,
-        3704.1001
+        3677.7
       ],
       "ohlc_5d": [
         {
@@ -45,28 +45,28 @@
           "time": 1797397200,
           "open": 3725.0,
           "high": 3727.2,
-          "low": 3691.3,
-          "close": 3704.1001
+          "low": 3667.7,
+          "close": 3677.7
         }
       ],
-      "fetchedAt": "2026-12-16T06:11:50.932968+00:00"
+      "fetchedAt": "2026-12-16T09:42:06.654741+00:00"
     },
     "WTI": {
       "name": "WTI",
       "symbol": "CL=F",
-      "price": 76.44,
+      "price": 76.13,
       "prev_close": 77.2,
-      "day_change": -0.76,
-      "day_change_pct": -0.98,
+      "day_change": -1.07,
+      "day_change_pct": -1.39,
       "high_52w": 119.48,
       "low_52w": 54.98,
-      "intraday_high": 76.75,
+      "intraday_high": 76.74,
       "intraday_low": 75.81,
       "closes_5d": [
         77.2,
         77.52,
         76.08,
-        76.44
+        76.13
       ],
       "ohlc_5d": [
         {
@@ -93,12 +93,12 @@
         {
           "time": 1797397200,
           "open": 76.1,
-          "high": 76.75,
+          "high": 76.74,
           "low": 75.81,
-          "close": 76.44
+          "close": 76.13
         }
       ],
-      "fetchedAt": "2026-12-16T06:11:51.068489+00:00"
+      "fetchedAt": "2026-12-16T09:42:06.718625+00:00"
     },
     "SPX": {
       "name": "SPX",
@@ -147,7 +147,7 @@
           "close": 6984.5801
         }
       ],
-      "fetchedAt": "2026-12-16T06:11:51.200752+00:00"
+      "fetchedAt": "2026-12-16T09:42:06.771695+00:00"
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -196,24 +196,25 @@
           "close": 23308.75
         }
       ],
-      "fetchedAt": "2026-12-16T06:11:51.332548+00:00"
+      "fetchedAt": "2026-12-16T09:42:06.829304+00:00"
     },
     "BTC": {
       "name": "BTC",
       "symbol": "BTC-USD",
-      "price": 44746.34,
+      "price": 43848.3,
       "prev_close": 47602.062,
-      "day_change": -2855.722,
-      "day_change_pct": -6.0,
+      "day_change": -3753.762,
+      "day_change_pct": -7.89,
       "high_52w": 97860.6,
       "low_52w": 40863.93,
       "intraday_high": 45093.348,
-      "intraday_low": 44086.426,
+      "intraday_low": 43568.59,
       "closes_5d": [
         47602.0625,
         47585.7734,
         45696.6406,
-        44746.3398
+        44234.3945,
+        43848.3008
       ],
       "ohlc_5d": [
         {
@@ -238,31 +239,39 @@
           "close": 45696.6406
         },
         {
+          "time": 1797292800,
+          "open": 45696.6406,
+          "high": 46050.7227,
+          "low": 43646.75,
+          "close": 44234.3945
+        },
+        {
           "time": 1797379200,
           "open": 44238.8867,
           "high": 45093.3477,
-          "low": 44086.4258,
-          "close": 44746.3398
+          "low": 43568.5898,
+          "close": 43848.3008
         }
       ],
-      "fetchedAt": "2026-12-16T06:11:51.465511+00:00"
+      "fetchedAt": "2026-12-16T09:42:06.888529+00:00"
     },
     "ETH": {
       "name": "ETH",
       "symbol": "ETH-USD",
-      "price": 1404.75,
+      "price": 1365.34,
       "prev_close": 1457.7064,
-      "day_change": -52.9564,
-      "day_change_pct": -3.63,
+      "day_change": -92.3664,
+      "day_change_pct": -6.34,
       "high_52w": 3397.8977,
       "low_52w": 1245.5219,
       "intraday_high": 1409.9564,
-      "intraday_low": 1375.078,
+      "intraday_low": 1356.385,
       "closes_5d": [
         1457.7064,
         1469.5276,
         1383.4368,
-        1404.75
+        1379.5851,
+        1365.34
       ],
       "ohlc_5d": [
         {
@@ -287,30 +296,37 @@
           "close": 1383.4368
         },
         {
+          "time": 1797292800,
+          "open": 1383.4368,
+          "high": 1420.6692,
+          "low": 1351.4561,
+          "close": 1379.5851
+        },
+        {
           "time": 1797379200,
           "open": 1379.6539,
           "high": 1409.9564,
-          "low": 1375.078,
-          "close": 1404.75
+          "low": 1356.385,
+          "close": 1365.34
         }
       ],
-      "fetchedAt": "2026-12-16T06:11:51.595982+00:00"
+      "fetchedAt": "2026-12-16T09:42:06.918027+00:00"
     },
     "DXY": {
       "name": "DXY",
       "symbol": "DX-Y.NYB",
-      "price": 106.021,
+      "price": 106.234,
       "prev_close": 105.51,
-      "day_change": 0.511,
-      "day_change_pct": 0.48,
-      "high_52w": 106.04,
+      "day_change": 0.724,
+      "day_change_pct": 0.69,
+      "high_52w": 106.292,
       "low_52w": 95.55,
-      "intraday_high": 106.04,
+      "intraday_high": 106.292,
       "intraday_low": 105.797,
       "closes_5d": [
         105.51,
         105.92,
-        106.021
+        106.234
       ],
       "ohlc_5d": [
         {
@@ -330,38 +346,31 @@
         {
           "time": 1797397200,
           "open": 105.815,
-          "high": 106.04,
+          "high": 106.292,
           "low": 105.797,
-          "close": 106.021
+          "close": 106.234
         }
       ],
-      "fetchedAt": "2026-12-16T06:11:51.773333+00:00"
+      "fetchedAt": "2026-12-16T09:42:06.973216+00:00"
     },
     "VIX": {
       "name": "VIX",
       "symbol": "^VIX",
-      "price": 25.4,
-      "prev_close": 20.73,
-      "day_change": 4.67,
-      "day_change_pct": 22.53,
+      "price": 24.23,
+      "prev_close": 26.23,
+      "day_change": -2.0,
+      "day_change_pct": -7.62,
       "high_52w": 40.03,
-      "low_52w": null,
-      "intraday_high": null,
-      "intraday_low": null,
+      "low_52w": 13.38,
+      "intraday_high": 24.51,
+      "intraday_low": 24.21,
       "closes_5d": [
-        20.73,
         26.23,
         23.25,
-        24.61
+        24.61,
+        24.23
       ],
       "ohlc_5d": [
-        {
-          "time": 1796803200,
-          "open": 22.71,
-          "high": 23.33,
-          "low": 20.47,
-          "close": 20.73
-        },
         {
           "time": 1796889600,
           "open": 21.7,
@@ -382,9 +391,16 @@
           "high": 25.3,
           "low": 21.97,
           "close": 24.61
+        },
+        {
+          "time": 1797408000,
+          "open": 24.42,
+          "high": 24.51,
+          "low": 24.21,
+          "close": 24.23
         }
       ],
-      "fetchedAt": "2026-12-16T06:11:51.906174+00:00"
+      "fetchedAt": "2026-12-16T09:42:07.030272+00:00"
     },
     "10Y": {
       "name": "10Y",
@@ -394,9 +410,9 @@
       "day_change": -0.098,
       "day_change_pct": -1.99,
       "high_52w": 5.364,
-      "low_52w": 3.956,
-      "intraday_high": 4.879,
-      "intraday_low": 4.823,
+      "low_52w": null,
+      "intraday_high": null,
+      "intraday_low": null,
       "closes_5d": [
         4.937,
         4.929,
@@ -433,7 +449,7 @@
           "close": 4.859
         }
       ],
-      "fetchedAt": "2026-12-16T06:11:52.050430+00:00"
+      "fetchedAt": "2026-12-16T09:42:07.100694+00:00"
     },
     "DOW": {
       "name": "DOW",
@@ -482,7 +498,7 @@
           "close": 48499.5508
         }
       ],
-      "fetchedAt": "2026-12-16T06:11:52.184004+00:00"
+      "fetchedAt": "2026-12-16T09:42:07.156385+00:00"
     }
   },
   "gold_spot": {
@@ -568,11 +584,11 @@
         "No"
       ],
       "prices": [
-        0.0105,
-        0.9895
+        0.008,
+        0.992
       ],
       "volume": 1090892.850549,
-      "liquidity": 17715.04684,
+      "liquidity": 17329.99401,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/us-x-russia-military-clash-by"
     },
@@ -640,7 +656,7 @@
         0.9935
       ],
       "volume": 632239.625758,
-      "liquidity": 71508.73638,
+      "liquidity": 72202.32835,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025"
     },
@@ -674,7 +690,7 @@
         0.9895
       ],
       "volume": 431680.2898499999,
-      "liquidity": 34823.87663,
+      "liquidity": 34777.75063,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -759,7 +775,7 @@
         0.984
       ],
       "volume": 249523.416438,
-      "liquidity": 18927.97351,
+      "liquidity": 19547.57326,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-held-in-2025"
     },
@@ -776,7 +792,7 @@
         0.99
       ],
       "volume": 247091.737547,
-      "liquidity": 20675.16434,
+      "liquidity": 22009.68391,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31"
     },
@@ -844,7 +860,7 @@
         0.9755
       ],
       "volume": 161760.54355299997,
-      "liquidity": 43640.3737,
+      "liquidity": 42826.54503,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025"
     },
@@ -878,7 +894,7 @@
         0.985
       ],
       "volume": 116905.30001,
-      "liquidity": 22613.7274,
+      "liquidity": 22969.89266,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
     },
@@ -993,11 +1009,11 @@
         "No"
       ],
       "prices": [
-        0.006,
-        0.994
+        0.012,
+        0.988
       ],
-      "volume": 35685.016011,
-      "liquidity": 1226.30773,
+      "volume": 36920.341566,
+      "liquidity": 2545.55481,
       "endDate": "2027-01-01T05:00:00Z",
       "url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025"
     },
@@ -1014,7 +1030,7 @@
         0.883
       ],
       "volume": 17205.776479,
-      "liquidity": 16705.79535076,
+      "liquidity": 16426.21000076,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -1031,7 +1047,7 @@
         0.735
       ],
       "volume": 13986.07112,
-      "liquidity": 3344.4529,
+      "liquidity": 3349.0628,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/uk-election-called-by"
     },
@@ -1048,7 +1064,7 @@
         0.973
       ],
       "volume": 11627.205254,
-      "liquidity": 20791.88843,
+      "liquidity": 20221.62151,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -1064,8 +1080,8 @@
         0.2155,
         0.7845
       ],
-      "volume": 3975.338857,
-      "liquidity": 2794.67481,
+      "volume": 4020.378857,
+      "liquidity": 2845.69471,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
     },
@@ -1090,14 +1106,14 @@
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "title": "Factbox-Major brokerages expect S&P 500 index to extend gains in 2027",
       "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/nvidia-ceo-huang-disclosed-more-sexual-encounters-with-foreign-nationals-nyt-reports-5088665",
-      "pubDate": "2026-12-16 05:48:23",
-      "pubISO": "2026-12-16 05:48:23",
+      "link": "https://www.investing.com/news/economy-news/factboxmajor-brokerages-expect-sp-500-index-to-extend-gains-in-2027-5086810",
+      "pubDate": "2026-12-16 09:24:19",
+      "pubISO": "2026-12-16 09:24:19",
       "sentiment": "neutral",
       "instruments": [
-        "NASDAQ"
+        "SPX"
       ]
     },
     {
@@ -1348,22 +1364,46 @@
       ]
     },
     {
+      "source": "MarketWatch",
+      "title": "Did New York Fed President John Williams just tip the central bank\u2019s hand? Goldman Sachs thinks so.",
+      "desc": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals in insisting the Federal Reserve would raise interest rates just once more next year, even as the central bank\u2019s own members projected two or possibly three more increas",
+      "link": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+      "pubDate": "Wed, 16 Dec 2026 09:23:00 GMT",
+      "pubISO": "2026-12-16T09:23:00+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "XAUUSD",
+        "SPX",
+        "10Y"
+      ]
+    },
+    {
       "source": "Investing.com",
-      "title": "Sharp shares rally on sale of idle display plant to Renesas",
+      "title": "Euro zone growth slows to six-month low in December but new orders, confidence improve, PMI shows",
       "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/sharp-shares-rally-on-sale-of-idle-display-plant-to-renesas-5088952",
-      "pubDate": "2026-12-16 05:51:58",
-      "pubISO": "2026-12-16 05:51:58",
-      "sentiment": "bullish",
+      "link": "https://www.investing.com/news/economic-indicators/euro-zone-growth-slows-to-sixmonth-low-in-december-but-new-orders-confidence-improve-pmi-shows-5089289",
+      "pubDate": "2026-12-16 09:18:24",
+      "pubISO": "2026-12-16 09:18:24",
+      "sentiment": "neutral",
       "instruments": []
     },
     {
       "source": "Investing.com",
-      "title": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.14%",
+      "title": "Indonesia central bank surprises with rate hike to defend \u2019too cheap\u2019 rupiah",
       "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-214-5088954",
-      "pubDate": "2026-12-16 06:00:04",
-      "pubISO": "2026-12-16 06:00:04",
+      "link": "https://www.investing.com/news/economy-news/indonesia-central-bank-hikes-rates-again-to-support-rupiah-5089095",
+      "pubDate": "2026-12-16 09:18:40",
+      "pubISO": "2026-12-16 09:18:40",
+      "sentiment": "neutral",
+      "instruments": []
+    },
+    {
+      "source": "Investing.com",
+      "title": "Volkswagen plans to adjust its China-made car software for European market, source says",
+      "desc": "",
+      "link": "https://www.investing.com/news/stock-market-news/volkswagen-plans-to-adjust-its-chinamade-car-software-for-european-market-source-says-5089298",
+      "pubDate": "2026-12-16 09:24:38",
+      "pubISO": "2026-12-16 09:24:38",
       "sentiment": "bearish",
       "instruments": []
     },
@@ -1416,26 +1456,6 @@
       "pubISO": "2026-12-11T20:37:45+00:00",
       "sentiment": "neutral",
       "instruments": []
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "AMD dives on short seller report of alleged China exposure",
-      "desc": "AMD closed down over 7% after a short seller alleged that its firmware showed up at a blacklisted Chinese company. AMD said it complies with U.S. law.",
-      "link": "https://www.cnbc.com/2026/11/19/amd-falls-on-short-seller-report-of-alleged-china-exposure.html",
-      "pubDate": "Fri, 20 Nov 2026 00:08:34 GMT",
-      "pubISO": "2026-11-20T00:08:34+00:00",
-      "sentiment": "bearish",
-      "instruments": []
-    },
-    {
-      "source": "CNBC Economy",
-      "title": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
-      "desc": "Modern China's first generation of entrepreneurs face a business transition test.",
-      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-      "pubDate": "Mon, 07 Dec 2026 00:52:54 GMT",
-      "pubISO": "2026-12-07T00:52:54+00:00",
-      "sentiment": "neutral",
-      "instruments": []
     }
   ],
   "tradingSignals": [
@@ -1444,14 +1464,15 @@
       "label": "Bitcoin",
       "direction": "SELL",
       "confidence": "HIGH",
-      "entry": 44746.34,
+      "entry": 43848.3,
       "expected_move_pct": -6.0,
       "volatility": "HIGH",
-      "score": -0.612,
+      "score": -0.632,
       "reasons": [
         "News sentiment bearish (0B/1S)",
         "Polymarket 0.0% vs MiroFish 84% (84pt gap)",
-        "Momentum -6.00% today"
+        "Momentum -7.89% today",
+        "DXY barometer +0.69%"
       ],
       "news_count": 1,
       "bull_headlines": 0,
@@ -1474,10 +1495,10 @@
           84.0,
           84.0
         ],
-        "timestamp": "2026-12-16T06:11:50.639335Z"
+        "timestamp": "2026-12-16T09:42:06.432284Z"
       },
-      "day_change_pct": -6.0,
-      "timestamp": "2026-12-16T06:11:59.899619+00:00"
+      "day_change_pct": -7.89,
+      "timestamp": "2026-12-16T09:42:11.527073+00:00"
     },
     {
       "instrument": "NASDAQ",
@@ -1492,7 +1513,7 @@
         "News sentiment bearish (0B/2S)",
         "Momentum -3.83% today"
       ],
-      "news_count": 15,
+      "news_count": 14,
       "bull_headlines": 0,
       "bear_headlines": 2,
       "polymarket_prob": null,
@@ -1513,60 +1534,62 @@
           68.0,
           68.0
         ],
-        "timestamp": "2026-12-16T06:11:50.639335Z"
+        "timestamp": "2026-12-16T09:42:06.432284Z"
       },
       "day_change_pct": -3.83,
-      "timestamp": "2026-12-16T06:11:59.899565+00:00"
+      "timestamp": "2026-12-16T09:42:11.526993+00:00"
     },
     {
-      "instrument": "SPX",
-      "label": "S&P 500",
+      "instrument": "XAUUSD",
+      "label": "Gold",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 6893.46,
-      "expected_move_pct": 0.18,
+      "entry": 3677.7,
+      "expected_move_pct": 0.3,
       "volatility": "LOW",
-      "score": -0.06,
+      "score": -0.08,
       "reasons": [
-        "Momentum -5.01% today"
+        "Momentum -1.76% today",
+        "DXY barometer +0.69%"
       ],
-      "news_count": 7,
+      "news_count": 1,
       "bull_headlines": 0,
       "bear_headlines": 0,
       "polymarket_prob": null,
       "polymarket_url": null,
       "polymarket_question": null,
-      "mirofish_base": 58.0,
+      "mirofish_base": 74.0,
       "mirofish_debate": {
-        "consensus_pct": 58.0,
-        "agents_bullish": 4,
-        "agents_bearish": 2,
+        "consensus_pct": 74.0,
+        "agents_bullish": 5,
+        "agents_bearish": 1,
         "agents_neutral": 1,
-        "top_narrative": "Earnings growth accelerating. Tech mega-caps showing operating leverage. 2026 PEG ratio justified given growth profile. ...",
-        "skeptic_counter": "Distribution days accumulating. Chart pattern suggests pullback to 5,250-5,300 zone on any macro headline. Final convict...",
+        "top_narrative": "Real yields turning negative across developed markets create a tailwind. Gold rerating from $2,400 to $2,600 is justifie...",
+        "skeptic_counter": "Options positioning shows dealer short building\u2014typical setup for mean reversion. Support test at $2,350 likely before c...",
         "sentiment_by_round": [
-          58.0,
-          58.0,
-          58.0,
-          58.0,
-          58.0
+          67.0,
+          74.0,
+          74.0,
+          74.0,
+          74.0
         ],
-        "timestamp": "2026-12-16T06:11:50.639335Z"
+        "timestamp": "2026-12-16T09:42:06.432284Z"
       },
-      "day_change_pct": -5.01,
-      "timestamp": "2026-12-16T06:11:59.899497+00:00"
+      "day_change_pct": -1.76,
+      "timestamp": "2026-12-16T09:42:11.526789+00:00"
     },
     {
       "instrument": "ETH",
       "label": "Ethereum",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 1404.75,
-      "expected_move_pct": 0.75,
+      "entry": 1365.34,
+      "expected_move_pct": 1.0,
       "volatility": "HIGH",
-      "score": -0.06,
+      "score": -0.08,
       "reasons": [
-        "Momentum -3.63% today"
+        "Momentum -6.34% today",
+        "DXY barometer +0.69%"
       ],
       "news_count": 0,
       "bull_headlines": 0,
@@ -1589,55 +1612,55 @@
           79.0,
           79.0
         ],
-        "timestamp": "2026-12-16T06:11:50.639335Z"
+        "timestamp": "2026-12-16T09:42:06.432284Z"
       },
-      "day_change_pct": -3.63,
-      "timestamp": "2026-12-16T06:11:59.899667+00:00"
+      "day_change_pct": -6.34,
+      "timestamp": "2026-12-16T09:42:11.527131+00:00"
     },
     {
-      "instrument": "XAUUSD",
-      "label": "Gold",
+      "instrument": "SPX",
+      "label": "S&P 500",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 3704.1,
-      "expected_move_pct": 0.0,
+      "entry": 6893.46,
+      "expected_move_pct": 0.18,
       "volatility": "LOW",
-      "score": 0.0,
+      "score": -0.06,
       "reasons": [
-        "No strong directional catalyst"
+        "Momentum -5.01% today"
       ],
-      "news_count": 0,
+      "news_count": 9,
       "bull_headlines": 0,
       "bear_headlines": 0,
       "polymarket_prob": null,
       "polymarket_url": null,
       "polymarket_question": null,
-      "mirofish_base": 74.0,
+      "mirofish_base": 58.0,
       "mirofish_debate": {
-        "consensus_pct": 74.0,
-        "agents_bullish": 5,
-        "agents_bearish": 1,
+        "consensus_pct": 58.0,
+        "agents_bullish": 4,
+        "agents_bearish": 2,
         "agents_neutral": 1,
-        "top_narrative": "Real yields turning negative across developed markets create a tailwind. Gold rerating from $2,400 to $2,600 is justifie...",
-        "skeptic_counter": "Options positioning shows dealer short building\u2014typical setup for mean reversion. Support test at $2,350 likely before c...",
+        "top_narrative": "Earnings growth accelerating. Tech mega-caps showing operating leverage. 2026 PEG ratio justified given growth profile. ...",
+        "skeptic_counter": "Distribution days accumulating. Chart pattern suggests pullback to 5,250-5,300 zone on any macro headline. Final convict...",
         "sentiment_by_round": [
-          67.0,
-          74.0,
-          74.0,
-          74.0,
-          74.0
+          58.0,
+          58.0,
+          58.0,
+          58.0,
+          58.0
         ],
-        "timestamp": "2026-12-16T06:11:50.639335Z"
+        "timestamp": "2026-12-16T09:42:06.432284Z"
       },
-      "day_change_pct": -1.06,
-      "timestamp": "2026-12-16T06:11:59.899345+00:00"
+      "day_change_pct": -5.01,
+      "timestamp": "2026-12-16T09:42:11.526929+00:00"
     },
     {
       "instrument": "WTI",
       "label": "WTI Crude",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 76.44,
+      "entry": 76.13,
       "expected_move_pct": 0.0,
       "volatility": "MEDIUM",
       "score": 0.0,
@@ -1665,10 +1688,10 @@
           46.0,
           46.0
         ],
-        "timestamp": "2026-12-16T06:11:50.639335Z"
+        "timestamp": "2026-12-16T09:42:06.432284Z"
       },
-      "day_change_pct": -0.98,
-      "timestamp": "2026-12-16T06:11:59.899427+00:00"
+      "day_change_pct": -1.39,
+      "timestamp": "2026-12-16T09:42:11.526869+00:00"
     }
   ],
   "polySignals": [
@@ -1710,9 +1733,9 @@
     },
     {
       "question": "US x Russia military clash by December 31, 2026?",
-      "polymarket_prob": 1.1,
+      "polymarket_prob": 0.8,
       "mirofish_prob": 62.0,
-      "divergence": 61.0,
+      "divergence": 61.2,
       "direction": "YES likely",
       "confidence": "HIGH",
       "volume": 1090892.850549,
@@ -2009,16 +2032,16 @@
         "name": "XAUUSD",
         "label": "Gold",
         "symbol": "GC=F",
-        "price": 3704.1,
-        "day_change": -39.6,
-        "day_change_pct": -1.06,
+        "price": 3677.7,
+        "day_change": -66.0,
+        "day_change_pct": -1.76,
         "high_52w": 5586.2,
         "low_52w": 3425.2,
         "closes_5d": [
           3743.7,
           3689.6001,
           3738.1001,
-          3704.1001
+          3677.7
         ],
         "tradable": true,
         "barometer": false
@@ -2027,16 +2050,16 @@
         "name": "WTI",
         "label": "WTI Crude",
         "symbol": "CL=F",
-        "price": 76.44,
-        "day_change": -0.76,
-        "day_change_pct": -0.98,
+        "price": 76.13,
+        "day_change": -1.07,
+        "day_change_pct": -1.39,
         "high_52w": 119.48,
         "low_52w": 54.98,
         "closes_5d": [
           77.2,
           77.52,
           76.08,
-          76.44
+          76.13
         ],
         "tradable": true,
         "barometer": false
@@ -2081,16 +2104,17 @@
         "name": "BTC",
         "label": "Bitcoin",
         "symbol": "BTC-USD",
-        "price": 44746.34,
-        "day_change": -2855.722,
-        "day_change_pct": -6.0,
+        "price": 43848.3,
+        "day_change": -3753.762,
+        "day_change_pct": -7.89,
         "high_52w": 97860.6,
         "low_52w": 40863.93,
         "closes_5d": [
           47602.0625,
           47585.7734,
           45696.6406,
-          44746.3398
+          44234.3945,
+          43848.3008
         ],
         "tradable": true,
         "barometer": false
@@ -2099,16 +2123,17 @@
         "name": "ETH",
         "label": "Ethereum",
         "symbol": "ETH-USD",
-        "price": 1404.75,
-        "day_change": -52.9564,
-        "day_change_pct": -3.63,
+        "price": 1365.34,
+        "day_change": -92.3664,
+        "day_change_pct": -6.34,
         "high_52w": 3397.8977,
         "low_52w": 1245.5219,
         "closes_5d": [
           1457.7064,
           1469.5276,
           1383.4368,
-          1404.75
+          1379.5851,
+          1365.34
         ],
         "tradable": true,
         "barometer": false
@@ -2117,15 +2142,15 @@
         "name": "DXY",
         "label": "Dollar Index",
         "symbol": "DX-Y.NYB",
-        "price": 106.021,
-        "day_change": 0.511,
-        "day_change_pct": 0.48,
-        "high_52w": 106.04,
+        "price": 106.234,
+        "day_change": 0.724,
+        "day_change_pct": 0.69,
+        "high_52w": 106.292,
         "low_52w": 95.55,
         "closes_5d": [
           105.51,
           105.92,
-          106.021
+          106.234
         ],
         "tradable": false,
         "barometer": true
@@ -2134,16 +2159,16 @@
         "name": "VIX",
         "label": "VIX",
         "symbol": "^VIX",
-        "price": 25.4,
-        "day_change": 4.67,
-        "day_change_pct": 22.53,
+        "price": 24.23,
+        "day_change": -2.0,
+        "day_change_pct": -7.62,
         "high_52w": 40.03,
-        "low_52w": null,
+        "low_52w": 13.38,
         "closes_5d": [
-          20.73,
           26.23,
           23.25,
-          24.61
+          24.61,
+          24.23
         ],
         "tradable": false,
         "barometer": true
@@ -2156,7 +2181,7 @@
         "day_change": -0.098,
         "day_change_pct": -1.99,
         "high_52w": 5.364,
-        "low_52w": 3.956,
+        "low_52w": null,
         "closes_5d": [
           4.937,
           4.929,
@@ -2187,7 +2212,7 @@
     ]
   },
   "mirofishDebates": {
-    "timestamp": "2026-12-16T06:11:50.639335Z",
+    "timestamp": "2026-12-16T09:42:06.432284Z",
     "sim_metadata": {
       "version": "2.0",
       "agents_per_instrument": 7,
