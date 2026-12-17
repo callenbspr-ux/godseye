@@ -1,23 +1,24 @@
 {
-  "fetchedAt": "2026-12-17T01:51:39.373464+00:00",
-  "fetchedDisplay": "2026-12-17 01:51 UTC",
+  "fetchedAt": "2026-12-17T02:02:27.534672+00:00",
+  "fetchedDisplay": "2026-12-17 02:02 UTC",
   "prices": {
     "XAUUSD": {
       "name": "XAUUSD",
       "symbol": "GC=F",
-      "price": 3690.6,
+      "price": 3688.7,
       "prev_close": 3743.7,
-      "day_change": -53.1,
-      "day_change_pct": -1.42,
+      "day_change": -55.0,
+      "day_change_pct": -1.47,
       "high_52w": 5586.2,
       "low_52w": 3425.2,
       "intraday_high": 3695.8,
-      "intraday_low": 3672.6,
+      "intraday_low": 3671.0,
       "closes_5d": [
         3743.7,
         3689.6001,
         3738.1001,
-        3690.6001
+        3638.8,
+        3688.7
       ],
       "ohlc_5d": [
         {
@@ -42,31 +43,39 @@
           "close": 3738.1001
         },
         {
-          "time": 1797471687,
+          "time": 1797397200,
+          "open": 3725.0,
+          "high": 3727.2,
+          "low": 3632.7,
+          "close": 3638.8
+        },
+        {
+          "time": 1797472336,
           "open": 3675.7,
           "high": 3695.8,
-          "low": 3672.6001,
-          "close": 3690.6001
+          "low": 3671.0,
+          "close": 3688.7
         }
       ],
-      "fetchedAt": "2026-12-17T01:51:30.642175+00:00"
+      "fetchedAt": "2026-12-17T02:02:21.387550+00:00"
     },
     "WTI": {
       "name": "WTI",
       "symbol": "CL=F",
-      "price": 79.13,
+      "price": 79.22,
       "prev_close": 77.2,
-      "day_change": 1.93,
-      "day_change_pct": 2.5,
+      "day_change": 2.02,
+      "day_change_pct": 2.62,
       "high_52w": 119.48,
       "low_52w": 55.2,
-      "intraday_high": 79.24,
+      "intraday_high": 79.25,
       "intraday_low": 78.59,
       "closes_5d": [
         77.2,
         77.52,
         76.08,
-        79.13
+        78.34,
+        79.22
       ],
       "ohlc_5d": [
         {
@@ -91,14 +100,21 @@
           "close": 76.08
         },
         {
-          "time": 1797471654,
+          "time": 1797397200,
+          "open": 76.1,
+          "high": 78.92,
+          "low": 75.81,
+          "close": 78.34
+        },
+        {
+          "time": 1797472301,
           "open": 78.69,
-          "high": 79.24,
+          "high": 79.25,
           "low": 78.59,
-          "close": 79.13
+          "close": 79.22
         }
       ],
-      "fetchedAt": "2026-12-17T01:51:30.750468+00:00"
+      "fetchedAt": "2026-12-17T02:02:21.439463+00:00"
     },
     "SPX": {
       "name": "SPX",
@@ -155,7 +171,7 @@
           "close": 6974.0801
         }
       ],
-      "fetchedAt": "2026-12-17T01:51:30.865353+00:00"
+      "fetchedAt": "2026-12-17T02:02:21.499018+00:00"
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -212,24 +228,24 @@
           "close": 23448.498
         }
       ],
-      "fetchedAt": "2026-12-17T01:51:31.046156+00:00"
+      "fetchedAt": "2026-12-17T02:02:21.595753+00:00"
     },
     "BTC": {
       "name": "BTC",
       "symbol": "BTC-USD",
-      "price": 44864.46,
+      "price": 44906.67,
       "prev_close": 47585.773,
-      "day_change": -2721.313,
-      "day_change_pct": -5.72,
+      "day_change": -2679.103,
+      "day_change_pct": -5.63,
       "high_52w": 97860.6,
       "low_52w": 40863.93,
-      "intraday_high": 45081.67,
+      "intraday_high": 45192.582,
       "intraday_low": 43844.637,
       "closes_5d": [
         47585.7734,
         45696.6406,
         44234.3945,
-        44864.4609
+        44906.6719
       ],
       "ohlc_5d": [
         {
@@ -256,29 +272,29 @@
         {
           "time": 1797465600,
           "open": 43981.7383,
-          "high": 45081.6719,
+          "high": 45192.582,
           "low": 43844.6367,
-          "close": 44864.4609
+          "close": 44906.6719
         }
       ],
-      "fetchedAt": "2026-12-17T01:51:31.158682+00:00"
+      "fetchedAt": "2026-12-17T02:02:21.658043+00:00"
     },
     "ETH": {
       "name": "ETH",
       "symbol": "ETH-USD",
-      "price": 1388.54,
+      "price": 1388.86,
       "prev_close": 1469.5276,
-      "day_change": -80.9876,
-      "day_change_pct": -5.51,
+      "day_change": -80.6676,
+      "day_change_pct": -5.49,
       "high_52w": 3397.8977,
       "low_52w": 1245.5219,
-      "intraday_high": 1389.6556,
+      "intraday_high": 1393.227,
       "intraday_low": 1354.8904,
       "closes_5d": [
         1469.5276,
         1383.4368,
         1379.5851,
-        1388.54
+        1388.86
       ],
       "ohlc_5d": [
         {
@@ -305,20 +321,20 @@
         {
           "time": 1797465600,
           "open": 1358.6888,
-          "high": 1389.6556,
+          "high": 1393.2271,
           "low": 1354.8904,
-          "close": 1388.54
+          "close": 1388.86
         }
       ],
-      "fetchedAt": "2026-12-17T01:51:31.278390+00:00"
+      "fetchedAt": "2026-12-17T02:02:21.713696+00:00"
     },
     "DXY": {
       "name": "DXY",
       "symbol": "DX-Y.NYB",
-      "price": 106.478,
+      "price": 106.51,
       "prev_close": 105.51,
-      "day_change": 0.968,
-      "day_change_pct": 0.92,
+      "day_change": 1.0,
+      "day_change_pct": 0.95,
       "high_52w": 106.565,
       "low_52w": 95.55,
       "intraday_high": 106.565,
@@ -327,7 +343,7 @@
         105.51,
         105.92,
         105.72,
-        106.478
+        106.51
       ],
       "ohlc_5d": [
         {
@@ -352,14 +368,14 @@
           "close": 105.72
         },
         {
-          "time": 1797471688,
+          "time": 1797472339,
           "open": 106.551,
           "high": 106.565,
           "low": 106.471,
-          "close": 106.478
+          "close": 106.51
         }
       ],
-      "fetchedAt": "2026-12-17T01:51:31.388260+00:00"
+      "fetchedAt": "2026-12-17T02:02:21.776535+00:00"
     },
     "VIX": {
       "name": "VIX",
@@ -416,7 +432,7 @@
           "close": 23.77
         }
       ],
-      "fetchedAt": "2026-12-17T01:51:31.496103+00:00"
+      "fetchedAt": "2026-12-17T02:02:21.830793+00:00"
     },
     "10Y": {
       "name": "10Y",
@@ -473,7 +489,7 @@
           "close": 4.895
         }
       ],
-      "fetchedAt": "2026-12-17T01:51:31.606779+00:00"
+      "fetchedAt": "2026-12-17T02:02:21.916015+00:00"
     },
     "DOW": {
       "name": "DOW",
@@ -530,7 +546,7 @@
           "close": 47916.4219
         }
       ],
-      "fetchedAt": "2026-12-17T01:51:31.716277+00:00"
+      "fetchedAt": "2026-12-17T02:02:21.974738+00:00"
     }
   },
   "gold_spot": {
@@ -620,7 +636,7 @@
         0.992
       ],
       "volume": 1090978.150549,
-      "liquidity": 20583.53015,
+      "liquidity": 20521.66013,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/us-x-russia-military-clash-by"
     },
@@ -824,7 +840,7 @@
         0.9895
       ],
       "volume": 247091.737547,
-      "liquidity": 22541.78905,
+      "liquidity": 22555.53374,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31"
     },
@@ -892,7 +908,7 @@
         0.9795
       ],
       "volume": 161760.54355299997,
-      "liquidity": 41481.62192,
+      "liquidity": 41496.28192,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025"
     },
@@ -922,11 +938,11 @@
         "No"
       ],
       "prices": [
-        0.0155,
-        0.9845
+        0.015,
+        0.985
       ],
       "volume": 116905.30001,
-      "liquidity": 17776.15205,
+      "liquidity": 17240.06718,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
     },
@@ -1062,7 +1078,7 @@
         0.883
       ],
       "volume": 17205.776479,
-      "liquidity": 16863.74483076,
+      "liquidity": 16909.30033076,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -1506,15 +1522,15 @@
       "label": "Bitcoin",
       "direction": "SELL",
       "confidence": "HIGH",
-      "entry": 44864.46,
+      "entry": 44906.67,
       "expected_move_pct": -5.78,
       "volatility": "HIGH",
       "score": -0.578,
       "reasons": [
         "News sentiment bearish (0B/1S)",
         "Polymarket 0.0% vs MiroFish 66% (66pt gap)",
-        "Momentum -5.72% today",
-        "DXY barometer +0.92%"
+        "Momentum -5.63% today",
+        "DXY barometer +0.95%"
       ],
       "news_count": 1,
       "bull_headlines": 0,
@@ -1537,23 +1553,23 @@
           66.0,
           66.0
         ],
-        "timestamp": "2026-12-17T01:51:30.377088Z"
+        "timestamp": "2026-12-17T02:02:21.148432Z"
       },
-      "day_change_pct": -5.72,
-      "timestamp": "2026-12-17T01:51:39.372901+00:00"
+      "day_change_pct": -5.63,
+      "timestamp": "2026-12-17T02:02:27.533989+00:00"
     },
     {
       "instrument": "WTI",
       "label": "WTI Crude",
       "direction": "SELL",
       "confidence": "MEDIUM",
-      "entry": 79.13,
+      "entry": 79.22,
       "expected_move_pct": -1.8,
       "volatility": "MEDIUM",
       "score": -0.24,
       "reasons": [
         "News sentiment bearish (0B/1S)",
-        "Momentum +2.50% today"
+        "Momentum +2.62% today"
       ],
       "news_count": 2,
       "bull_headlines": 0,
@@ -1576,10 +1592,10 @@
           72.0,
           72.0
         ],
-        "timestamp": "2026-12-17T01:51:30.377088Z"
+        "timestamp": "2026-12-17T02:02:21.148432Z"
       },
-      "day_change_pct": 2.5,
-      "timestamp": "2026-12-17T01:51:39.372750+00:00"
+      "day_change_pct": 2.62,
+      "timestamp": "2026-12-17T02:02:27.533801+00:00"
     },
     {
       "instrument": "SPX",
@@ -1615,10 +1631,10 @@
           76.0,
           76.0
         ],
-        "timestamp": "2026-12-17T01:51:30.377088Z"
+        "timestamp": "2026-12-17T02:02:21.148432Z"
       },
       "day_change_pct": -3.91,
-      "timestamp": "2026-12-17T01:51:39.372801+00:00"
+      "timestamp": "2026-12-17T02:02:27.533871+00:00"
     },
     {
       "instrument": "NASDAQ",
@@ -1654,23 +1670,23 @@
           40.0,
           40.0
         ],
-        "timestamp": "2026-12-17T01:51:30.377088Z"
+        "timestamp": "2026-12-17T02:02:21.148432Z"
       },
       "day_change_pct": -2.56,
-      "timestamp": "2026-12-17T01:51:39.372853+00:00"
+      "timestamp": "2026-12-17T02:02:27.533936+00:00"
     },
     {
       "instrument": "ETH",
       "label": "Ethereum",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 1388.54,
+      "entry": 1388.86,
       "expected_move_pct": 1.0,
       "volatility": "HIGH",
       "score": -0.08,
       "reasons": [
-        "Momentum -5.51% today",
-        "DXY barometer +0.92%"
+        "Momentum -5.49% today",
+        "DXY barometer +0.95%"
       ],
       "news_count": 0,
       "bull_headlines": 0,
@@ -1693,22 +1709,22 @@
           62.0,
           62.0
         ],
-        "timestamp": "2026-12-17T01:51:30.377088Z"
+        "timestamp": "2026-12-17T02:02:21.148432Z"
       },
-      "day_change_pct": -5.51,
-      "timestamp": "2026-12-17T01:51:39.372938+00:00"
+      "day_change_pct": -5.49,
+      "timestamp": "2026-12-17T02:02:27.534037+00:00"
     },
     {
       "instrument": "XAUUSD",
       "label": "Gold",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 3690.6,
+      "entry": 3688.7,
       "expected_move_pct": 0.08,
       "volatility": "LOW",
       "score": -0.02,
       "reasons": [
-        "DXY barometer +0.92%"
+        "DXY barometer +0.95%"
       ],
       "news_count": 0,
       "bull_headlines": 0,
@@ -1731,10 +1747,10 @@
           92.0,
           92.0
         ],
-        "timestamp": "2026-12-17T01:51:30.377088Z"
+        "timestamp": "2026-12-17T02:02:21.148432Z"
       },
-      "day_change_pct": -1.42,
-      "timestamp": "2026-12-17T01:51:39.372681+00:00"
+      "day_change_pct": -1.47,
+      "timestamp": "2026-12-17T02:02:27.533710+00:00"
     }
   ],
   "polySignals": [
@@ -1908,7 +1924,7 @@
     },
     {
       "question": "Ukraine election called by December 31, 2026?",
-      "polymarket_prob": 1.6,
+      "polymarket_prob": 1.5,
       "mirofish_prob": 60.0,
       "divergence": 58.5,
       "direction": "YES likely",
@@ -2075,16 +2091,17 @@
         "name": "XAUUSD",
         "label": "Gold",
         "symbol": "GC=F",
-        "price": 3690.6,
-        "day_change": -53.1,
-        "day_change_pct": -1.42,
+        "price": 3688.7,
+        "day_change": -55.0,
+        "day_change_pct": -1.47,
         "high_52w": 5586.2,
         "low_52w": 3425.2,
         "closes_5d": [
           3743.7,
           3689.6001,
           3738.1001,
-          3690.6001
+          3638.8,
+          3688.7
         ],
         "tradable": true,
         "barometer": false
@@ -2093,16 +2110,17 @@
         "name": "WTI",
         "label": "WTI Crude",
         "symbol": "CL=F",
-        "price": 79.13,
-        "day_change": 1.93,
-        "day_change_pct": 2.5,
+        "price": 79.22,
+        "day_change": 2.02,
+        "day_change_pct": 2.62,
         "high_52w": 119.48,
         "low_52w": 55.2,
         "closes_5d": [
           77.2,
           77.52,
           76.08,
-          79.13
+          78.34,
+          79.22
         ],
         "tradable": true,
         "barometer": false
@@ -2149,16 +2167,16 @@
         "name": "BTC",
         "label": "Bitcoin",
         "symbol": "BTC-USD",
-        "price": 44864.46,
-        "day_change": -2721.313,
-        "day_change_pct": -5.72,
+        "price": 44906.67,
+        "day_change": -2679.103,
+        "day_change_pct": -5.63,
         "high_52w": 97860.6,
         "low_52w": 40863.93,
         "closes_5d": [
           47585.7734,
           45696.6406,
           44234.3945,
-          44864.4609
+          44906.6719
         ],
         "tradable": true,
         "barometer": false
@@ -2167,16 +2185,16 @@
         "name": "ETH",
         "label": "Ethereum",
         "symbol": "ETH-USD",
-        "price": 1388.54,
-        "day_change": -80.9876,
-        "day_change_pct": -5.51,
+        "price": 1388.86,
+        "day_change": -80.6676,
+        "day_change_pct": -5.49,
         "high_52w": 3397.8977,
         "low_52w": 1245.5219,
         "closes_5d": [
           1469.5276,
           1383.4368,
           1379.5851,
-          1388.54
+          1388.86
         ],
         "tradable": true,
         "barometer": false
@@ -2185,16 +2203,16 @@
         "name": "DXY",
         "label": "Dollar Index",
         "symbol": "DX-Y.NYB",
-        "price": 106.478,
-        "day_change": 0.968,
-        "day_change_pct": 0.92,
+        "price": 106.51,
+        "day_change": 1.0,
+        "day_change_pct": 0.95,
         "high_52w": 106.565,
         "low_52w": 95.55,
         "closes_5d": [
           105.51,
           105.92,
           105.72,
-          106.478
+          106.51
         ],
         "tradable": false,
         "barometer": true
@@ -2259,7 +2277,7 @@
     ]
   },
   "mirofishDebates": {
-    "timestamp": "2026-12-17T01:51:30.377088Z",
+    "timestamp": "2026-12-17T02:02:21.148432Z",
     "sim_metadata": {
       "version": "2.0",
       "agents_per_instrument": 7,
