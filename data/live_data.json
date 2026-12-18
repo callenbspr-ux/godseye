@@ -1,23 +1,24 @@
 {
-  "fetchedAt": "2026-12-18T01:13:28.667872+00:00",
-  "fetchedDisplay": "2026-12-18 01:13 UTC",
+  "fetchedAt": "2026-12-18T07:45:46.201456+00:00",
+  "fetchedDisplay": "2026-12-18 07:45 UTC",
   "prices": {
     "XAUUSD": {
       "name": "XAUUSD",
       "symbol": "GC=F",
-      "price": 3716.0,
+      "price": 3687.6,
       "prev_close": 3689.6,
-      "day_change": 26.4,
-      "day_change_pct": 0.72,
+      "day_change": -2.0,
+      "day_change_pct": -0.05,
       "high_52w": 5586.2,
       "low_52w": 3425.2,
-      "intraday_high": 3723.8,
-      "intraday_low": 3704.4,
+      "intraday_high": 3731.8,
+      "intraday_low": 3686.5,
       "closes_5d": [
         3689.6001,
         3738.1001,
         3638.8,
-        3716.0
+        3734.6001,
+        3687.6001
       ],
       "ohlc_5d": [
         {
@@ -42,14 +43,21 @@
           "close": 3638.8
         },
         {
-          "time": 1797555800,
+          "time": 1797483600,
+          "open": 3675.7,
+          "high": 3739.1001,
+          "low": 3671.0,
+          "close": 3734.6001
+        },
+        {
+          "time": 1797570000,
           "open": 3717.5,
-          "high": 3723.8,
-          "low": 3704.3999,
-          "close": 3716.0
+          "high": 3731.8,
+          "low": 3686.5,
+          "close": 3687.6001
         }
       ],
-      "fetchedAt": "2026-12-18T01:13:21.243042+00:00"
+      "fetchedAt": "2026-12-18T07:45:38.286391+00:00"
     },
     "WTI": {
       "name": "WTI",
@@ -60,12 +68,13 @@
       "day_change_pct": 3.92,
       "high_52w": 119.48,
       "low_52w": 55.76,
-      "intraday_high": 80.67,
-      "intraday_low": 80.34,
+      "intraday_high": 80.82,
+      "intraday_low": 80.31,
       "closes_5d": [
         77.52,
         76.08,
         78.34,
+        81.51,
         80.56
       ],
       "ohlc_5d": [
@@ -91,14 +100,21 @@
           "close": 78.34
         },
         {
-          "time": 1797555796,
+          "time": 1797483600,
+          "open": 78.69,
+          "high": 82.05,
+          "low": 78.59,
+          "close": 81.51
+        },
+        {
+          "time": 1797570000,
           "open": 80.65,
-          "high": 80.67,
-          "low": 80.34,
+          "high": 80.82,
+          "low": 80.31,
           "close": 80.56
         }
       ],
-      "fetchedAt": "2026-12-18T01:13:21.301526+00:00"
+      "fetchedAt": "2026-12-18T07:45:38.394125+00:00"
     },
     "SPX": {
       "name": "SPX",
@@ -155,7 +171,7 @@
           "close": 7196.6001
         }
       ],
-      "fetchedAt": "2026-12-18T01:13:21.360907+00:00"
+      "fetchedAt": "2026-12-18T07:45:38.449558+00:00"
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -173,7 +189,7 @@
         23308.75,
         23106.4297,
         23448.5,
-        24420.1758
+        24420.1797
       ],
       "ohlc_5d": [
         {
@@ -206,30 +222,31 @@
         },
         {
           "time": 1797517800,
-          "open": 23881.123,
-          "high": 24424.7129,
-          "low": 23860.5117,
-          "close": 24420.1758
+          "open": 23881.1191,
+          "high": 24424.7109,
+          "low": 23860.5098,
+          "close": 24420.1797
         }
       ],
-      "fetchedAt": "2026-12-18T01:13:21.420236+00:00"
+      "fetchedAt": "2026-12-18T07:45:38.458705+00:00"
     },
     "BTC": {
       "name": "BTC",
       "symbol": "BTC-USD",
-      "price": 45132.4,
+      "price": 44769.05,
       "prev_close": 45696.64,
-      "day_change": -564.24,
-      "day_change_pct": -1.23,
+      "day_change": -927.59,
+      "day_change_pct": -2.03,
       "high_52w": 97860.6,
       "low_52w": 40863.93,
-      "intraday_high": 45307.023,
-      "intraday_low": 44769.47,
+      "intraday_high": 45415.117,
+      "intraday_low": 44324.973,
       "closes_5d": [
         45696.6406,
         44234.3945,
         43988.5391,
-        45132.3984
+        44772.5352,
+        44769.0508
       ],
       "ohlc_5d": [
         {
@@ -254,31 +271,39 @@
           "close": 43988.5391
         },
         {
+          "time": 1797465600,
+          "open": 43988.5391,
+          "high": 46440.793,
+          "low": 43819.2773,
+          "close": 44772.5352
+        },
+        {
           "time": 1797552000,
           "open": 44769.4688,
-          "high": 45307.0234,
-          "low": 44769.4688,
-          "close": 45132.3984
+          "high": 45415.1172,
+          "low": 44324.9727,
+          "close": 44769.0508
         }
       ],
-      "fetchedAt": "2026-12-18T01:13:21.481504+00:00"
+      "fetchedAt": "2026-12-18T07:45:38.514878+00:00"
     },
     "ETH": {
       "name": "ETH",
       "symbol": "ETH-USD",
-      "price": 1446.86,
+      "price": 1428.98,
       "prev_close": 1383.4368,
-      "day_change": 63.4232,
-      "day_change_pct": 4.58,
+      "day_change": 45.5432,
+      "day_change_pct": 3.29,
       "high_52w": 3397.8977,
       "low_52w": 1245.5219,
       "intraday_high": 1454.7987,
-      "intraday_low": 1435.1484,
+      "intraday_low": 1415.6372,
       "closes_5d": [
         1383.4368,
         1379.5851,
         1358.8394,
-        1446.86
+        1435.2389,
+        1428.98
       ],
       "ohlc_5d": [
         {
@@ -303,31 +328,39 @@
           "close": 1358.8394
         },
         {
+          "time": 1797465600,
+          "open": 1358.8394,
+          "high": 1505.2484,
+          "low": 1354.1323,
+          "close": 1435.2389
+        },
+        {
           "time": 1797552000,
           "open": 1435.1484,
           "high": 1454.7987,
-          "low": 1435.1484,
-          "close": 1446.86
+          "low": 1415.6372,
+          "close": 1428.98
         }
       ],
-      "fetchedAt": "2026-12-18T01:13:21.541270+00:00"
+      "fetchedAt": "2026-12-18T07:45:38.571238+00:00"
     },
     "DXY": {
       "name": "DXY",
       "symbol": "DX-Y.NYB",
-      "price": 105.982,
+      "price": 106.042,
       "prev_close": 105.92,
-      "day_change": 0.062,
-      "day_change_pct": 0.06,
+      "day_change": 0.122,
+      "day_change_pct": 0.12,
       "high_52w": 106.65,
       "low_52w": 95.55,
       "intraday_high": 106.051,
-      "intraday_low": 105.955,
+      "intraday_low": 105.812,
       "closes_5d": [
         105.92,
         105.72,
         106.62,
-        105.982
+        106.05,
+        106.042
       ],
       "ohlc_5d": [
         {
@@ -352,14 +385,21 @@
           "close": 106.62
         },
         {
-          "time": 1797555799,
+          "time": 1797483600,
+          "open": 106.55,
+          "high": 106.57,
+          "low": 106.01,
+          "close": 106.05
+        },
+        {
+          "time": 1797570000,
           "open": 106.048,
           "high": 106.051,
-          "low": 105.955,
-          "close": 105.982
+          "low": 105.812,
+          "close": 106.042
         }
       ],
-      "fetchedAt": "2026-12-18T01:13:21.601286+00:00"
+      "fetchedAt": "2026-12-18T07:45:38.628172+00:00"
     },
     "VIX": {
       "name": "VIX",
@@ -369,9 +409,9 @@
       "day_change": -2.87,
       "day_change_pct": -12.34,
       "high_52w": 40.03,
-      "low_52w": 13.38,
-      "intraday_high": 22.76,
-      "intraday_low": 20.05,
+      "low_52w": null,
+      "intraday_high": null,
+      "intraday_low": null,
       "closes_5d": [
         23.25,
         24.61,
@@ -416,7 +456,7 @@
           "close": 20.38
         }
       ],
-      "fetchedAt": "2026-12-18T01:13:21.661814+00:00"
+      "fetchedAt": "2026-12-18T07:45:38.680593+00:00"
     },
     "10Y": {
       "name": "10Y",
@@ -426,9 +466,9 @@
       "day_change": 0.088,
       "day_change_pct": 1.8,
       "high_52w": 5.364,
-      "low_52w": 3.956,
-      "intraday_high": 4.983,
-      "intraday_low": 4.939,
+      "low_52w": null,
+      "intraday_high": null,
+      "intraday_low": null,
       "closes_5d": [
         4.883,
         4.859,
@@ -473,7 +513,7 @@
           "close": 4.971
         }
       ],
-      "fetchedAt": "2026-12-18T01:13:21.721515+00:00"
+      "fetchedAt": "2026-12-18T07:45:38.736368+00:00"
     },
     "DOW": {
       "name": "DOW",
@@ -530,7 +570,7 @@
           "close": 48973.7891
         }
       ],
-      "fetchedAt": "2026-12-18T01:13:21.785157+00:00"
+      "fetchedAt": "2026-12-18T07:45:38.796854+00:00"
     }
   },
   "gold_spot": {
@@ -616,11 +656,11 @@
         "No"
       ],
       "prices": [
-        0.0115,
-        0.9885
+        0.008,
+        0.992
       ],
       "volume": 1091664.930549,
-      "liquidity": 19640.31844,
+      "liquidity": 18756.04795,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/us-x-russia-military-clash-by"
     },
@@ -684,11 +724,11 @@
         "No"
       ],
       "prices": [
-        0.0105,
-        0.9895
+        0.0075,
+        0.9925
       ],
-      "volume": 643631.580622,
-      "liquidity": 72051.266271115,
+      "volume": 644495.2084,
+      "liquidity": 75364.760859117,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025"
     },
@@ -722,7 +762,7 @@
         0.9865
       ],
       "volume": 431909.358423,
-      "liquidity": 27995.99252,
+      "liquidity": 29400.31625,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -807,7 +847,7 @@
         0.987
       ],
       "volume": 252096.016438,
-      "liquidity": 25110.71012,
+      "liquidity": 24073.32502,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-held-in-2025"
     },
@@ -824,7 +864,7 @@
         0.992
       ],
       "volume": 247163.166119,
-      "liquidity": 20135.978288008,
+      "liquidity": 14852.934858008,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31"
     },
@@ -892,7 +932,7 @@
         0.9795
       ],
       "volume": 161760.54355299997,
-      "liquidity": 41698.20433,
+      "liquidity": 40751.09007,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025"
     },
@@ -922,11 +962,11 @@
         "No"
       ],
       "prices": [
-        0.021,
-        0.979
+        0.022,
+        0.978
       ],
       "volume": 117453.843648,
-      "liquidity": 21411.2936,
+      "liquidity": 17538.24965,
       "endDate": "2027-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
     },
@@ -1045,7 +1085,7 @@
         0.9935
       ],
       "volume": 36920.341566,
-      "liquidity": 1717.37213,
+      "liquidity": 1719.98421,
       "endDate": "2027-01-01T05:00:00Z",
       "url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025"
     },
@@ -1058,11 +1098,11 @@
         "No"
       ],
       "prices": [
-        0.1185,
-        0.8815
+        0.11,
+        0.89
       ],
-      "volume": 17404.276479,
-      "liquidity": 17057.69810076,
+      "volume": 17984.763018,
+      "liquidity": 24409.420714105,
       "endDate": "2028-01-01T04:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -1079,7 +1119,7 @@
         0.73
       ],
       "volume": 13998.729348,
-      "liquidity": 3894.5498,
+      "liquidity": 3844.0405,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/uk-election-called-by"
     },
@@ -1096,7 +1136,7 @@
         0.973
       ],
       "volume": 11627.205254,
-      "liquidity": 19148.18962,
+      "liquidity": 20614.27786,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
     },
@@ -1109,11 +1149,11 @@
         "No"
       ],
       "prices": [
-        0.236,
-        0.764
+        0.23,
+        0.77
       ],
-      "volume": 4131.955558,
-      "liquidity": 2868.1214972,
+      "volume": 4171.955558,
+      "liquidity": 3195.8488872,
       "endDate": "2027-07-01T03:59:00Z",
       "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
     },
@@ -1137,42 +1177,6 @@
   ],
   "headlines": [
     {
-      "source": "Investing.com",
-      "title": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq as FFM",
-      "desc": "",
-      "link": "https://www.investing.com/news/company-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-as-ffm-93CH-5093969",
-      "pubDate": "2026-12-18 00:40:35",
-      "pubISO": "2026-12-18 00:40:35",
-      "sentiment": "neutral",
-      "instruments": [
-        "NASDAQ"
-      ]
-    },
-    {
-      "source": "Investing.com",
-      "title": "U.S. stock futures fall; Micron slides past upbeat earnings",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
-      "pubDate": "2026-12-18 00:42:52",
-      "pubISO": "2026-12-18 00:42:52",
-      "sentiment": "bullish",
-      "instruments": [
-        "SPX"
-      ]
-    },
-    {
-      "source": "Investing.com",
-      "title": "Fairmount Biotech SPAC prices $75M IPO on Nasdaq",
-      "desc": "",
-      "link": "https://www.investing.com/news/stock-market-news/fairmount-biotech-spac-prices-75m-ipo-on-nasdaq-432SI-5093967",
-      "pubDate": "2026-12-18 00:47:02",
-      "pubISO": "2026-12-18 00:47:02",
-      "sentiment": "neutral",
-      "instruments": [
-        "NASDAQ"
-      ]
-    },
-    {
       "source": "CNBC Markets",
       "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
       "desc": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
@@ -1182,18 +1186,6 @@
       "sentiment": "neutral",
       "instruments": [
         "NASDAQ"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
-      "desc": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
-      "pubDate": "Fri, 18 Dec 2026 00:00:00 +0000",
-      "pubISO": "2026-12-18T00:00:00+00:00",
-      "sentiment": "bearish",
-      "instruments": [
-        "WTI"
       ]
     },
     {
@@ -1210,14 +1202,26 @@
     },
     {
       "source": "MarketWatch",
-      "title": "Nike\u2019s earnings test Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
+      "title": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
       "desc": "Revenue drops again, with particular weakness in Greater China.",
       "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "pubDate": "Fri, 18 Dec 2026 01:08:00 GMT",
-      "pubISO": "2026-12-18T01:08:00+00:00",
+      "pubDate": "Fri, 18 Dec 2026 02:46:00 GMT",
+      "pubISO": "2026-12-18T02:46:00+00:00",
       "sentiment": "neutral",
       "instruments": [
         "SPX"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Can AI Break the Locks Protecting Your Data?",
+      "desc": "AI labs say they&#039;ve found weaknesses in some of the cryptography that protects the internet.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 05:57:59 +0000",
+      "pubISO": "2026-12-18T05:57:59+00:00",
+      "sentiment": "neutral",
+      "instruments": [
+        "BTC"
       ]
     },
     {
@@ -1315,42 +1319,6 @@
       "sentiment": "bullish",
       "instruments": [
         "DOW"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "US House votes to approve Chinese car ban, sends to Trump",
-      "desc": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
-      "link": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 19:16:08 +0000",
-      "pubISO": "2026-12-17T19:16:08+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "ETH"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Iran attacks most tankers in single day since start of war",
-      "desc": "Six \u200bof the eight tankers struck across the Gulf were carrying crude oil.",
-      "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 19:44:09 +0000",
-      "pubISO": "2026-12-17T19:44:09+00:00",
-      "sentiment": "bearish",
-      "instruments": [
-        "WTI"
-      ]
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "\u2018You\u2019re hurting your country\u2019: Lutnick grilled over Nvidia scandal",
-      "desc": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
-      "link": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
-      "pubDate": "Thu, 17 Dec 2026 20:21:47 +0000",
-      "pubISO": "2026-12-17T20:21:47+00:00",
-      "sentiment": "neutral",
-      "instruments": [
-        "NASDAQ"
       ]
     },
     {
@@ -1503,6 +1471,66 @@
       "instruments": [
         "NASDAQ"
       ]
+    },
+    {
+      "source": "Investing.com",
+      "title": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers",
+      "desc": "",
+      "link": "https://www.investing.com/news/economic-indicators/inflationwary-germans-keep-wallets-shut-for-christmas-in-hit-to-retailers-5094366",
+      "pubDate": "2026-12-18 07:24:58",
+      "pubISO": "2026-12-18 07:24:58",
+      "sentiment": "bearish",
+      "instruments": []
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "desc": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "pubDate": "Fri, 04 Dec 2026 06:03:37 GMT",
+      "pubISO": "2026-12-04T06:03:37+00:00",
+      "sentiment": "neutral",
+      "instruments": []
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+      "desc": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "pubDate": "Fri, 04 Dec 2026 13:57:27 GMT",
+      "pubISO": "2026-12-04T13:57:27+00:00",
+      "sentiment": "bearish",
+      "instruments": []
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "desc": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
+      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "pubDate": "Fri, 04 Dec 2026 15:52:20 GMT",
+      "pubISO": "2026-12-04T15:52:20+00:00",
+      "sentiment": "neutral",
+      "instruments": []
+    },
+    {
+      "source": "CNBC Economy",
+      "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
+      "desc": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "pubDate": "Fri, 11 Dec 2026 20:37:45 GMT",
+      "pubISO": "2026-12-11T20:37:45+00:00",
+      "sentiment": "neutral",
+      "instruments": []
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "desc": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "link": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss",
+      "pubDate": "Fri, 18 Dec 2026 00:07:56 +0000",
+      "pubISO": "2026-12-18T00:07:56+00:00",
+      "sentiment": "bullish",
+      "instruments": []
     }
   ],
   "tradingSignals": [
@@ -1511,15 +1539,16 @@
       "label": "Bitcoin",
       "direction": "SELL",
       "confidence": "HIGH",
-      "entry": 45132.4,
-      "expected_move_pct": -4.59,
+      "entry": 44769.05,
+      "expected_move_pct": -5.19,
       "volatility": "HIGH",
-      "score": -0.459,
+      "score": -0.519,
       "reasons": [
         "News sentiment bearish (0B/1S)",
-        "Polymarket 0.0% vs MiroFish 53% (53pt gap)"
+        "Polymarket 0.0% vs MiroFish 53% (53pt gap)",
+        "Momentum -2.03% today"
       ],
-      "news_count": 1,
+      "news_count": 2,
       "bull_headlines": 0,
       "bear_headlines": 1,
       "polymarket_prob": 0.0,
@@ -1540,26 +1569,63 @@
           53.0,
           53.0
         ],
-        "timestamp": "2026-12-18T01:13:21.047670Z"
+        "timestamp": "2026-12-18T07:45:38.086629Z"
       },
-      "day_change_pct": -1.23,
-      "timestamp": "2026-12-18T01:13:28.667207+00:00"
+      "day_change_pct": -2.03,
+      "timestamp": "2026-12-18T07:45:46.200809+00:00"
+    },
+    {
+      "instrument": "WTI",
+      "label": "WTI Crude",
+      "direction": "NEUTRAL",
+      "confidence": "LOW",
+      "entry": 80.56,
+      "expected_move_pct": 0.45,
+      "volatility": "MEDIUM",
+      "score": 0.06,
+      "reasons": [
+        "Momentum +3.92% today"
+      ],
+      "news_count": 1,
+      "bull_headlines": 0,
+      "bear_headlines": 0,
+      "polymarket_prob": null,
+      "polymarket_url": null,
+      "polymarket_question": null,
+      "mirofish_base": 66.0,
+      "mirofish_debate": {
+        "consensus_pct": 66.0,
+        "agents_bullish": 4,
+        "agents_bearish": 1,
+        "agents_neutral": 2,
+        "top_narrative": "OPEC+ cuts holding strong. Supply tightness supports $80+ WTI through summer driving season and hurricane risk. Final co...",
+        "skeptic_counter": "Divergence between WTI and Brent widening. WTI technicals weakening while Brent holds firm. Mean reversion toward $76-$7...",
+        "sentiment_by_round": [
+          50.0,
+          66.0,
+          66.0,
+          66.0,
+          66.0
+        ],
+        "timestamp": "2026-12-18T07:45:38.086629Z"
+      },
+      "day_change_pct": 3.92,
+      "timestamp": "2026-12-18T07:45:46.200597+00:00"
     },
     {
       "instrument": "SPX",
       "label": "S&P 500",
-      "direction": "BUY",
-      "confidence": "MEDIUM",
+      "direction": "NEUTRAL",
+      "confidence": "LOW",
       "entry": 7196.6,
-      "expected_move_pct": 1.08,
+      "expected_move_pct": 0.18,
       "volatility": "LOW",
-      "score": 0.36,
+      "score": 0.06,
       "reasons": [
-        "News sentiment bullish (1B/0S)",
         "Momentum +2.13% today"
       ],
-      "news_count": 11,
-      "bull_headlines": 1,
+      "news_count": 10,
+      "bull_headlines": 0,
       "bear_headlines": 0,
       "polymarket_prob": null,
       "polymarket_url": null,
@@ -1579,49 +1645,10 @@
           37.0,
           37.0
         ],
-        "timestamp": "2026-12-18T01:13:21.047670Z"
+        "timestamp": "2026-12-18T07:45:38.086629Z"
       },
       "day_change_pct": 2.13,
-      "timestamp": "2026-12-18T01:13:28.667096+00:00"
-    },
-    {
-      "instrument": "WTI",
-      "label": "WTI Crude",
-      "direction": "SELL",
-      "confidence": "MEDIUM",
-      "entry": 80.56,
-      "expected_move_pct": -1.8,
-      "volatility": "MEDIUM",
-      "score": -0.24,
-      "reasons": [
-        "News sentiment bearish (0B/2S)",
-        "Momentum +3.92% today"
-      ],
-      "news_count": 3,
-      "bull_headlines": 0,
-      "bear_headlines": 2,
-      "polymarket_prob": null,
-      "polymarket_url": null,
-      "polymarket_question": null,
-      "mirofish_base": 66.0,
-      "mirofish_debate": {
-        "consensus_pct": 66.0,
-        "agents_bullish": 4,
-        "agents_bearish": 1,
-        "agents_neutral": 2,
-        "top_narrative": "OPEC+ cuts holding strong. Supply tightness supports $80+ WTI through summer driving season and hurricane risk. Final co...",
-        "skeptic_counter": "Divergence between WTI and Brent widening. WTI technicals weakening while Brent holds firm. Mean reversion toward $76-$7...",
-        "sentiment_by_round": [
-          50.0,
-          66.0,
-          66.0,
-          66.0,
-          66.0
-        ],
-        "timestamp": "2026-12-18T01:13:21.047670Z"
-      },
-      "day_change_pct": 3.92,
-      "timestamp": "2026-12-18T01:13:28.667032+00:00"
+      "timestamp": "2026-12-18T07:45:46.200659+00:00"
     },
     {
       "instrument": "NASDAQ",
@@ -1635,7 +1662,7 @@
       "reasons": [
         "Momentum +4.65% today"
       ],
-      "news_count": 18,
+      "news_count": 15,
       "bull_headlines": 1,
       "bear_headlines": 1,
       "polymarket_prob": null,
@@ -1656,24 +1683,24 @@
           28.0,
           28.0
         ],
-        "timestamp": "2026-12-18T01:13:21.047670Z"
+        "timestamp": "2026-12-18T07:45:38.086629Z"
       },
       "day_change_pct": 4.65,
-      "timestamp": "2026-12-18T01:13:28.667157+00:00"
+      "timestamp": "2026-12-18T07:45:46.200722+00:00"
     },
     {
       "instrument": "ETH",
       "label": "Ethereum",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 1446.86,
+      "entry": 1428.98,
       "expected_move_pct": 0.75,
       "volatility": "HIGH",
       "score": 0.06,
       "reasons": [
-        "Momentum +4.58% today"
+        "Momentum +3.29% today"
       ],
-      "news_count": 1,
+      "news_count": 0,
       "bull_headlines": 0,
       "bear_headlines": 0,
       "polymarket_prob": null,
@@ -1694,17 +1721,17 @@
           42.0,
           42.0
         ],
-        "timestamp": "2026-12-18T01:13:21.047670Z"
+        "timestamp": "2026-12-18T07:45:38.086629Z"
       },
-      "day_change_pct": 4.58,
-      "timestamp": "2026-12-18T01:13:28.667254+00:00"
+      "day_change_pct": 3.29,
+      "timestamp": "2026-12-18T07:45:46.200861+00:00"
     },
     {
       "instrument": "XAUUSD",
       "label": "Gold",
       "direction": "NEUTRAL",
       "confidence": "LOW",
-      "entry": 3716.0,
+      "entry": 3687.6,
       "expected_move_pct": 0.0,
       "volatility": "LOW",
       "score": 0.0,
@@ -1732,10 +1759,10 @@
           92.0,
           92.0
         ],
-        "timestamp": "2026-12-18T01:13:21.047670Z"
+        "timestamp": "2026-12-18T07:45:38.086629Z"
       },
-      "day_change_pct": 0.72,
-      "timestamp": "2026-12-18T01:13:28.666946+00:00"
+      "day_change_pct": -0.05,
+      "timestamp": "2026-12-18T07:45:46.200514+00:00"
     }
   ],
   "polySignals": [
@@ -1777,9 +1804,9 @@
     },
     {
       "question": "US x Russia military clash by December 31, 2026?",
-      "polymarket_prob": 1.1,
+      "polymarket_prob": 0.8,
       "mirofish_prob": 62.0,
-      "divergence": 60.9,
+      "divergence": 61.2,
       "direction": "YES likely",
       "confidence": "HIGH",
       "volume": 1091664.930549,
@@ -1921,9 +1948,9 @@
     },
     {
       "question": "Ukraine election called by December 31, 2026?",
-      "polymarket_prob": 2.1,
+      "polymarket_prob": 2.2,
       "mirofish_prob": 60.0,
-      "divergence": 57.9,
+      "divergence": 57.8,
       "direction": "YES likely",
       "confidence": "HIGH",
       "volume": 117453.843648,
@@ -2029,12 +2056,12 @@
     },
     {
       "question": "Will Russia invade a NATO country by December 31, 2026?",
-      "polymarket_prob": 1.1,
+      "polymarket_prob": 0.8,
       "mirofish_prob": 30.0,
-      "divergence": 28.9,
+      "divergence": 29.2,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 643631.580622,
+      "volume": 644495.2084,
       "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025",
       "endDate": "2027-01-01T04:59:00Z",
       "mirofish_debate": null
@@ -2076,16 +2103,17 @@
         "name": "XAUUSD",
         "label": "Gold",
         "symbol": "GC=F",
-        "price": 3716.0,
-        "day_change": 26.4,
-        "day_change_pct": 0.72,
+        "price": 3687.6,
+        "day_change": -2.0,
+        "day_change_pct": -0.05,
         "high_52w": 5586.2,
         "low_52w": 3425.2,
         "closes_5d": [
           3689.6001,
           3738.1001,
           3638.8,
-          3716.0
+          3734.6001,
+          3687.6001
         ],
         "tradable": true,
         "barometer": false
@@ -2103,6 +2131,7 @@
           77.52,
           76.08,
           78.34,
+          81.51,
           80.56
         ],
         "tradable": true,
@@ -2141,7 +2170,7 @@
           23308.75,
           23106.4297,
           23448.5,
-          24420.1758
+          24420.1797
         ],
         "tradable": true,
         "barometer": false
@@ -2150,16 +2179,17 @@
         "name": "BTC",
         "label": "Bitcoin",
         "symbol": "BTC-USD",
-        "price": 45132.4,
-        "day_change": -564.24,
-        "day_change_pct": -1.23,
+        "price": 44769.05,
+        "day_change": -927.59,
+        "day_change_pct": -2.03,
         "high_52w": 97860.6,
         "low_52w": 40863.93,
         "closes_5d": [
           45696.6406,
           44234.3945,
           43988.5391,
-          45132.3984
+          44772.5352,
+          44769.0508
         ],
         "tradable": true,
         "barometer": false
@@ -2168,16 +2198,17 @@
         "name": "ETH",
         "label": "Ethereum",
         "symbol": "ETH-USD",
-        "price": 1446.86,
-        "day_change": 63.4232,
-        "day_change_pct": 4.58,
+        "price": 1428.98,
+        "day_change": 45.5432,
+        "day_change_pct": 3.29,
         "high_52w": 3397.8977,
         "low_52w": 1245.5219,
         "closes_5d": [
           1383.4368,
           1379.5851,
           1358.8394,
-          1446.86
+          1435.2389,
+          1428.98
         ],
         "tradable": true,
         "barometer": false
@@ -2186,16 +2217,17 @@
         "name": "DXY",
         "label": "Dollar Index",
         "symbol": "DX-Y.NYB",
-        "price": 105.982,
-        "day_change": 0.062,
-        "day_change_pct": 0.06,
+        "price": 106.042,
+        "day_change": 0.122,
+        "day_change_pct": 0.12,
         "high_52w": 106.65,
         "low_52w": 95.55,
         "closes_5d": [
           105.92,
           105.72,
           106.62,
-          105.982
+          106.05,
+          106.042
         ],
         "tradable": false,
         "barometer": true
@@ -2208,7 +2240,7 @@
         "day_change": -2.87,
         "day_change_pct": -12.34,
         "high_52w": 40.03,
-        "low_52w": 13.38,
+        "low_52w": null,
         "closes_5d": [
           23.25,
           24.61,
@@ -2227,7 +2259,7 @@
         "day_change": 0.088,
         "day_change_pct": 1.8,
         "high_52w": 5.364,
-        "low_52w": 3.956,
+        "low_52w": null,
         "closes_5d": [
           4.883,
           4.859,
@@ -2260,7 +2292,7 @@
     ]
   },
   "mirofishDebates": {
-    "timestamp": "2026-12-18T01:13:21.047670Z",
+    "timestamp": "2026-12-18T07:45:38.086629Z",
     "sim_metadata": {
       "version": "2.0",
       "agents_per_instrument": 7,
