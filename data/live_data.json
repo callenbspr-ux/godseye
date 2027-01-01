@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2027-01-01T02:27:23.846388+00:00",
-  "fetchedDisplay": "2027-01-01 02:27 UTC",
+  "fetchedAt": "2027-01-01T12:11:12.628603+00:00",
+  "fetchedDisplay": "2027-01-01 12:11 UTC",
   "prices": {
     "XAUUSD": {
       "name": "XAUUSD",
@@ -15,7 +15,7 @@
       "intraday_low": null,
       "closes_5d": [],
       "ohlc_5d": [],
-      "fetchedAt": "2027-01-01T02:27:17.896405+00:00"
+      "fetchedAt": "2027-01-01T12:11:05.081319+00:00"
     },
     "WTI": {
       "name": "WTI",
@@ -30,7 +30,7 @@
       "intraday_low": null,
       "closes_5d": [],
       "ohlc_5d": [],
-      "fetchedAt": "2027-01-01T02:27:17.996544+00:00"
+      "fetchedAt": "2027-01-01T12:11:05.132736+00:00"
     },
     "SPX": {
       "name": "SPX",
@@ -87,7 +87,7 @@
           "close": 7265.6099
         }
       ],
-      "fetchedAt": "2027-01-01T02:27:18.040298+00:00"
+      "fetchedAt": "2027-01-01T12:11:05.184880+00:00"
     },
     "NASDAQ": {
       "name": "NASDAQ",
@@ -105,7 +105,7 @@
         25090.6309,
         24936.3301,
         24729.8203,
-        24493.168
+        24493.1699
       ],
       "ohlc_5d": [
         {
@@ -138,30 +138,31 @@
         },
         {
           "time": 1798727400,
-          "open": 24691.8789,
-          "high": 24704.3242,
-          "low": 24283.1973,
-          "close": 24493.168
+          "open": 24691.8809,
+          "high": 24704.3203,
+          "low": 24283.1992,
+          "close": 24493.1699
         }
       ],
-      "fetchedAt": "2027-01-01T02:27:18.105732+00:00"
+      "fetchedAt": "2027-01-01T12:11:05.236994+00:00"
     },
     "BTC": {
       "name": "BTC",
       "symbol": "BTC-USD",
-      "price": 49169.42,
+      "price": 49446.86,
       "prev_close": 48965.03,
-      "day_change": 204.39,
-      "day_change_pct": 0.42,
+      "day_change": 481.83,
+      "day_change_pct": 0.98,
       "high_52w": 97860.6,
       "low_52w": 40863.93,
-      "intraday_high": 49405.066,
-      "intraday_low": 49080.523,
+      "intraday_high": 49581.598,
+      "intraday_low": 49060.934,
       "closes_5d": [
         48965.0312,
         48033.0781,
         49938.2031,
-        49169.4219
+        49323.1875,
+        49446.8594
       ],
       "ohlc_5d": [
         {
@@ -186,31 +187,39 @@
           "close": 49938.2031
         },
         {
+          "time": 1798675200,
+          "open": 49938.2031,
+          "high": 51629.1289,
+          "low": 48869.0078,
+          "close": 49323.1875
+        },
+        {
           "time": 1798761600,
           "open": 49322.4375,
-          "high": 49405.0664,
-          "low": 49080.5234,
-          "close": 49169.4219
+          "high": 49581.5977,
+          "low": 49060.9336,
+          "close": 49446.8594
         }
       ],
-      "fetchedAt": "2027-01-01T02:27:18.177849+00:00"
+      "fetchedAt": "2027-01-01T12:11:05.289363+00:00"
     },
     "ETH": {
       "name": "ETH",
       "symbol": "ETH-USD",
-      "price": 1588.87,
+      "price": 1613.94,
       "prev_close": 1572.8896,
-      "day_change": 15.9804,
-      "day_change_pct": 1.02,
+      "day_change": 41.0504,
+      "day_change_pct": 2.61,
       "high_52w": 3397.8977,
       "low_52w": 1245.5219,
-      "intraday_high": 1601.7073,
+      "intraday_high": 1618.1129,
       "intraday_low": 1584.8401,
       "closes_5d": [
         1572.8896,
         1536.2314,
         1594.5569,
-        1588.87
+        1597.6094,
+        1613.9399
       ],
       "ohlc_5d": [
         {
@@ -235,14 +244,21 @@
           "close": 1594.5569
         },
         {
+          "time": 1798675200,
+          "open": 1594.5569,
+          "high": 1655.9713,
+          "low": 1576.1034,
+          "close": 1597.6094
+        },
+        {
           "time": 1798761600,
           "open": 1597.6152,
-          "high": 1601.7073,
+          "high": 1618.1129,
           "low": 1584.8401,
-          "close": 1588.87
+          "close": 1613.9399
         }
       ],
-      "fetchedAt": "2027-01-01T02:27:18.244487+00:00"
+      "fetchedAt": "2027-01-01T12:11:05.340934+00:00"
     },
     "DXY": {
       "name": "DXY",
@@ -251,7 +267,7 @@
       "prev_close": 106.4,
       "day_change": 1.047,
       "day_change_pct": 0.98,
-      "high_52w": 107.506,
+      "high_52w": 107.51,
       "low_52w": 95.55,
       "intraday_high": 107.506,
       "intraday_low": 106.71,
@@ -259,7 +275,7 @@
         106.4,
         106.81,
         107.0,
-        107.447
+        107.44
       ],
       "ohlc_5d": [
         {
@@ -285,13 +301,13 @@
         },
         {
           "time": 1798693200,
-          "open": 106.951,
-          "high": 107.506,
+          "open": 106.95,
+          "high": 107.51,
           "low": 106.71,
-          "close": 107.447
+          "close": 107.44
         }
       ],
-      "fetchedAt": "2027-01-01T02:27:18.308596+00:00"
+      "fetchedAt": "2027-01-01T12:11:05.372848+00:00"
     },
     "VIX": {
       "name": "VIX",
@@ -302,8 +318,8 @@
       "day_change_pct": 14.65,
       "high_52w": 40.03,
       "low_52w": 13.8,
-      "intraday_high": 19.47,
-      "intraday_low": 17.36,
+      "intraday_high": 17.69,
+      "intraday_low": 17.69,
       "closes_5d": [
         15.43,
         15.55,
@@ -340,7 +356,7 @@
           "close": 17.69
         }
       ],
-      "fetchedAt": "2027-01-01T02:27:18.377027+00:00"
+      "fetchedAt": "2027-01-01T12:11:05.424525+00:00"
     },
     "10Y": {
       "name": "10Y",
@@ -350,9 +366,9 @@
       "day_change": 0.172,
       "day_change_pct": 3.42,
       "high_52w": 5.364,
-      "low_52w": 3.956,
-      "intraday_high": 5.21,
-      "intraday_low": 5.134,
+      "low_52w": null,
+      "intraday_high": null,
+      "intraday_low": null,
       "closes_5d": [
         5.028,
         5.036,
@@ -397,7 +413,7 @@
           "close": 5.2
         }
       ],
-      "fetchedAt": "2027-01-01T02:27:18.444405+00:00"
+      "fetchedAt": "2027-01-01T12:11:05.476073+00:00"
     },
     "DOW": {
       "name": "DOW",
@@ -454,7 +470,7 @@
           "close": 49520.7812
         }
       ],
-      "fetchedAt": "2027-01-01T02:27:18.524878+00:00"
+      "fetchedAt": "2027-01-01T12:11:05.528488+00:00"
     }
   },
   "gold_spot": {
@@ -464,281 +480,9 @@
   },
   "polymarketMarkets": [
     {
-      "id": "610256",
-      "question": "Will Russia invade a NATO country by June 30, 2026?",
-      "slug": "will-russia-invade-a-nato-country-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 3653052.2861689893,
-      "liquidity": 0.0,
-      "endDate": "2025-12-31T12:00:00Z",
-      "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025"
-    },
-    {
-      "id": "522057",
-      "question": "Ukraine recognizes Russian sovereignty over its territory by December 31, 2025?",
-      "slug": "ukraine-recognizes-russian-sovereignty-over-ukrainian-territory-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 2130098.430134,
-      "liquidity": 0.0,
-      "endDate": "2026-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-recognizes-russian-sovereignty-over-ukrainian-territory-in-2025"
-    },
-    {
-      "id": "523420",
-      "question": "Ukraine election held by December 31, 2025?",
-      "slug": "ukraine-election-held-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 1589428.067032,
-      "liquidity": 0.0,
-      "endDate": "2026-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-election-held-in-2025"
-    },
-    {
-      "id": "548083",
-      "question": "Will Russia invade a NATO country in 2025?",
-      "slug": "will-russia-invade-a-nato-country-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 1449791.54944,
-      "liquidity": 0.0,
-      "endDate": "2025-12-31T12:00:00Z",
-      "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025"
-    },
-    {
-      "id": "1124834",
-      "question": "US x Russia military clash by December 31, 2026?",
-      "slug": "us-x-russia-military-clash-by",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.002,
-        0.998
-      ],
-      "volume": 1096128.696883,
-      "liquidity": 19770.087736008,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/us-x-russia-military-clash-by"
-    },
-    {
-      "id": "523343",
-      "question": "Ukraine election called in 2025?",
-      "slug": "ukraine-election-called-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 982716.694339,
-      "liquidity": 0.0,
-      "endDate": "2026-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
-    },
-    {
-      "id": "629267",
-      "question": "Will any country leave NATO by June 30, 2026?",
-      "slug": "will-any-country-leave-nato-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 741070.409640002,
-      "liquidity": 0.0,
-      "endDate": "2026-07-01T03:59:00Z",
-      "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
-    },
-    {
-      "id": "2749367",
-      "question": "Will Russia invade a NATO country by December 31, 2026?",
-      "slug": "will-russia-invade-a-nato-country-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.001,
-        0.999
-      ],
-      "volume": 735786.861367,
-      "liquidity": 56222.15571,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025"
-    },
-    {
-      "id": "610381",
-      "question": "Ukraine election held by June 30, 2026?",
-      "slug": "ukraine-election-held-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 671863.6060719995,
-      "liquidity": 0.0,
-      "endDate": "2026-07-01T03:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-election-held-in-2025"
-    },
-    {
-      "id": "517548",
-      "question": "Will the next UK election be called by March 31?",
-      "slug": "uk-election-called-by",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 577431.026465,
-      "liquidity": 0.0,
-      "endDate": "2025-04-01T03:59:00Z",
-      "url": "https://polymarket.com/event/uk-election-called-by"
-    },
-    {
-      "id": "1807912",
-      "question": "Will any country leave NATO by December 31, 2026?",
-      "slug": "will-any-country-leave-nato-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0075,
-        0.9925
-      ],
-      "volume": 435556.078423,
-      "liquidity": 33121.82911,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
-    },
-    {
-      "id": "548080",
-      "question": "US x Russia military clash by December 31?",
-      "slug": "us-x-russia-military-clash-by",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 417000.888679,
-      "liquidity": 0.0,
-      "endDate": "2026-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/us-x-russia-military-clash-by"
-    },
-    {
-      "id": "677404",
-      "question": "China x India military clash by December 31, 2026?",
-      "slug": "china-x-india-military-clash-by-december-31",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0015,
-        0.9985
-      ],
-      "volume": 297461.883618,
-      "liquidity": 54055.96752,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31"
-    },
-    {
-      "id": "610380",
-      "question": "Ukraine election called by June 30, 2026?",
-      "slug": "ukraine-election-called-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 296494.79415599955,
-      "liquidity": 0.0,
-      "endDate": "2026-07-01T03:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
-    },
-    {
-      "id": "523413",
-      "question": "Will any country leave NATO in 2025?",
-      "slug": "will-any-country-leave-nato-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 277041.272422,
-      "liquidity": 0.0,
-      "endDate": "2026-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
-    },
-    {
-      "id": "734115",
-      "question": "Ukraine election called by March 31, 2026?",
-      "slug": "ukraine-election-called-in-2025",
-      "outcomes": [
-        "Yes",
-        "No"
-      ],
-      "prices": [
-        0.0,
-        1.0
-      ],
-      "volume": 269086.32246999943,
-      "liquidity": 0.0,
-      "endDate": "2026-04-01T03:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
-    },
-    {
-      "id": "677358",
-      "question": "Ukraine election held by December 31, 2026?",
-      "slug": "ukraine-election-held-in-2025",
+      "id": "561251",
+      "question": "Will LeBron James win the 2028 US Presidential Election?",
+      "slug": "presidential-election-winner-2028",
       "outcomes": [
         "Yes",
         "No"
@@ -747,100 +491,151 @@
         0.0005,
         0.9995
       ],
-      "volume": 254828.936438,
-      "liquidity": 21324.57063,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-election-held-in-2025"
+      "volume": 55217567.894073,
+      "liquidity": 2209673.08215,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
     },
     {
-      "id": "2602067",
-      "question": "Ukraine election called by August 31, 2026?",
-      "slug": "ukraine-election-called-in-2025",
+      "id": "559687",
+      "question": "Will Oprah Winfrey win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0,
-        1.0
+        0.0005,
+        0.9995
       ],
-      "volume": 210858.07764600002,
-      "liquidity": 0.0,
-      "endDate": "2026-09-01T03:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
+      "volume": 54743187.630503,
+      "liquidity": 2857253.4065,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "648872",
-      "question": "US x Russia military clash by June 30, 2026?",
-      "slug": "us-x-russia-military-clash-by",
+      "id": "559679",
+      "question": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0,
-        1.0
+        0.0045,
+        0.9955
       ],
-      "volume": 200032.4597250006,
-      "liquidity": 0.0,
-      "endDate": "2026-07-01T03:59:00Z",
-      "url": "https://polymarket.com/event/us-x-russia-military-clash-by"
+      "volume": 53293457.276497,
+      "liquidity": 211117.654961005,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "521103",
-      "question": "NATO/EU troops fighting in Ukraine in 2025?",
-      "slug": "natoeu-troops-fighting-in-ukraine-in-2025",
+      "id": "559684",
+      "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0,
-        1.0
+        0.009,
+        0.991
       ],
-      "volume": 170793.703881,
-      "liquidity": 0.0,
-      "endDate": "2026-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025"
+      "volume": 51317967.912374,
+      "liquidity": 256381.045882076,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "2749382",
-      "question": "NATO/EU troops fighting in Ukraine by December 31, 2026?",
-      "slug": "natoeu-troops-fighting-in-ukraine-in-2025",
+      "id": "559688",
+      "question": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.003,
-        0.997
+        0.001,
+        0.999
       ],
-      "volume": 163465.923634,
-      "liquidity": 30061.4471,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025"
+      "volume": 50021464.884764,
+      "liquidity": 1738231.78219,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "610236",
-      "question": "NATO/EU troops fighting in Ukraine in June 30, 2026?",
-      "slug": "natoeu-troops-fighting-in-ukraine-in-2025",
+      "id": "559682",
+      "question": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0,
-        1.0
+        0.001,
+        0.999
       ],
-      "volume": 157750.95108600007,
-      "liquidity": 0.0,
-      "endDate": "2026-07-01T03:59:00Z",
-      "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025"
+      "volume": 45508936.12044,
+      "liquidity": 517621.35403,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "2261102",
-      "question": "Ukraine election called by December 31, 2026?",
-      "slug": "ukraine-election-called-in-2025",
+      "id": "559666",
+      "question": "Will Tim Walz win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0005,
+        0.9995
+      ],
+      "volume": 45259400.103339,
+      "liquidity": 1914907.820459,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
+    },
+    {
+      "id": "561986",
+      "question": "Will Byron Donalds win the 2028 Republican presidential nomination?",
+      "slug": "republican-presidential-nominee-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0025,
+        0.9975
+      ],
+      "volume": 45172249.037765,
+      "liquidity": 1608713.453958001,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
+    },
+    {
+      "id": "561247",
+      "question": "Will Tim Walz win the 2028 US Presidential Election?",
+      "slug": "presidential-election-winner-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0005,
+        0.9995
+      ],
+      "volume": 44997307.96061,
+      "liquidity": 2267508.58212,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
+    },
+    {
+      "id": "561995",
+      "question": "Will Mike Pence win the 2028 Republican presidential nomination?",
+      "slug": "republican-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
@@ -849,224 +644,445 @@
         0.0015,
         0.9985
       ],
-      "volume": 118818.303913,
-      "liquidity": 16649.64779,
-      "endDate": "2027-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
+      "volume": 44925043.648258,
+      "liquidity": 1067928.310737,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
     },
     {
-      "id": "1127402",
-      "question": "US x Russia military clash by January 31, 2026?",
-      "slug": "us-x-russia-military-clash-by",
+      "id": "559677",
+      "question": "Will Hillary Clinton win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0,
-        1.0
+        0.0015,
+        0.9985
       ],
-      "volume": 106196.260744,
-      "liquidity": 0.0,
-      "endDate": "2026-02-01T04:59:00Z",
-      "url": "https://polymarket.com/event/us-x-russia-military-clash-by"
+      "volume": 44619972.711063,
+      "liquidity": 2950301.830149,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "517550",
-      "question": "Will the next UK election be called by December 31?",
-      "slug": "uk-election-called-by",
+      "id": "559681",
+      "question": "Will LeBron James win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0,
-        1.0
+        0.0005,
+        0.9995
       ],
-      "volume": 91962.29858,
-      "liquidity": 0.0,
-      "endDate": "2026-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/uk-election-called-by"
+      "volume": 44361640.482973,
+      "liquidity": 1668459.63584,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "548324",
-      "question": "Trump eliminates capital gains tax on crypto in 2025?",
-      "slug": "trump-eliminates-capital-gains-tax-on-crypto-in-2025",
+      "id": "559683",
+      "question": "Will George Clooney win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0,
-        1.0
+        0.0005,
+        0.9995
       ],
-      "volume": 84260.394113,
-      "liquidity": 0.0,
-      "endDate": "2025-12-31T12:00:00Z",
-      "url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025"
+      "volume": 44051457.706408,
+      "liquidity": 2099785.19846,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "521029",
-      "question": "China x India military clash by December 31?",
-      "slug": "china-x-india-military-clash-by-december-31",
+      "id": "559689",
+      "question": "Will Beto O\u2019Rourke win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0,
-        1.0
+        0.0005,
+        0.9995
       ],
-      "volume": 73185.754279,
-      "liquidity": 0.0,
-      "endDate": "2026-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31"
+      "volume": 43567543.455417,
+      "liquidity": 1999655.02804,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "517549",
-      "question": "Will the next UK election be called by June 30?",
-      "slug": "uk-election-called-by",
+      "id": "559680",
+      "question": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0,
-        1.0
+        0.0005,
+        0.9995
       ],
-      "volume": 56330.877836,
-      "liquidity": 0.0,
-      "endDate": "2025-07-01T03:59:00Z",
-      "url": "https://polymarket.com/event/uk-election-called-by"
+      "volume": 43440783.801052,
+      "liquidity": 2490794.776677,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "1068702",
-      "question": "Trump eliminates capital gains tax on crypto before 2027?",
-      "slug": "trump-eliminates-capital-gains-tax-on-crypto-in-2025",
+      "id": "559690",
+      "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.002,
-        0.998
+        0.0005,
+        0.9995
       ],
-      "volume": 46219.045734,
-      "liquidity": 6578.92318,
-      "endDate": "2027-01-01T05:00:00Z",
-      "url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025"
+      "volume": 43013250.801581,
+      "liquidity": 2793930.29803,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "521028",
-      "question": "China x India military clash by June 30?",
-      "slug": "china-x-india-military-clash-by-december-31",
+      "id": "559685",
+      "question": "Will MrBeast win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0,
-        1.0
+        0.0005,
+        0.9995
       ],
-      "volume": 37693.17445,
-      "liquidity": 0.0,
-      "endDate": "2025-07-01T03:59:00Z",
-      "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31"
+      "volume": 41692307.338134,
+      "liquidity": 1315773.75808,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "6421100",
-      "question": "Will any country leave NATO by December 31, 2027?",
-      "slug": "will-any-country-leave-nato-in-2025",
+      "id": "561254",
+      "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
+      "slug": "presidential-election-winner-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.114,
-        0.886
+        0.0005,
+        0.9995
       ],
-      "volume": 19792.151932,
-      "liquidity": 43332.109775,
-      "endDate": "2028-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
+      "volume": 40444863.074931,
+      "liquidity": 2080081.01731,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
     },
     {
-      "id": "2640947",
-      "question": "Will the next UK election be called by June 30, 2027?",
-      "slug": "uk-election-called-by",
+      "id": "561994",
+      "question": "Will Kristi Noem win the 2028 Republican presidential nomination?",
+      "slug": "republican-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.27,
-        0.73
+        0.0015,
+        0.9985
       ],
-      "volume": 14088.505722,
-      "liquidity": 3672.30520242,
-      "endDate": "2027-07-01T03:59:00Z",
-      "url": "https://polymarket.com/event/uk-election-called-by"
+      "volume": 39576905.050776,
+      "liquidity": 2145995.930753,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
     },
     {
-      "id": "6421101",
-      "question": "Will any country leave NATO by June 30, 2027?",
-      "slug": "will-any-country-leave-nato-in-2025",
+      "id": "561993",
+      "question": "Will John Thune win the 2028 Republican presidential nomination?",
+      "slug": "republican-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.0235,
-        0.9765
+        0.0005,
+        0.9995
       ],
-      "volume": 11729.347777,
-      "liquidity": 22331.04337,
-      "endDate": "2027-07-01T03:59:00Z",
-      "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025"
+      "volume": 39473038.811481,
+      "liquidity": 1010821.80279,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
     },
     {
-      "id": "6280951",
-      "question": "Ukraine election called by June 30, 2027?",
-      "slug": "ukraine-election-called-in-2025",
+      "id": "559671",
+      "question": "Will Zohran Mamdani win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.1445,
-        0.8555
+        0.0015,
+        0.9985
       ],
-      "volume": 10540.980134,
-      "liquidity": 42380.982505228,
-      "endDate": "2027-07-01T03:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
+      "volume": 39316863.768775,
+      "liquidity": 2000090.886419,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
     },
     {
-      "id": "6280952",
-      "question": "Ukraine election called by December 31, 2027?",
-      "slug": "ukraine-election-called-in-2025",
+      "id": "559678",
+      "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
       "outcomes": [
         "Yes",
         "No"
       ],
       "prices": [
-        0.305,
-        0.695
+        0.0005,
+        0.9995
       ],
-      "volume": 4336.607465,
-      "liquidity": 23324.2057,
-      "endDate": "2028-01-01T04:59:00Z",
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025"
+      "volume": 39176616.849928,
+      "liquidity": 2494137.38297,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
+    },
+    {
+      "id": "561248",
+      "question": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
+      "slug": "presidential-election-winner-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0005,
+        0.9995
+      ],
+      "volume": 38643831.188258,
+      "liquidity": 863389.414425,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
+    },
+    {
+      "id": "561982",
+      "question": "Will Sarah Huckabee Sanders win the 2028 Republican presidential nomination?",
+      "slug": "republican-presidential-nominee-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0075,
+        0.9925
+      ],
+      "volume": 37330309.347431,
+      "liquidity": 234136.659437012,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
+    },
+    {
+      "id": "559692",
+      "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0015,
+        0.9985
+      ],
+      "volume": 36620654.504129,
+      "liquidity": 2363313.975079,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
+    },
+    {
+      "id": "561242",
+      "question": "Will Tulsi Gabbard win the 2028 US Presidential Election?",
+      "slug": "presidential-election-winner-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0015,
+        0.9985
+      ],
+      "volume": 36518207.854649,
+      "liquidity": 1007893.617549,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
+    },
+    {
+      "id": "559670",
+      "question": "Will Gina Raimondo win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0025,
+        0.9975
+      ],
+      "volume": 36308164.687048,
+      "liquidity": 1341358.407761,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
+    },
+    {
+      "id": "561249",
+      "question": "Will Greg Abbott win the 2028 US Presidential Election?",
+      "slug": "presidential-election-winner-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0005,
+        0.9995
+      ],
+      "volume": 35477927.592771,
+      "liquidity": 2587124.31476,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
+    },
+    {
+      "id": "559664",
+      "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0365,
+        0.9635
+      ],
+      "volume": 35365372.761776,
+      "liquidity": 307036.83297164,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
+    },
+    {
+      "id": "559676",
+      "question": "Will Barack Obama win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0015,
+        0.9985
+      ],
+      "volume": 34655505.299544,
+      "liquidity": 2416156.011421,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
+    },
+    {
+      "id": "561240",
+      "question": "Will Stephen Smith win the 2028 US Presidential Election?",
+      "slug": "presidential-election-winner-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0005,
+        0.9995
+      ],
+      "volume": 34144552.734451,
+      "liquidity": 993516.88843,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
+    },
+    {
+      "id": "561999",
+      "question": "Will Tom Brady win the 2028 Republican presidential nomination?",
+      "slug": "republican-presidential-nominee-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0005,
+        0.9995
+      ],
+      "volume": 33409258.090854,
+      "liquidity": 1540267.99885,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
+    },
+    {
+      "id": "559672",
+      "question": "Will Roy Cooper win the 2028 Democratic presidential nomination?",
+      "slug": "democratic-presidential-nominee-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0015,
+        0.9985
+      ],
+      "volume": 33041582.996563,
+      "liquidity": 1096322.206174,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028"
+    },
+    {
+      "id": "561245",
+      "question": "Will Nikki Haley win the 2028 US Presidential Election?",
+      "slug": "presidential-election-winner-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0035,
+        0.9965
+      ],
+      "volume": 32726268.847051,
+      "liquidity": 316157.10564204,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028"
+    },
+    {
+      "id": "561990",
+      "question": "Will Elon Musk win the 2028 Republican presidential nomination?",
+      "slug": "republican-presidential-nominee-2028",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "prices": [
+        0.0015,
+        0.9985
+      ],
+      "volume": 32219923.953107,
+      "liquidity": 848608.754156,
+      "endDate": "2028-11-08T04:59:00Z",
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028"
     }
   ],
   "headlines": [
     {
       "source": "Investing.com",
-      "title": "Cathie Wood\u2019s ARK sells Amazon stock, buys Bullish and Coinbase",
+      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
       "desc": "",
-      "link": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-amazon-stock-buys-bullish-and-coinbase-93CH-5109606",
-      "pubDate": "2027-01-01 01:17:43",
-      "pubISO": "2027-01-01 01:17:43",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "pubDate": "2027-01-01 08:52:26",
+      "pubISO": "2027-01-01 08:52:26",
       "sentiment": "neutral",
       "instruments": [
         "BTC"
@@ -1368,11 +1384,11 @@
     },
     {
       "source": "Investing.com",
-      "title": "MedX Health proposes C$6.35M convertible note private placement",
+      "title": "China vows countermeasures over U.S. car ban",
       "desc": "",
-      "link": "https://www.investing.com/news/company-news/medx-health-proposes-c635m-convertible-note-private-placement-93CH-5109579",
-      "pubDate": "2027-01-01 00:04:40",
-      "pubISO": "2027-01-01 00:04:40",
+      "link": "https://www.investing.com/news/economy-news/china-vows-countermeasures-over-us-car-ban-5109641",
+      "pubDate": "2027-01-01 08:18:42",
+      "pubISO": "2027-01-01 08:18:42",
       "sentiment": "neutral",
       "instruments": []
     },
@@ -1381,83 +1397,43 @@
       "title": "US raises tariff on Canadian autos, intensifying trade war",
       "desc": "",
       "link": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
-      "pubDate": "2027-01-01 00:36:20",
-      "pubISO": "2027-01-01 00:36:20",
+      "pubDate": "2027-01-01 09:48:36",
+      "pubISO": "2027-01-01 09:48:36",
+      "sentiment": "bearish",
+      "instruments": []
+    },
+    {
+      "source": "BBC World",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "desc": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 04:10:27 GMT",
+      "pubISO": "2027-01-01T04:10:27+00:00",
       "sentiment": "bearish",
       "instruments": []
     },
     {
       "source": "Al Jazeera",
-      "title": "Iran war live: Trump says \u2018nothing imminent\u2019 on Iran as US weighs options",
-      "desc": "Trump says \u2018nothing imminent\u2019 on Iran, accusing Tehran of \u2018misbehaving\u2019 as US officials weigh their next steps.",
-      "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "pubDate": "Fri, 01 Jan 2027 00:00:00 +0000",
-      "pubISO": "2027-01-01T00:00:00+00:00",
+      "title": "Putin hails war effort as Russians wish for peace",
+      "desc": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 06:01:15 +0000",
+      "pubISO": "2027-01-01T06:01:15+00:00",
       "sentiment": "bearish",
       "instruments": []
     },
     {
       "source": "Al Jazeera",
-      "title": "Iranian foreign minister says Tehran \u2018ready for war\u2019 as US mulls next steps",
-      "desc": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "pubDate": "Fri, 01 Jan 2027 00:16:17 +0000",
-      "pubISO": "2027-01-01T00:16:17+00:00",
-      "sentiment": "bearish",
-      "instruments": []
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
-      "desc": "Trump says Canada has been &#039;ripping us off for years&#039; as he escalates tensions with the US&#039;s neighbour.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-      "pubDate": "Fri, 01 Jan 2027 00:17:15 +0000",
-      "pubISO": "2027-01-01T00:17:15+00:00",
-      "sentiment": "bearish",
+      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+      "desc": "Gabriel, tipped a future superstar, is expected to join Real Madrid&#039;s reserve team, which plays in the third division.",
+      "link": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
+      "pubDate": "Fri, 01 Jan 2027 06:02:08 +0000",
+      "pubISO": "2027-01-01T06:02:08+00:00",
+      "sentiment": "neutral",
       "instruments": []
     }
   ],
   "tradingSignals": [
-    {
-      "instrument": "BTC",
-      "label": "Bitcoin",
-      "direction": "SELL",
-      "confidence": "HIGH",
-      "entry": 49169.42,
-      "expected_move_pct": -5.96,
-      "volatility": "HIGH",
-      "score": -0.596,
-      "reasons": [
-        "News sentiment bearish (0B/1S)",
-        "Polymarket 0.0% vs MiroFish 92% (92pt gap)",
-        "DXY barometer +0.98%"
-      ],
-      "news_count": 2,
-      "bull_headlines": 0,
-      "bear_headlines": 1,
-      "polymarket_prob": 0.0,
-      "polymarket_url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025",
-      "polymarket_question": "Trump eliminates capital gains tax on crypto in 2025?",
-      "mirofish_base": 92.0,
-      "mirofish_debate": {
-        "consensus_pct": 92.0,
-        "agents_bullish": 6,
-        "agents_bearish": 0,
-        "agents_neutral": 1,
-        "top_narrative": "Bitcoin halving in April removes 50% of miner inflation. Historical data shows 10-12 month lag to price recognition. $10...",
-        "skeptic_counter": "On-chain metrics show whale distribution. Large holders trimming positions. Dead cat bounce setup. Be careful here. Fina...",
-        "sentiment_by_round": [
-          85.0,
-          92.0,
-          92.0,
-          92.0,
-          92.0
-        ],
-        "timestamp": "2027-01-01T02:27:17.634001Z"
-      },
-      "day_change_pct": 0.42,
-      "timestamp": "2027-01-01T02:27:23.845702+00:00"
-    },
     {
       "instrument": "NASDAQ",
       "label": "NASDAQ",
@@ -1492,49 +1468,49 @@
           74.0,
           74.0
         ],
-        "timestamp": "2027-01-01T02:27:17.634001Z"
+        "timestamp": "2027-01-01T12:11:04.857171Z"
       },
       "day_change_pct": -2.14,
-      "timestamp": "2027-01-01T02:27:23.845648+00:00"
+      "timestamp": "2027-01-01T12:11:12.627751+00:00"
     },
     {
-      "instrument": "ETH",
-      "label": "Ethereum",
+      "instrument": "BTC",
+      "label": "Bitcoin",
       "direction": "SELL",
       "confidence": "MEDIUM",
-      "entry": 1588.87,
-      "expected_move_pct": -4.0,
+      "entry": 49446.86,
+      "expected_move_pct": -3.2,
       "volatility": "HIGH",
       "score": -0.32,
       "reasons": [
         "News sentiment bearish (0B/1S)",
         "DXY barometer +0.98%"
       ],
-      "news_count": 1,
+      "news_count": 2,
       "bull_headlines": 0,
       "bear_headlines": 1,
       "polymarket_prob": null,
       "polymarket_url": null,
       "polymarket_question": null,
-      "mirofish_base": 82.0,
+      "mirofish_base": 92.0,
       "mirofish_debate": {
-        "consensus_pct": 82.0,
-        "agents_bullish": 4,
+        "consensus_pct": 92.0,
+        "agents_bullish": 6,
         "agents_bearish": 0,
-        "agents_neutral": 3,
-        "top_narrative": "DeFi ecosystem growing exponentially. Ethereum network value increasing. Correlation to BTC declining\u2014ETH has its own th...",
-        "skeptic_counter": "Divergence between ETH and BTC widening. Chart shows lower highs. Breakout failed at $3,500. Retest of $2,500 coming. Fi...",
+        "agents_neutral": 1,
+        "top_narrative": "Bitcoin halving in April removes 50% of miner inflation. Historical data shows 10-12 month lag to price recognition. $10...",
+        "skeptic_counter": "On-chain metrics show whale distribution. Large holders trimming positions. Dead cat bounce setup. Be careful here. Fina...",
         "sentiment_by_round": [
-          75.0,
-          82.0,
-          82.0,
-          82.0,
-          82.0
+          85.0,
+          92.0,
+          92.0,
+          92.0,
+          92.0
         ],
-        "timestamp": "2027-01-01T02:27:17.634001Z"
+        "timestamp": "2027-01-01T12:11:04.857171Z"
       },
-      "day_change_pct": 1.02,
-      "timestamp": "2027-01-01T02:27:23.845752+00:00"
+      "day_change_pct": 0.98,
+      "timestamp": "2027-01-01T12:11:12.627819+00:00"
     },
     {
       "instrument": "WTI",
@@ -1569,10 +1545,50 @@
           46.0,
           46.0
         ],
-        "timestamp": "2027-01-01T02:27:17.634001Z"
+        "timestamp": "2027-01-01T12:11:04.857171Z"
       },
       "day_change_pct": 0.94,
-      "timestamp": "2027-01-01T02:27:23.845517+00:00"
+      "timestamp": "2027-01-01T12:11:12.627563+00:00"
+    },
+    {
+      "instrument": "ETH",
+      "label": "Ethereum",
+      "direction": "SELL",
+      "confidence": "MEDIUM",
+      "entry": 1613.94,
+      "expected_move_pct": -3.25,
+      "volatility": "HIGH",
+      "score": -0.26,
+      "reasons": [
+        "News sentiment bearish (0B/1S)",
+        "Momentum +2.61% today",
+        "DXY barometer +0.98%"
+      ],
+      "news_count": 1,
+      "bull_headlines": 0,
+      "bear_headlines": 1,
+      "polymarket_prob": null,
+      "polymarket_url": null,
+      "polymarket_question": null,
+      "mirofish_base": 82.0,
+      "mirofish_debate": {
+        "consensus_pct": 82.0,
+        "agents_bullish": 4,
+        "agents_bearish": 0,
+        "agents_neutral": 3,
+        "top_narrative": "DeFi ecosystem growing exponentially. Ethereum network value increasing. Correlation to BTC declining\u2014ETH has its own th...",
+        "skeptic_counter": "Divergence between ETH and BTC widening. Chart shows lower highs. Breakout failed at $3,500. Retest of $2,500 coming. Fi...",
+        "sentiment_by_round": [
+          75.0,
+          82.0,
+          82.0,
+          82.0,
+          82.0
+        ],
+        "timestamp": "2027-01-01T12:11:04.857171Z"
+      },
+      "day_change_pct": 2.61,
+      "timestamp": "2027-01-01T12:11:12.627879+00:00"
     },
     {
       "instrument": "SPX",
@@ -1607,10 +1623,10 @@
           64.0,
           64.0
         ],
-        "timestamp": "2027-01-01T02:27:17.634001Z"
+        "timestamp": "2027-01-01T12:11:04.857171Z"
       },
       "day_change_pct": -1.53,
-      "timestamp": "2027-01-01T02:27:23.845582+00:00"
+      "timestamp": "2027-01-01T12:11:12.627664+00:00"
     },
     {
       "instrument": "XAUUSD",
@@ -1645,311 +1661,311 @@
           85.0,
           85.0
         ],
-        "timestamp": "2027-01-01T02:27:17.634001Z"
+        "timestamp": "2027-01-01T12:11:04.857171Z"
       },
       "day_change_pct": -0.39,
-      "timestamp": "2027-01-01T02:27:23.845436+00:00"
+      "timestamp": "2027-01-01T12:11:12.627460+00:00"
     }
   ],
   "polySignals": [
     {
-      "question": "US x Russia military clash by December 31?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 62.0,
-      "divergence": 62.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 417000.888679,
-      "url": "https://polymarket.com/event/us-x-russia-military-clash-by",
-      "endDate": "2026-01-01T04:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "US x Russia military clash by June 30, 2026?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 62.0,
-      "divergence": 62.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 200032.4597250006,
-      "url": "https://polymarket.com/event/us-x-russia-military-clash-by",
-      "endDate": "2026-07-01T03:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "US x Russia military clash by January 31, 2026?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 62.0,
-      "divergence": 62.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 106196.260744,
-      "url": "https://polymarket.com/event/us-x-russia-military-clash-by",
-      "endDate": "2026-02-01T04:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "US x Russia military clash by December 31, 2026?",
-      "polymarket_prob": 0.2,
-      "mirofish_prob": 62.0,
-      "divergence": 61.8,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 1096128.696883,
-      "url": "https://polymarket.com/event/us-x-russia-military-clash-by",
-      "endDate": "2027-01-01T04:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Ukraine recognizes Russian sovereignty over its territory by December 31, 2025?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 60.0,
-      "divergence": 60.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 2130098.430134,
-      "url": "https://polymarket.com/event/ukraine-recognizes-russian-sovereignty-over-ukrainian-territory-in-2025",
-      "endDate": "2026-01-01T04:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Ukraine election held by December 31, 2025?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 60.0,
-      "divergence": 60.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 1589428.067032,
-      "url": "https://polymarket.com/event/ukraine-election-held-in-2025",
-      "endDate": "2026-01-01T04:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Ukraine election called in 2025?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 60.0,
-      "divergence": 60.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 982716.694339,
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025",
-      "endDate": "2026-01-01T04:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Ukraine election held by June 30, 2026?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 60.0,
-      "divergence": 60.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 671863.6060719995,
-      "url": "https://polymarket.com/event/ukraine-election-held-in-2025",
-      "endDate": "2026-07-01T03:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Ukraine election called by June 30, 2026?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 60.0,
-      "divergence": 60.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 296494.79415599955,
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025",
-      "endDate": "2026-07-01T03:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Ukraine election called by March 31, 2026?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 60.0,
-      "divergence": 60.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 269086.32246999943,
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025",
-      "endDate": "2026-04-01T03:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Ukraine election held by December 31, 2026?",
+      "question": "Will LeBron James win the 2028 US Presidential Election?",
       "polymarket_prob": 0.1,
-      "mirofish_prob": 60.0,
-      "divergence": 60.0,
+      "mirofish_prob": 50.0,
+      "divergence": 50.0,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 254828.936438,
-      "url": "https://polymarket.com/event/ukraine-election-held-in-2025",
-      "endDate": "2027-01-01T04:59:00Z",
+      "volume": 55217567.894073,
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "endDate": "2028-11-08T04:59:00Z",
       "mirofish_debate": null
     },
     {
-      "question": "Ukraine election called by August 31, 2026?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 60.0,
-      "divergence": 60.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 210858.07764600002,
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025",
-      "endDate": "2026-09-01T03:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "NATO/EU troops fighting in Ukraine in 2025?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 60.0,
-      "divergence": 60.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 170793.703881,
-      "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025",
-      "endDate": "2026-01-01T04:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "NATO/EU troops fighting in Ukraine in June 30, 2026?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 60.0,
-      "divergence": 60.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 157750.95108600007,
-      "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025",
-      "endDate": "2026-07-01T03:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Ukraine election called by December 31, 2026?",
+      "question": "Will Oprah Winfrey win the 2028 Democratic presidential nomination?",
       "polymarket_prob": 0.1,
-      "mirofish_prob": 60.0,
-      "divergence": 59.9,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 118818.303913,
-      "url": "https://polymarket.com/event/ukraine-election-called-in-2025",
-      "endDate": "2027-01-01T04:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "NATO/EU troops fighting in Ukraine by December 31, 2026?",
-      "polymarket_prob": 0.3,
-      "mirofish_prob": 60.0,
-      "divergence": 59.7,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 163465.923634,
-      "url": "https://polymarket.com/event/natoeu-troops-fighting-in-ukraine-in-2025",
-      "endDate": "2027-01-01T04:59:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Will any country leave NATO by June 30, 2026?",
-      "polymarket_prob": 0.0,
       "mirofish_prob": 50.0,
       "divergence": 50.0,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 741070.409640002,
-      "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025",
-      "endDate": "2026-07-01T03:59:00Z",
+      "volume": 54743187.630503,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
       "mirofish_debate": null
     },
     {
-      "question": "Will the next UK election be called by March 31?",
-      "polymarket_prob": 0.0,
+      "question": "Will Tim Walz win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
       "mirofish_prob": 50.0,
       "divergence": 50.0,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 577431.026465,
-      "url": "https://polymarket.com/event/uk-election-called-by",
-      "endDate": "2025-04-01T03:59:00Z",
+      "volume": 45259400.103339,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
       "mirofish_debate": null
     },
     {
-      "question": "Will any country leave NATO in 2025?",
-      "polymarket_prob": 0.0,
+      "question": "Will Tim Walz win the 2028 US Presidential Election?",
+      "polymarket_prob": 0.1,
       "mirofish_prob": 50.0,
       "divergence": 50.0,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 277041.272422,
-      "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025",
-      "endDate": "2026-01-01T04:59:00Z",
+      "volume": 44997307.96061,
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "endDate": "2028-11-08T04:59:00Z",
       "mirofish_debate": null
     },
     {
-      "question": "Will the next UK election be called by December 31?",
-      "polymarket_prob": 0.0,
+      "question": "Will LeBron James win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
       "mirofish_prob": 50.0,
       "divergence": 50.0,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 91962.29858,
-      "url": "https://polymarket.com/event/uk-election-called-by",
-      "endDate": "2026-01-01T04:59:00Z",
+      "volume": 44361640.482973,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
       "mirofish_debate": null
     },
     {
-      "question": "China x India military clash by December 31, 2026?",
+      "question": "Will George Clooney win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 50.0,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 44051457.706408,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Beto O\u2019Rourke win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 50.0,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 43567543.455417,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Phil Murphy win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 50.0,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 43440783.801052,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Kim Kardashian win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 50.0,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 43013250.801581,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will MrBeast win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 50.0,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 41692307.338134,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Kim Kardashian win the 2028 US Presidential Election?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 50.0,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 40444863.074931,
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will John Thune win the 2028 Republican presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 50.0,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 39473038.811481,
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Liz Cheney win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 50.0,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 39176616.849928,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Vivek Ramaswamy win the 2028 US Presidential Election?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 50.0,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 38643831.188258,
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Andrew Yang win the 2028 Democratic presidential nomination?",
       "polymarket_prob": 0.1,
       "mirofish_prob": 50.0,
       "divergence": 49.9,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 297461.883618,
-      "url": "https://polymarket.com/event/china-x-india-military-clash-by-december-31",
-      "endDate": "2027-01-01T04:59:00Z",
+      "volume": 50021464.884764,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
       "mirofish_debate": null
     },
     {
-      "question": "Will any country leave NATO by December 31, 2026?",
+      "question": "Will Hunter Biden win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 49.9,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 45508936.12044,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Mike Pence win the 2028 Republican presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 49.9,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 44925043.648258,
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Hillary Clinton win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 49.9,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 44619972.711063,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Kristi Noem win the 2028 Republican presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 49.9,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 39576905.050776,
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Zohran Mamdani win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 49.9,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 39316863.768775,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.1,
+      "mirofish_prob": 50.0,
+      "divergence": 49.9,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 36620654.504129,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Byron Donalds win the 2028 Republican presidential nomination?",
+      "polymarket_prob": 0.2,
+      "mirofish_prob": 50.0,
+      "divergence": 49.8,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 45172249.037765,
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.4,
+      "mirofish_prob": 50.0,
+      "divergence": 49.5,
+      "direction": "YES likely",
+      "confidence": "HIGH",
+      "volume": 53293457.276497,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
+      "mirofish_debate": null
+    },
+    {
+      "question": "Will Sarah Huckabee Sanders win the 2028 Republican presidential nomination?",
       "polymarket_prob": 0.8,
       "mirofish_prob": 50.0,
       "divergence": 49.2,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 435556.078423,
-      "url": "https://polymarket.com/event/will-any-country-leave-nato-in-2025",
-      "endDate": "2027-01-01T04:59:00Z",
+      "volume": 37330309.347431,
+      "url": "https://polymarket.com/event/republican-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
       "mirofish_debate": null
     },
     {
-      "question": "Will Russia invade a NATO country by June 30, 2026?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 30.0,
-      "divergence": 30.0,
+      "question": "Will Chelsea Clinton win the 2028 Democratic presidential nomination?",
+      "polymarket_prob": 0.9,
+      "mirofish_prob": 50.0,
+      "divergence": 49.1,
       "direction": "YES likely",
       "confidence": "HIGH",
-      "volume": 3653052.2861689893,
-      "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025",
-      "endDate": "2025-12-31T12:00:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Will Russia invade a NATO country in 2025?",
-      "polymarket_prob": 0.0,
-      "mirofish_prob": 30.0,
-      "divergence": 30.0,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 1449791.54944,
-      "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025",
-      "endDate": "2025-12-31T12:00:00Z",
-      "mirofish_debate": null
-    },
-    {
-      "question": "Will Russia invade a NATO country by December 31, 2026?",
-      "polymarket_prob": 0.1,
-      "mirofish_prob": 30.0,
-      "divergence": 29.9,
-      "direction": "YES likely",
-      "confidence": "HIGH",
-      "volume": 735786.861367,
-      "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025",
-      "endDate": "2027-01-01T04:59:00Z",
+      "volume": 51317967.912374,
+      "url": "https://polymarket.com/event/democratic-presidential-nominee-2028",
+      "endDate": "2028-11-08T04:59:00Z",
       "mirofish_debate": null
     }
   ],
@@ -1979,9 +1995,9 @@
       null,
       null,
       null,
-      0.0,
       null,
-      0.0,
+      null,
+      0.1,
       null
     ],
     "price_cards": [
@@ -2044,7 +2060,7 @@
           25090.6309,
           24936.3301,
           24729.8203,
-          24493.168
+          24493.1699
         ],
         "tradable": true,
         "barometer": false
@@ -2053,16 +2069,17 @@
         "name": "BTC",
         "label": "Bitcoin",
         "symbol": "BTC-USD",
-        "price": 49169.42,
-        "day_change": 204.39,
-        "day_change_pct": 0.42,
+        "price": 49446.86,
+        "day_change": 481.83,
+        "day_change_pct": 0.98,
         "high_52w": 97860.6,
         "low_52w": 40863.93,
         "closes_5d": [
           48965.0312,
           48033.0781,
           49938.2031,
-          49169.4219
+          49323.1875,
+          49446.8594
         ],
         "tradable": true,
         "barometer": false
@@ -2071,16 +2088,17 @@
         "name": "ETH",
         "label": "Ethereum",
         "symbol": "ETH-USD",
-        "price": 1588.87,
-        "day_change": 15.9804,
-        "day_change_pct": 1.02,
+        "price": 1613.94,
+        "day_change": 41.0504,
+        "day_change_pct": 2.61,
         "high_52w": 3397.8977,
         "low_52w": 1245.5219,
         "closes_5d": [
           1572.8896,
           1536.2314,
           1594.5569,
-          1588.87
+          1597.6094,
+          1613.9399
         ],
         "tradable": true,
         "barometer": false
@@ -2092,13 +2110,13 @@
         "price": 107.447,
         "day_change": 1.047,
         "day_change_pct": 0.98,
-        "high_52w": 107.506,
+        "high_52w": 107.51,
         "low_52w": 95.55,
         "closes_5d": [
           106.4,
           106.81,
           107.0,
-          107.447
+          107.44
         ],
         "tradable": false,
         "barometer": true
@@ -2129,7 +2147,7 @@
         "day_change": 0.172,
         "day_change_pct": 3.42,
         "high_52w": 5.364,
-        "low_52w": 3.956,
+        "low_52w": null,
         "closes_5d": [
           5.028,
           5.036,
@@ -2162,7 +2180,7 @@
     ]
   },
   "mirofishDebates": {
-    "timestamp": "2027-01-01T02:27:17.634001Z",
+    "timestamp": "2027-01-01T12:11:04.857171Z",
     "sim_metadata": {
       "version": "2.0",
       "agents_per_instrument": 7,
